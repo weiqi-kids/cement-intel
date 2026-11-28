@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-27T17:51:54",
+  "updated_at": "2026-11-28T16:39:11",
   "etfs": {
     "SMH": {
       "name": "VanEck Semiconductor ETF",
-      "latest_price": 432.45,
-      "daily_change_pct": 2.36,
-      "flow_5d": -452475130,
-      "flow_20d": -2703796347,
+      "latest_price": 440.06,
+      "daily_change_pct": 4.17,
+      "flow_5d": -382155825,
+      "flow_20d": -2633477042,
       "flow_trend": "outflow",
       "daily_flow": [
         {
@@ -185,18 +185,18 @@
         },
         {
           "date": "2026-11-27",
-          "flow": 65119735,
-          "volume": 6518492,
-          "change_pct": 2.36
+          "flow": 135439040,
+          "volume": 7695400,
+          "change_pct": 4.17
         }
       ]
     },
     "SOXX": {
       "name": "iShares Semiconductor ETF",
-      "latest_price": 131.74,
-      "daily_change_pct": 2.94,
-      "flow_5d": -673409013,
-      "flow_20d": -2603627444,
+      "latest_price": 134.07,
+      "daily_change_pct": 4.76,
+      "flow_5d": -538975628,
+      "flow_20d": -2469194059,
       "flow_trend": "outflow",
       "daily_flow": [
         {
@@ -375,18 +375,18 @@
         },
         {
           "date": "2026-11-27",
-          "flow": 102737402,
-          "volume": 27323777,
-          "change_pct": 2.94
+          "flow": 237170787,
+          "volume": 38944300,
+          "change_pct": 4.76
         }
       ]
     },
     "SOXQ": {
       "name": "Invesco PHLX Semiconductor ETF",
-      "latest_price": 71.14,
-      "daily_change_pct": 3.0,
-      "flow_5d": -12468048,
-      "flow_20d": -94744440,
+      "latest_price": 72.41,
+      "daily_change_pct": 4.84,
+      "flow_5d": -9524027,
+      "flow_20d": -91800419,
       "flow_trend": "outflow",
       "daily_flow": [
         {
@@ -565,9 +565,9 @@
         },
         {
           "date": "2026-11-27",
-          "flow": 2706925,
-          "volume": 1307693,
-          "change_pct": 3.0
+          "flow": 5650946,
+          "volume": 1691900,
+          "change_pct": 4.84
         }
       ]
     }

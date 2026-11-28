@@ -1,0 +1,16 @@
+{
+  "total_raw": 312,
+  "dup_title": 173,
+  "no_date": 0,
+  "too_old": 105,
+  "gate1_fail": 13,
+  "gate2_fail": 14,
+  "passed": 7,
+  "gate2_samples": [
+    "Vulcan Uses Two More Companies to Sue Mexico Again, Economy Secretariat Says - Mexico Solidarity Med",
+    "Vulcan Materials: Rock-Solid Business But A Rocky Valuation (NYSE:VMC) - Seeking Alpha",
+    "Vulcan Files New Case Against Mexico - MEXICONOW",
+    "thyssenkrupp’s Hydrogen Tender Boosts EU Green Steel Supply - Procurement Magazine",
+    "Liquid Energy Design and thyssenkrupp team up on e-methanol projects - ChemEngOnline"
+  ]
+}

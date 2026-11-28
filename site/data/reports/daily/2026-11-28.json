@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T16:39:13.802657Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 312,
+    "dup_title": 173,
+    "too_old": 105,
+    "gate1_blocked": 13,
+    "gate2_blocked": 14,
+    "passed": 7,
+    "pass_rate": "5.0%",
+    "gate2_block_rate": "10.1%",
+    "gate2_samples": [
+      "Vulcan Uses Two More Companies to Sue Mexico Again, Economy Secretariat Says - Mexico Solidarity Med",
+      "Vulcan Materials: Rock-Solid Business But A Rocky Valuation (NYSE:VMC) - Seeking Alpha",
+      "Vulcan Files New Case Against Mexico - MEXICONOW",
+      "thyssenkrupp’s Hydrogen Tender Boosts EU Green Steel Supply - Procurement Magazine",
+      "Liquid Energy Design and thyssenkrupp team up on e-methanol projects - ChemEngOnline"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-11-28 無水泥產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
