@@ -1,5 +1,65 @@
 [
   {
+    "id": "unknown-2026-11-29-001",
+    "date": "2026-11-29",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Cement makers expect growth to accelerate in H2 led by infra, housing push - Business Standard",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSS1mcWctc043dzRwNkhDdzZZcWRpd2VKQ2VBQ0M0YkRpa1MtWTVXM19BSW9ZM2JCLVhBeGdOZzZFMFZMZTM5dWIzSXExSElfb1BQRk5sZkdLcEpRYmNZN0RKNzJkWDRic2daWG9Db2",
+    "sources": [
+      {
+        "name": "ultratech",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSS1mcWctc043dzRwNkhDdzZZcWRpd2VKQ2VBQ0M0YkRpa1MtWTVXM19BSW9ZM2JCLVhBeGdOZzZFMFZMZTM5dWIzSXExSElfb1BQRk5sZkdLcEpRYmNZN0RKNzJkWDRic2daWG9Db21uOTFXMW1hVkpYQzN5MWZqV2RaQTV5VHo2bThwbDc3MTBlNkE3VHdUWmZGWDdpNnRVWGowbFNyX01Ca3VsRTR0SUZzRWc4VzRSWnVfR1E2dnhzdjR6YnZmUGJCSzA4YWdBR3BVTWRhNznSAd4BQVVfeXFMTUFWZ0hPLTZQY2c3NWRQQ3RyMEU0enlDNllLejdvdzMtVTdSQnBraG1va2FvamszUXJfZGxqc1pmZWQ4ZWJMSUE2RDA3WmdLbXo4ODBXQWJHUV9TQnN4UTNHMmxDeUV0S1F6ZUxDYTFHRmJZVkVEcVJienp0Qklyb2F2Q2pKeTliNTVnd0pqbzJCNkxpVmJLRUp2MXotODlPSnFKQW5Fc3dGOVctVVFfcHk4M2wyODZSRXdnTXNlaXdscmJQN19ucnpyUFF6M1o1ZHYwZy1sM2pxMW01cV9n?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "vulcan-2026-11-28-001",
+    "date": "2026-11-28",
+    "companies": [
+      "vulcan"
+    ],
+    "topics": [
+      "earnings",
+      "guidance",
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Vulcan Materials (VMC) Stock Looks Fully Priced On Its Cash Flow Outlook - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNanpjSzBiaU5RYW5IZmdDcU1vQ0FDRW5vWmh1MFl1a0VXZmpfWm1yUng5SzdNNkdHamZMbEZnblFrN1dwdnZmbmJYLUE4WFQ3dFpjYWNVMmdEMjNRVkE4YVVKRERKZktlUDZnYkx3N2",
+    "sources": [
+      {
+        "name": "vulcan",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNanpjSzBiaU5RYW5IZmdDcU1vQ0FDRW5vWmh1MFl1a0VXZmpfWm1yUng5SzdNNkdHamZMbEZnblFrN1dwdnZmbmJYLUE4WFQ3dFpjYWNVMmdEMjNRVkE4YVVKRERKZktlUDZnYkx3N21WbmJaei0wSUNVcXVrWTRVWmxmZk9TRzl3cEdxYUtsOVU2blpYMlJrWGF2VjVQUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "vulcan-2026-11-28-002",
+    "date": "2026-11-28",
+    "companies": [
+      "vulcan"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Vulcan Materials Company (VMC.F) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNODRjaUlGbGEyVEJCMGZSWHJ2UGx6bDJkazBYUV9iVnVCQVpHVEFWd0t3LTZkbkFUWk1HWU9LYTYxQ3k0TEhYYXZRRENNWnN1d0l4SzJiZGFwc01BVVJycC1rVQ?oc=5\" target=\"_",
+    "sources": [
+      {
+        "name": "vulcan",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNODRjaUlGbGEyVEJCMGZSWHJ2UGx6bDJkazBYUV9iVnVCQVpHVEFWd0t3LTZkbkFUWk1HWU9LYTYxQ3k0TEhYYXZRRENNWnN1d0l4SzJiZGFwc01BVVJycC1rVQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "thyssenkrupp-2026-11-27-001",
     "date": "2026-11-27",
     "companies": [
@@ -905,6 +965,27 @@
       {
         "name": "taiwan_cement",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd1ZIMTZTS2VOZk1oTkltOEhkT1EwbHNlc3VMMHRHWS13WXRvbFRqY0VucFp0akZ6N0R1a251YnpYaVJfbXVkZ2o3Um9Zdndtay1VQmstQW52UjNtLTFOUGg1WDBRajVwX0dqU2JpTjJ1SVZTUUkzWWhRTC0tcHdDR0E0WHBWRW1SVUZQalZCYkVvNUxiWmJyZ0lUclA0ZHpoa3Q1azJMUnhaOEhEaHdNZFpEZXkwT2szbVM0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "heidelberg-2026-11-26-027",
+    "date": "2026-11-26",
+    "companies": [
+      "heidelberg"
+    ],
+    "topics": [
+      "carbon_emissions",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Heidelberg Materials UK and BAM Deliver UK's First Carbon-Negative In-Situ Ready-Mixed Concrete - IndexBox",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWUR5MlFSRWlfcmJyOEpaM093ZmlKdi1rbFNVRkJsaGN0M3JJcTlhRE5VazVQc2I3LVk0bUF0SG1JcTlIc2QxQW5mLXA4Q3htbnZ5bVl3VVlVSHBTaEhwRU1uZFRRSG1pT1V3LXhPNU",
+    "sources": [
+      {
+        "name": "heidelberg",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWUR5MlFSRWlfcmJyOEpaM093ZmlKdi1rbFNVRkJsaGN0M3JJcTlhRE5VazVQc2I3LVk0bUF0SG1JcTlIc2QxQW5mLXA4Q3htbnZ5bVl3VVlVSHBTaEhwRU1uZFRRSG1pT1V3LXhPNUNxZkhwNnVRZ1J3UC1EbVllRzhjeE1SRVlNMHNENWt5NHkzOUx3dGtTbWY1WmtGNGZ4V2VzZS1oRHJmRGhqdzlZRWlvc2ktbXFLR05oYnBqMnJJdw?oc=5",
         "type": "rss"
       }
     ]
@@ -1916,6 +1997,26 @@
       {
         "name": "thyssenkrupp",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNm1aVWNwUUZBNlRTTzY0a19KblpDbS1mNDE5RVpTbkUtNm96RGE3Z2FFTzBadF9wYlIzTGg1Ni0wOTM1SUU1MHlOUWVZUnI2WGFrZ25aa1VSZUFZd05VRGVzOEZCVi1aRm5qXzRwTGFTMWxXMEw1VHpQT0pIMHdDOHd1RzhWWU1waU9odWdmXzQtajNRdm5qUzhEUkJpZk1NNHBrMF9zZDNyZFpaUFZFZ3VSeF9TeVRL?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "vulcan-2026-11-24-031",
+    "date": "2026-11-24",
+    "companies": [
+      "vulcan"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Vulcan Materials (VMC) Stock Price, Chart & Analysis - debelegger.nl",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnN1BMblZ3b0VhT1FiT3o2YlFJSmpaYXpCT3R2WnZKbGNKYnpGVjlUNUhEOWR2U0IyRU5LTFo2WWhaLW94ajFmOUo1X20wdUxHVFdr?oc=5\" target=\"_blank\">Vulcan Material",
+    "sources": [
+      {
+        "name": "vulcan",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnN1BMblZ3b0VhT1FiT3o2YlFJSmpaYXpCT3R2WnZKbGNKYnpGVjlUNUhEOWR2U0IyRU5LTFo2WWhaLW94ajFmOUo1X20wdUxHVFdr?oc=5",
         "type": "rss"
       }
     ]

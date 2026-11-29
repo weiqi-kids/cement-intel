@@ -1,0 +1,16 @@
+{
+  "total_raw": 315,
+  "dup_title": 149,
+  "no_date": 0,
+  "too_old": 138,
+  "gate1_fail": 12,
+  "gate2_fail": 11,
+  "passed": 5,
+  "gate2_samples": [
+    "Vulcan Materials: Rock-Solid Business But A Rocky Valuation (NYSE:VMC) - Seeking Alpha",
+    "Vulcan Files New Case Against Mexico - MEXICONOW",
+    "Vulcan Uses Two More Companies to Sue Mexico Again, Economy Secretariat Says - Mexico Solidarity Med",
+    "Vulcan Materials Co (VMC.HA) recent insider transactions - Yahoo Finance UK",
+    "Vulcan Materials Co (VMC.HA) insider ownership and holdings - Yahoo Finance UK"
+  ]
+}
