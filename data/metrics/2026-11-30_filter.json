@@ -1,0 +1,16 @@
+{
+  "total_raw": 305,
+  "dup_title": 138,
+  "no_date": 0,
+  "too_old": 125,
+  "gate1_fail": 12,
+  "gate2_fail": 7,
+  "passed": 23,
+  "gate2_samples": [
+    "Vulcan Materials: Rock-Solid Business But A Rocky Valuation (NYSE:VMC) - Seeking Alpha",
+    "Vulcan Uses Two More Companies to Sue Mexico Again, Economy Secretariat Says - Mexico Solidarity Med",
+    "\"It has to work this time:\" Thyssenkrupp is Swedish PtX developer's last lifeline - EnergyWatch",
+    "Missed thyssenkrupp's Rally? What Holders Had To Believe - Yahoo Finance",
+    "Can Cemex Sustain Its Margin Gains as Cost Savings Extend Into 2027? - TradingView"
+  ]
+}

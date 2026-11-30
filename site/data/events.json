@@ -1,5 +1,344 @@
 [
   {
+    "id": "crh-2026-11-30-001",
+    "date": "2026-11-30",
+    "companies": [
+      "crh"
+    ],
+    "topics": [
+      "capacity_consolidation"
+    ],
+    "impact": "positive",
+    "title": "CRH to Acquire Leading Aggregates Position in Brisbane, Australia",
+    "summary": "<p>Acquisition of leading aggregates producer Karreman Quarries expands CRH’s connected portfolio in one of Australia’s fastest-growing regions NEW YORK – November 30, 2026 – CRH (NYSE: CRH), the lead",
+    "sources": []
+  },
+  {
+    "id": "vulcan-2026-11-30-002",
+    "date": "2026-11-30",
+    "companies": [
+      "vulcan"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Vulcan Materials Reopens Legal Battle Over Calica - Mexico Business News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNVzBIZnpQZTJIRzRvbExxZF80UzllbTlwRnRvcmhzSTlvNDZRc3Ztdk9aaWxHdkVLODUtdm9uc1RVV2w1djJwbnQtNDIxQ2tOcmFrMnJVbG5Tb3NiRkZXZUxsZEUxN0pKVFY3cVg3RE",
+    "sources": [
+      {
+        "name": "vulcan",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVzBIZnpQZTJIRzRvbExxZF80UzllbTlwRnRvcmhzSTlvNDZRc3Ztdk9aaWxHdkVLODUtdm9uc1RVV2w1djJwbnQtNDIxQ2tOcmFrMnJVbG5Tb3NiRkZXZUxsZEUxN0pKVFY3cVg3REd4eWJtbkh6d2k4dHJCVktXcVZncG5TdjlubGhjYUlzSlV6YXM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-11-30-003",
+    "date": "2026-11-30",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "[Thyssenkrupp Steel Launches Tender for Hydrogen Supply to Duisburg DRI Plant] - Shanghai Metals Market",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQlBTYVNmSWFuZFBfN1EtdWtRd0t5UUZzZDdqVEVURWdIYU1KRUV0eFJLUFY4MHZsMHNKZEdQcWs1M2RkVFI2T0NJakxCeVp4eno5cGNlSnh5aTZ4QV90Vnk1UTVuTURHZTh0eFB2Sj",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQlBTYVNmSWFuZFBfN1EtdWtRd0t5UUZzZDdqVEVURWdIYU1KRUV0eFJLUFY4MHZsMHNKZEdQcWs1M2RkVFI2T0NJakxCeVp4eno5cGNlSnh5aTZ4QV90Vnk1UTVuTURHZTh0eFB2SjJZVlhRWTUybnFIRHZrNTduY2R5TUNtTll6LWszeko0M1FEWE9maE03NjhtYWdWMWxqdTYtcWJ5R1lQOU1iejB1RUdic1J0ZVBrc2VOT0FuTVlYMlp2eUY2MjhJMFdxaEZENndGYWEyRms5anE1V1pzcGY1aVoxdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cemex-2026-11-30-004",
+    "date": "2026-11-30",
+    "companies": [
+      "cemex"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Is Cemex a Buy as Its Valuation Discount Meets Earnings Headwinds? - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOSWZtUW4zWjliUWRoYnN1anliZm9nMm1jdklVczZ1NUdGVm1NWW5KU2V4OUNnVDBqRnBwQVlaWUFjSlJRMHBHaERLN0pNRy1iOHF6RkhDQWNWSDZ2VkpmSDdaQjQzRmtiZG9ZMVJyMF",
+    "sources": [
+      {
+        "name": "cemex",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSWZtUW4zWjliUWRoYnN1anliZm9nMm1jdklVczZ1NUdGVm1NWW5KU2V4OUNnVDBqRnBwQVlaWUFjSlJRMHBHaERLN0pNRy1iOHF6RkhDQWNWSDZ2VkpmSDdaQjQzRmtiZG9ZMVJyMFNCXzhfYlpBem1PQnhTaHg3ZFpuZEZ1bUdHaVA1RGR4QzE0WUVqSmtqN2U5LWtNczhrc0NYelNONW9taV95MDRySmxKbDIwVk9WVUJHeU13?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "heidelberg-2026-11-30-005",
+    "date": "2026-11-30",
+    "companies": [
+      "heidelberg"
+    ],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "Heidelberg's Thames concrete hit minus 34 kg CO2e a cubic meter with biochar aggregate - MarketScale",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOVhaTzhwZmtBdW1uaFBScUFKOE5vWTZPR01uTUVHNTNuSWp0T0hPMnlSTUM5aHF5OUpMWU9CcU5faFpPWVRIYU5zTG5yVmZLQklnN0cwWUlmUzY4MDVyaWJFbzNHemZWejM1UTVXej",
+    "sources": [
+      {
+        "name": "heidelberg",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOVhaTzhwZmtBdW1uaFBScUFKOE5vWTZPR01uTUVHNTNuSWp0T0hPMnlSTUM5aHF5OUpMWU9CcU5faFpPWVRIYU5zTG5yVmZLQklnN0cwWUlmUzY4MDVyaWJFbzNHemZWejM1UTVXejRyOEFIbkxuY0RGOWFtY3p1UFozR1NmZ0JtNUxiY3pOVFZnTS1ZOG1jUFFsUk93LWNpeTR3ZnFWZ2VYYzRERThCYlB2aGlqazBmQUw3R09FS3k0TnNjM2E2alpWakFOcWFZYWdMZDhMdmV5SnN1eGFHVEYyRm83ZWpK?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-006",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "capacity_consolidation",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Weekly Recap: Nordic aggregates acquisition and €300 million savings goal - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOUlM2ZzFJbVdFUk9ZX1JnMXZ2QXRaOFg5eU1zdWdxSG13YUtUeE9qajhDam5TQ3ZtN3U5cEJPNlBDNjVQb2MxYk05TzMxZG1XeVlpQ3dDZlZHc3NwMDNxcVI5Y2RkRkU1Q2Fmb1pXbj",
+    "sources": [
+      {
+        "name": "heidelberg",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUlM2ZzFJbVdFUk9ZX1JnMXZ2QXRaOFg5eU1zdWdxSG13YUtUeE9qajhDam5TQ3ZtN3U5cEJPNlBDNjVQb2MxYk05TzMxZG1XeVlpQ3dDZlZHc3NwMDNxcVI5Y2RkRkU1Q2Fmb1pXbjNqQ0FkRFVxaXZiS3N3TW9QcTZmbDRMT1VsT1R1WVJlX0xORHhVZWNvM3daSEE3dTYxME1PTW9SNldHZ1ExNXFqVXB6aXF1bmNSaU4zemxrSVZtaHJpMkEzQ3dZSExJdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "heidelberg-2026-11-30-007",
+    "date": "2026-11-30",
+    "companies": [
+      "heidelberg"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Heidelberg Materials trials biochar aggregate in UK ready-mixed concrete first - CemNet.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLVB2bU95TGpGZUxjR3kxZDVZMFllNS00TUoxUnlFcjRONWNUUXZuaVRVSnVyV0dkSlFPNmFhbWY4d1dlX3ZmX2QteVlEQ1Zpa0JMaUZuYkgycFdnb1lqazZzVTJ4UU5mUjVtdGM4b0",
+    "sources": [
+      {
+        "name": "heidelberg",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLVB2bU95TGpGZUxjR3kxZDVZMFllNS00TUoxUnlFcjRONWNUUXZuaVRVSnVyV0dkSlFPNmFhbWY4d1dlX3ZmX2QteVlEQ1Zpa0JMaUZuYkgycFdnb1lqazZzVTJ4UU5mUjVtdGM4b0o2WkUwdURBVHpjYjQtbW5xZWZzM2N6azBXc2NqU0stdmFRYzZqem1iR1hxeTMyTF91ay12UWhSeHVsWnpycEN3d1hjRnhqd3Bocks4bm1iY1RCdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "heidelberg-2026-11-30-008",
+    "date": "2026-11-30",
+    "companies": [
+      "heidelberg"
+    ],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "UK first as Heidelberg supplies in-situ carbon negative concrete - Ground Engineering",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zUEZDd0dTRlZjZ1l1Si1EeHhocjlSQmtNR0N6TVYtT1FOZzFnM3dXWDRRZmh2WXhITnY4TnRURmhqTzBrbVNmQQ?oc=5\" target=\"_blank\">UK first as Heidelberg suppli",
+    "sources": [
+      {
+        "name": "heidelberg",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zUEZDd0dTRlZjZ1l1Si1EeHhocjlSQmtNR0N6TVYtT1FOZzFnM3dXWDRRZmh2WXhITnY4TnRURmhqTzBrbVNmQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "taiwan_cement-2026-11-30-009",
+    "date": "2026-11-30",
+    "companies": [
+      "taiwan_cement"
+    ],
+    "topics": [
+      "infrastructure_spending"
+    ],
+    "impact": "neutral",
+    "title": "Indigenous Groups Protest Taiwan Cement Infrastructure Project - New Bloom Magazine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9jUlZGempPZVV1cXV4WjZKd2pTdklLMmY1WHJQc3hwN2RQT3BVTjRROVRWblZpY0lKZHI3RG5HZ0NENm45WTVWR1F6OU0wdDhVdkpvc1F0VFkzV0xzZURoOFVEckhwWVhVT0xSbnhfQW",
+    "sources": [
+      {
+        "name": "taiwan_cement",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jUlZGempPZVV1cXV4WjZKd2pTdklLMmY1WHJQc3hwN2RQT3BVTjRROVRWblZpY0lKZHI3RG5HZ0NENm45WTVWR1F6OU0wdDhVdkpvc1F0VFkzV0xzZURoOFVEckhwWVhVT0xSbnhfQWZNTVJGNWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-010",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "carbon_emissions",
+      "capacity"
+    ],
+    "impact": "neutral",
+    "title": "Lafarge opens consultation on EUR600m French cement carbon capture project",
+    "summary": "  Lafarge Ciments  opened a public consultation on 30 November on plans to capture and permanently store CO 2  from its  Martres-Tolosane  cement plant in so...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182534/lafarge-opens-consultation-on-eur600m-french-cement-carbon-capture-project.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-011",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "raw_material_energy_cost"
+    ],
+    "impact": "neutral",
+    "title": "Schwenk weighs 3200tpd oxyfuel clinker plant at Germany’s Mukran Port",
+    "summary": "  Schwenk  is assessing plans to build a 3200tpd clinker plant at Mukran Port in Sassnitz, on Germany’s Baltic coast. The proposed works would use oxyfuel te...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182535/schwenk-weighs-3200tpd-oxyfuel-clinker-plant-at-germany-s-mukran-port.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "holcim-2026-11-30-012",
+    "date": "2026-11-30",
+    "companies": [
+      "holcim"
+    ],
+    "topics": [
+      "capacity_consolidation"
+    ],
+    "impact": "neutral",
+    "title": "Huaxin takes control of Holcim Philippines",
+    "summary": " Huaxin Building Materials took control of Holcim Philippines on 27 November after completing the first tranche of its acquisition for US$259.7m, according t...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182533/huaxin-takes-control-of-holcim-philippines.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-013",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "IMI to test valve technology for EU CO2-to-fuels project",
+    "summary": "  Engineering group IMI will assess high-temperature valve designs for COUPLED, a University of Manchester-led project developing a process to turn CO 2  int...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182537/imi-to-test-valve-technology-for-eu-co2-to-fuels-project.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-014",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "capacity"
+    ],
+    "impact": "neutral",
+    "title": "Dayan Cement breaks ground on 3.3Mt/yr cement plant in Syria",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/ribbon-cutting-ceremony-1500.jpg\" /></p><p><strong>Syria:</strong> Officials have laid the foundation stone for Dayan Cement’s proposed 3.3Mt/yr c",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21555-dayan-cement-breaks-ground-on-3-3mt-yr-cement-plant-in-syria",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ultratech-2026-11-30-015",
+    "date": "2026-11-30",
+    "companies": [
+      "ultratech"
+    ],
+    "topics": [
+      "infrastructure_spending",
+      "guidance"
+    ],
+    "impact": "positive",
+    "title": "Indian cement producers forecast second-half demand growth",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/india-flag-blue-sky.jpg\" /></p><p><strong>India:</strong> Leading cement producers in India expect industry demand to grow by 7-8% in the second h",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21553-indian-cement-producers-forecast-second-half-demand-growth",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-016",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "capacity_consolidation"
+    ],
+    "impact": "neutral",
+    "title": "Najran Cement to acquire 100% stake in Saudi ready-mix concrete company",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/saudi-arabia-flag-fabric-close-up-1500.jpg\" /></p><p><strong>Saudi Arabia:</strong> Najran Cement has announced an agreement to acquire a 100% sta",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21551-najran-cement-to-acquire-100-stake-in-saudi-ready-mix-concrete-company",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-017",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Turner completes $462M Connecticut neurosciences build",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/CFEU9ba4FkRIfWwEgoZYZ8Bd79qzAkpdIVq1ualhwH8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8xMTIzMjYtWU5ISC1wci53ZWJw.webp\"/></di",
+    "sources": [
+      {
+        "name": "construction_dive",
+        "url": "https://www.constructiondive.com/news/turner-connecticut-yale-neurosciences-construction/875910/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-018",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "capacity"
+    ],
+    "impact": "neutral",
+    "title": "Colorado’s Gaylord Rockies Resort to undergo $305M expansion",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/IiMNyL8yHDTx5kCjlN4WtsSr_xM7x4iNgQkFSRID7TU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9yZW5kZXJpbmctb2YtdGhlLWdheWxvcmQtcm9j",
+    "sources": [
+      {
+        "name": "construction_dive",
+        "url": "https://www.constructiondive.com/news/gaylord-rockies-resort-expansion/875746/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-11-29-001",
     "date": "2026-11-29",
     "companies": [],
@@ -13,6 +352,26 @@
       {
         "name": "ultratech",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSS1mcWctc043dzRwNkhDdzZZcWRpd2VKQ2VBQ0M0YkRpa1MtWTVXM19BSW9ZM2JCLVhBeGdOZzZFMFZMZTM5dWIzSXExSElfb1BQRk5sZkdLcEpRYmNZN0RKNzJkWDRic2daWG9Db21uOTFXMW1hVkpYQzN5MWZqV2RaQTV5VHo2bThwbDc3MTBlNkE3VHdUWmZGWDdpNnRVWGowbFNyX01Ca3VsRTR0SUZzRWc4VzRSWnVfR1E2dnhzdjR6YnZmUGJCSzA4YWdBR3BVTWRhNznSAd4BQVVfeXFMTUFWZ0hPLTZQY2c3NWRQQ3RyMEU0enlDNllLejdvdzMtVTdSQnBraG1va2FvamszUXJfZGxqc1pmZWQ4ZWJMSUE2RDA3WmdLbXo4ODBXQWJHUV9TQnN4UTNHMmxDeUV0S1F6ZUxDYTFHRmJZVkVEcVJienp0Qklyb2F2Q2pKeTliNTVnd0pqbzJCNkxpVmJLRUp2MXotODlPSnFKQW5Fc3dGOVctVVFfcHk4M2wyODZSRXdnTXNlaXdscmJQN19ucnpyUFF6M1o1ZHYwZy1sM2pxMW01cV9n?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "asia_cement-2026-11-29-002",
+    "date": "2026-11-29",
+    "companies": [
+      "asia_cement"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Asia Cement Co Ltd (183190.KQ) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iZVBrTVJ1ZWhhTDVSQ2FuUkh1OW9oVE45NEVXeHhxdVBIWkxaTjA5RS1HYWJjTTc2MUlOUjNqSlBjRnFrVWlLRXRnV09jOEFabEJwSFljQlhva3M1ZXdqX3g3QlNWN1Zq?oc=5\" tar",
+    "sources": [
+      {
+        "name": "asia_cement",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iZVBrTVJ1ZWhhTDVSQ2FuUkh1OW9oVE45NEVXeHhxdVBIWkxaTjA5RS1HYWJjTTc2MUlOUjNqSlBjRnFrVWlLRXRnV09jOEFabEJwSFljQlhva3M1ZXdqX3g3QlNWN1Zq?oc=5",
         "type": "rss"
       }
     ]
@@ -55,6 +414,24 @@
       {
         "name": "vulcan",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNODRjaUlGbGEyVEJCMGZSWHJ2UGx6bDJkazBYUV9iVnVCQVpHVEFWd0t3LTZkbkFUWk1HWU9LYTYxQ3k0TEhYYXZRRENNWnN1d0l4SzJiZGFwc01BVVJycC1rVQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-003",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "A female cement-truck driver alleged she was fired because she wore a skirt in accordance with her religi - The Times of India",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gJBVV95cUxNQ0txTzdHT3pCUlNuSnQtcTBDdVJqdWpEd21LRDFiTWI1TmJpaHdrWkFUMXJ3R1BQeW5xQVVfOXYzLUpMLXI1N196OFRMVUN5OUVQTkw1T2piQ2Vsd2UtN3hhdnZOWkQ5Qjc0NG5EOH",
+    "sources": [
+      {
+        "name": "cemex",
+        "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNQ0txTzdHT3pCUlNuSnQtcTBDdVJqdWpEd21LRDFiTWI1TmJpaHdrWkFUMXJ3R1BQeW5xQVVfOXYzLUpMLXI1N196OFRMVUN5OUVQTkw1T2piQ2Vsd2UtN3hhdnZOWkQ5Qjc0NG5EOHJ3MTllUTNDSFZXOFBUQXQzcEMzMVotNjZBZk96OUkxSV9TelhaUTUxVHJjb01ESjVSNGE0Z2xkanEwSWxqUk52YTZoYy1JWnZOSE9pQzBDbnpDRVJYVGpRN1lYTVNaVzE2UkYwR3ZZOVZaUXpHRF9DY3VWaVg4UnhkUjZNTEtNazZyQUkzSnZHWWVvUlNDUkN4dnhvbDhvbENQV2RlNnB1U0xVQU9TLXZQMG4tUmw1VFRhd2pXOXJtdmRZUlJyLWQxbVc1ZnZPakN0UVN1aVh3dUtZU3JBVTVMeWxwalU3YU1wcU9sejd5MS0tVXhqakVXUHVRajFLc2tTeHo5M1M4akJFNVI5QdIB-wJBVV95cUxOMk10YzVOb0tFMVJoNXNBY0d0MVotVGo3NUNlZ2xCTW9PenphSFhpLUlmaXAwMUtrd1kyaXVkNnFmcHRxdVdRMWxGa1paMHYxdkVGY2MzSHkyeUhtd0lpMU5GbVhSQ1FRZk9VSExIZ0ozc3VFRllEX09BNVBuVkFRdE1PazdBalVoLTFGejhWMUpGWjNYcU53cUtWUDZXQW0tQ3ZSV0pPMWFib2JWZG5vcXdydkRuOXVnQkNrN2lpTnFWeXdTM3JQRnlIQlhfMTlkZzBGbzNsSVhMZTFtUTBDcFFYTnA1MDBjZmVNNlYtRkNWQWZrSXNaVG5ZQ2VpeEVJcHhYSGI4NHZrSzBYUzdDU0FnTXhmcjZKb1Y1dndRVkJYZEZCQjBmMEpPUGxmSTFKbExzSXR0YzZ2NERpRWhhTG50eTQyU1IwQ3pHN3MzQk16aXYtZldxRmlqNWhQYnExa2RkNEctWEY1VGdPZVVUcmE3Q3Z5UzFoR2pz?oc=5",
         "type": "rss"
       }
     ]
@@ -456,6 +833,26 @@
       {
         "name": "ultratech",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1czWHdlVkl3T1liQmlEOWxFSVU0VEh6VlZwVEJQdEYtdzVPVmpMYTJSRzVMMVJTQnJ2Q2YwYzZKZlo5OHlHeUw3M0VpZ0syMmZDNmdrS3pMQkRnTklicmNvSkd6R214TFNqVWdBTTVfZ1hEUG04SU1McmF0OVRLam40RVhxN1l5eUFHWkRZRm81dVNvQXoyU3dwNk8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cemex-2026-11-27-022",
+    "date": "2026-11-27",
+    "companies": [
+      "cemex"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Cemex SAB de CV (CEXB.DU) latest press releases and corporate news – Yahoo Finance - Yahoo Finance Singapore",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1LS0NSRm9vZXpKREowQ3B5eENWSUR3aGxWdFd1VjRCYXhxejF2dVBrSXBzX3VmRmlQRU9XZHdOR2dCQWQ0aGUyMUNuRDE0WVMwSTVmRDJ3MmR4VkRWTkU2dk5ueDFCaWZ5TWc?oc=5\" ",
+    "sources": [
+      {
+        "name": "cemex",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LS0NSRm9vZXpKREowQ3B5eENWSUR3aGxWdFd1VjRCYXhxejF2dVBrSXBzX3VmRmlQRU9XZHdOR2dCQWQ0aGUyMUNuRDE0WVMwSTVmRDJ3MmR4VkRWTkU2dk5ueDFCaWZ5TWc?oc=5",
         "type": "rss"
       }
     ]
@@ -986,6 +1383,24 @@
       {
         "name": "heidelberg",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWUR5MlFSRWlfcmJyOEpaM093ZmlKdi1rbFNVRkJsaGN0M3JJcTlhRE5VazVQc2I3LVk0bUF0SG1JcTlIc2QxQW5mLXA4Q3htbnZ5bVl3VVlVSHBTaEhwRU1uZFRRSG1pT1V3LXhPNUNxZkhwNnVRZ1J3UC1EbVllRzhjeE1SRVlNMHNENWt5NHkzOUx3dGtTbWY1WmtGNGZ4V2VzZS1oRHJmRGhqdzlZRWlvc2ktbXFLR05oYnBqMnJJdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-26-028",
+    "date": "2026-11-26",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Sunderland wins on aggregate - WorldCargo News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1Id3NadVVHdWQwRXpNWmJ4MnZXT3Iwc3RJb2hZSzRfb2w5eGJnNVV0bTJfQ2Z3Zmxoc0pwVE9ZUEJlUFk5MnJSTHh0UTFJN2JwNXhTVzAwM1NVanpJbVpNYlZ1Y1ExblNxU0RSanNQZT",
+    "sources": [
+      {
+        "name": "holcim",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Id3NadVVHdWQwRXpNWmJ4MnZXT3Iwc3RJb2hZSzRfb2w5eGJnNVV0bTJfQ2Z3Zmxoc0pwVE9ZUEJlUFk5MnJSTHh0UTFJN2JwNXhTVzAwM1NVanpJbVpNYlZ1Y1ExblNxU0RSanNQZTIxY3N0ZkpNVjZDS2JTZw?oc=5",
         "type": "rss"
       }
     ]
@@ -2017,6 +2432,26 @@
       {
         "name": "vulcan",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnN1BMblZ3b0VhT1FiT3o2YlFJSmpaYXpCT3R2WnZKbGNKYnpGVjlUNUhEOWR2U0IyRU5LTFo2WWhaLW94ajFmOUo1X20wdUxHVFdr?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-11-24-032",
+    "date": "2026-11-24",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "thyssenkrupp Steel launches hydrogen tender to supply its direct reduction plant in Duisburg - ThyssenKrupp",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRUVoc0I5NjRlb0ktRE5BZkxLUVdoR3NfS1NOMmxjY01temxPTUN3bXpyb2swRjA4Y0VLa1JmMGx5SWlwZklIRzhjQURPc2RZLVU2QzRoVkstUGg5Um80R25hb1lyMEVQaWxwWDBmdV",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRUVoc0I5NjRlb0ktRE5BZkxLUVdoR3NfS1NOMmxjY01temxPTUN3bXpyb2swRjA4Y0VLa1JmMGx5SWlwZklIRzhjQURPc2RZLVU2QzRoVkstUGg5Um80R25hb1lyMEVQaWxwWDBmdVo3dHFvMXY0Q0UtOWdxWFNPbnExRXdFeEdRWndoTzQ3VXp6QWw1aEhXeTd2Z000akxjM2Z1SUt1T2pJUWZpVXVaNnJNYmF3dEZ6ZnlhallhR2dHaHdIeTZINjJJc1llUTZZZ0lrdWFfOHpBWVU?oc=5",
         "type": "rss"
       }
     ]
