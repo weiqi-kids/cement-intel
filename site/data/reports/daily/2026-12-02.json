@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:24:27.925946Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 309,
+    "dup_title": 138,
+    "too_old": 130,
+    "gate1_blocked": 11,
+    "gate2_blocked": 11,
+    "passed": 19,
+    "pass_rate": "11.1%",
+    "gate2_block_rate": "6.4%",
+    "gate2_samples": [
+      "Vulcan Files New Case Against Mexico - MEXICONOW",
+      "thyssenkrupp AG (TKA): BlackRock Reports Voting Rights Threshold Change - TradingView",
+      "thyssenkrupp Uhde: Why Africa is a strategic market for the company - Table.Briefings",
+      "Can Cemex Sustain Its Margin Gains as Cost Savings Extend Into 2027? - TradingView",
+      "Heidelberg Materials: The Bull Case Has Some Cracks (HDLMY) - Seeking Alpha"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-02 無水泥產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

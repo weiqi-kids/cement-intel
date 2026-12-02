@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-02",
+  "date_range": {
+    "start": "2026-11-26",
+    "end": "2026-12-02"
+  },
+  "generated_at": "2026-12-02T05:24:28.043633Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "unknown-2026-11-26-007",
+      "date": "2026-11-26",
+      "title": "【Universal Cement FY2026 Q3 Earnings Call】Gross Margin Surges to Record 27%, Tekscan Revenue Jumps 19-Fold; Taiwan's Universal Cement Holds EPS at NT$1.78 Despite Headwinds - finance.biggo.com",
+      "importance_score": 0.9
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 16,
+      "last_week": 40,
+      "week_over_week_change": "-60%",
+      "sentiment_this_week": 0.12
+    },
+    "carbon_emissions": {
+      "this_week": 11,
+      "last_week": 14,
+      "week_over_week_change": "-21%",
+      "sentiment_this_week": 0.0
+    },
+    "raw_material_energy_cost": {
+      "this_week": 5,
+      "last_week": 9,
+      "week_over_week_change": "-44%",
+      "sentiment_this_week": 0.0
+    },
+    "capacity": {
+      "this_week": 13,
+      "last_week": 19,
+      "week_over_week_change": "-32%",
+      "sentiment_this_week": 0.08
+    },
+    "infrastructure_spending": {
+      "this_week": 5,
+      "last_week": 2,
+      "week_over_week_change": "+150%",
+      "sentiment_this_week": 0.22
+    },
+    "capacity_consolidation": {
+      "this_week": 6,
+      "last_week": 1,
+      "week_over_week_change": "+500%",
+      "sentiment_this_week": 0.21
+    },
+    "inventory": {
+      "this_week": 1,
+      "last_week": 6,
+      "week_over_week_change": "-83%",
+      "sentiment_this_week": 0.0
+    },
+    "guidance": {
+      "this_week": 1,
+      "last_week": 4,
+      "week_over_week_change": "-75%",
+      "sentiment_this_week": 0.62
+    }
+  },
+  "company_7d_summary": {
+    "thyssenkrupp": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "cemex": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "heidelberg": {
+      "event_count": 9,
+      "sentiment_avg": 0.06,
+      "rank": 1
+    },
+    "taiwan_cement": {
+      "event_count": 9,
+      "sentiment_avg": 0.17,
+      "rank": 2
+    },
+    "asia_cement": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "crh": {
+      "event_count": 2,
+      "sentiment_avg": 0.38,
+      "rank": 5
+    },
+    "holcim": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "siam_cement": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "vulcan": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "ultratech": {
+      "event_count": 1,
+      "sentiment_avg": 0.62,
+      "rank": 10
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 92,
+        "last": 140,
+        "change_pct": -34.3
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-26",
+      "event_count": 29,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-11-27",
+      "event_count": 23,
+      "sentiment_avg": 0.09
+    },
+    {
+      "date": "2026-11-28",
+      "event_count": 3,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-11-29",
+      "event_count": 2,
+      "sentiment_avg": 0.25
+    },
+    {
+      "date": "2026-11-30",
+      "event_count": 18,
+      "sentiment_avg": 0.08
+    },
+    {
+      "date": "2026-12-01",
+      "event_count": 17,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-02",
+      "event_count": 0,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-26 ~ 2026-12-02）共 92 則事件，重點為「【Universal Cement FY2026 Q3 Earnings Call】Gross...」。事件量較上週減少，市場進入觀望階段。",
+    "watchlist": [
+      {
+        "company": "蒂森克虜伯",
+        "reason": "本週出現 4 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "海德堡材料",
+        "reason": "本週出現 9 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "台泥",
+        "reason": "本週出現 9 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

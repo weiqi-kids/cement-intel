@@ -1,0 +1,16 @@
+{
+  "total_raw": 309,
+  "dup_title": 138,
+  "no_date": 0,
+  "too_old": 130,
+  "gate1_fail": 11,
+  "gate2_fail": 11,
+  "passed": 19,
+  "gate2_samples": [
+    "Vulcan Files New Case Against Mexico - MEXICONOW",
+    "thyssenkrupp AG (TKA): BlackRock Reports Voting Rights Threshold Change - TradingView",
+    "thyssenkrupp Uhde: Why Africa is a strategic market for the company - Table.Briefings",
+    "Can Cemex Sustain Its Margin Gains as Cost Savings Extend Into 2027? - TradingView",
+    "Heidelberg Materials: The Bull Case Has Some Cracks (HDLMY) - Seeking Alpha"
+  ]
+}
