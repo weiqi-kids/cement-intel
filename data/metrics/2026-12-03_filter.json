@@ -1,0 +1,16 @@
+{
+  "total_raw": 295,
+  "dup_title": 137,
+  "no_date": 0,
+  "too_old": 108,
+  "gate1_fail": 14,
+  "gate2_fail": 9,
+  "passed": 27,
+  "gate2_samples": [
+    "thyssenkrupp AG (TKA): BlackRock Reports Voting Rights Threshold Change - TradingView",
+    "Can Cemex Sustain Its Margin Gains as Cost Savings Extend Into 2027? - TradingView",
+    "Heidelberg Materials (0MG2): New Buy Recommendation for This Basic Materials Giant - The Globe and M",
+    "Heidelberg Materials: The Bull Case Has Some Cracks (HDLMY) - Seeking Alpha",
+    "Anhui Conch Cement Co Ltd (AQE.DE) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
