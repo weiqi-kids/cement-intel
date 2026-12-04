@@ -1,0 +1,16 @@
+{
+  "total_raw": 307,
+  "dup_title": 128,
+  "no_date": 0,
+  "too_old": 124,
+  "gate1_fail": 17,
+  "gate2_fail": 18,
+  "passed": 20,
+  "gate2_samples": [
+    "Esparto Resident Appeals Vulcan Mining Permit, Citing Public Health and Environmental Concerns - Dav",
+    "Form 4 Vulcan Materials: David P. Clement (Senior Vice President) For: 1 December - Investing.com In",
+    "Vulcan: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
+    "Thyssenkrupp AG : Jefferies maintains a Buy rating - www.marketscreener.com",
+    "Thyssenkrupp AG : Raised to Buy by JP Morgan - www.marketscreener.com"
+  ]
+}
