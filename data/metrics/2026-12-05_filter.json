@@ -1,0 +1,16 @@
+{
+  "total_raw": 315,
+  "dup_title": 155,
+  "no_date": 0,
+  "too_old": 110,
+  "gate1_fail": 15,
+  "gate2_fail": 25,
+  "passed": 10,
+  "gate2_samples": [
+    "Esparto resident files appeal against Vulcan Materials mining permit extension - Daily Democrat",
+    "Argus Research maintains Vulcan Materials at Buy, raises price target to $315 from $300 - TradingVie",
+    "US-based Vulcan Materials, awarded under 1% of damages sought, takes Mexico back to arbitration - Me",
+    "Esparto Resident Appeals Vulcan Mining Permit, Citing Public Health and Environmental Concerns - Dav",
+    "Vulcan Materials Company (1VMC.MI) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}

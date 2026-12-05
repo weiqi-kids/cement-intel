@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:50:28.286835Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "ultratech-2026-12-05-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "UltraTech Cement Appoints Abhishek Modi As Head Of Finance And Commercial - TradingView",
+      "companies": [
+        "ultratech"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbm1vUkdIVVRITDB4akxJSWVQajJNNGtoX2VRVWxwOTFMbml1T1hYbFAwWE1JQ1lpN3A1cE9Rd0NQMW9sUFZmV25ZWVV0SFNwNnJ5a1Y0Uk05czBjTGxVd203NGdBc1U4d3JYellRb0dOOVpvcFNzYmhyalRnaXYxc0JXOGljeDlvMEpESXVDVS01RWFUMzVPOFZvWjJDR0Q4WFd0azNWQjQzdmpwV2FFMDVCc2cxbDZUQWVEdldWMDNRNWhqdmZSWF9R?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "ultratech",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 315,
+    "dup_title": 155,
+    "too_old": 110,
+    "gate1_blocked": 15,
+    "gate2_blocked": 25,
+    "passed": 10,
+    "pass_rate": "6.2%",
+    "gate2_block_rate": "15.6%",
+    "gate2_samples": [
+      "Esparto resident files appeal against Vulcan Materials mining permit extension - Daily Democrat",
+      "Argus Research maintains Vulcan Materials at Buy, raises price target to $315 from $300 - TradingVie",
+      "US-based Vulcan Materials, awarded under 1% of damages sought, takes Mexico back to arbitration - Me",
+      "Esparto Resident Appeals Vulcan Mining Permit, Citing Public Health and Environmental Concerns - Dav",
+      "Vulcan Materials Company (1VMC.MI) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為UltraTech相關動態：「UltraTech Cement Appoints Abhishek Modi As Head Of Financ...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "UltraTech Cement Appoints Abhishek Modi As Head Of Finance And Commercial - T...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "UltraTech為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
