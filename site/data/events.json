@@ -1,5 +1,26 @@
 [
   {
+    "id": "heidelberg-2026-12-06-001",
+    "date": "2026-12-06",
+    "companies": [
+      "heidelberg"
+    ],
+    "topics": [
+      "earnings",
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Heidelberg Materials (XTRA:HEI) Stock May Be Undervalued On Its Earnings Power - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNMy1LQ1UzaGVCa2lBZUF0LTI2Rk13c0RfTEk4ak10azloRVNMbUFfM3JXWFV2OTd5MVAzWUYzVncxd0RfQjF2VzJOM29oZmoxMFN4Wnd1WHF5WGFvT0tyeS1qaDE3Ykx3dkZMM3pxWU",
+    "sources": [
+      {
+        "name": "heidelberg",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMy1LQ1UzaGVCa2lBZUF0LTI2Rk13c0RfTEk4ak10azloRVNMbUFfM3JXWFV2OTd5MVAzWUYzVncxd0RfQjF2VzJOM29oZmoxMFN4Wnd1WHF5WGFvT0tyeS1qaDE3Ykx3dkZMM3pxWUJPeU9VUlJZeXVyckZjSU1BVzlFVVVHamZZX3o5Mg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "ultratech-2026-12-05-001",
     "date": "2026-12-05",
     "companies": [
@@ -510,6 +531,26 @@
       {
         "name": "siam_cement",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1OHdJSnZaYjVGcjRQZ3dGVF9oVUZHdVJzR0lQMU5NdjUwWnl2a1A0LTZvSUxUMXRUdXVDNlZTcVpHREs0ZUlIV2J1cEM2LVlheTg0ck1meU9nV2NTQmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "vulcan-2026-12-03-016",
+    "date": "2026-12-03",
+    "companies": [
+      "vulcan"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Vulcan Materials xStock Price, VMCX Price, Live Charts, and Marketcap - Coinbase Singapore - Coinbase",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPSjh6cWFEWE1LSUM5OGRsTVZRVXhVODlPLTM1ZGhoNWVWSHlWMkZNLTRId3hwcnRmN0pfUUxWZkw4NDFkRWxzcUtjazduQUFBaEZtcjIyVWxOS0xpWkU1VlJ2c0RiTFdrdDJrdG9UeT",
+    "sources": [
+      {
+        "name": "vulcan",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSjh6cWFEWE1LSUM5OGRsTVZRVXhVODlPLTM1ZGhoNWVWSHlWMkZNLTRId3hwcnRmN0pfUUxWZkw4NDFkRWxzcUtjazduQUFBaEZtcjIyVWxOS0xpWkU1VlJ2c0RiTFdrdDJrdG9UeTVsWlRGTFdKb3BLUnU0WGxaYnlpYmFyUWhGY3Rsb0RhMGlFODNwM21PcGVhU2x5S2k3dlk5OVhadXFkMmVkRWZ6U2ZLTTVidw?oc=5",
         "type": "rss"
       }
     ]
