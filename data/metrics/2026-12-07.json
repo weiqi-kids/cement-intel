@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-07",
+  "total_events": 23,
+  "by_company": {
+    "thyssenkrupp": {
+      "count": 6,
+      "sentiment_avg": 0.0
+    },
+    "heidelberg": {
+      "count": 2,
+      "sentiment_avg": 0.5
+    },
+    "ultratech": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "siam_cement": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "earnings": {
+      "count": 14,
+      "sentiment_avg": 0.0
+    },
+    "guidance": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "inventory": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "raw_material_energy_cost": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    },
+    "capacity": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    },
+    "capacity_consolidation": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

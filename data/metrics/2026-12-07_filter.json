@@ -1,0 +1,16 @@
+{
+  "total_raw": 335,
+  "dup_title": 161,
+  "no_date": 0,
+  "too_old": 116,
+  "gate1_fail": 17,
+  "gate2_fail": 17,
+  "passed": 24,
+  "gate2_samples": [
+    "Esparto resident files appeal against Vulcan Materials mining permit extension - Daily Democrat",
+    "Argus Research maintains Vulcan Materials at Buy, raises price target to $315 from $300 - TradingVie",
+    "Vulcan: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
+    "Thyssenkrupp Steel seeks up to 40,000 metric tons of hydrogen a year starting in 2031 - Energies Med",
+    "Thyssenkrupp materials subsidiary accelis posts gains - www.marketscreener.com"
+  ]
+}
