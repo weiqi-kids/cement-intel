@@ -1,0 +1,16 @@
+{
+  "total_raw": 255,
+  "dup_title": 108,
+  "no_date": 0,
+  "too_old": 86,
+  "gate1_fail": 14,
+  "gate2_fail": 12,
+  "passed": 35,
+  "gate2_samples": [
+    "Esparto resident files appeal against Vulcan Materials mining permit extension - Daily Democrat",
+    "Argus Research maintains Vulcan Materials at Buy, raises price target to $315 from $300 - TradingVie",
+    "Vulcan: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
+    "Thyssenkrupp Expects More Cash Burn Despite Signs of Upturn - Bloomberg.com",
+    "Germany’s Thyssenkrupp warns of cash burn as auto crisis hits hard - شبكة تواصل الإخبارية"
+  ]
+}
