@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T23:06:39.050720Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-09-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Obituary for Emma Dorean Herman - DellaVecchia, Reilly, Smith & Boyd Funeral Home, Inc.",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ld1FxcWVmTHZweEx1Ui1EQ2dBSjh3MjlZbEdVWWhnb2c5UDQ2eGpzWVZjM20yajVRQWNOem40bmJFWE41RFkxRWFjeUlLSUNtMndQMGUtYw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "vulcan-2026-12-09-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Vulcan Materials upgraded by Berenberg with a new price target - Quantisnow",
+      "companies": [
+        "vulcan"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUG84ZEZ1WGM5djF4WmZlbzVOdURDaWJPWFg0Q0RneGF2VS0yS1JXVnRYU3VtVnFoTTV5eVlodDdzT2NuNlE2aXFvS1pmV0dYb1dOZ3Q1RHJfcWk0VkVjVXV5N0hqdnJyNl9NdW9oalVVSEdmSWEyaWxLS1BDMmhFcS1JNS1QdzNKY1c5X09hSmhuWER6a1NLazB4QTN3dWxmQkNUOGRhYTk?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "vulcan-2026-12-09-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Vulcan Materials stock posts upward price move as buyers dominate during moderate volatility - Traders Union",
+      "companies": [
+        "vulcan"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "inventory"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdnkxaDhlTVhaa3VmVlk5SGEzdGxaQWx0eDdiaHRXeG9YQ1d2d3ZHVzhqbHdKSDJjOVpmNUJLLVRSa1FtOEdFbm4zaG9WU1F6UG52ZVZtWmU4ZW1YYTgyVUpiNmFiX0VIaWFFdlBqaE9XSjNUb2ZrVGFGbG14LVN0bDYyenNEcVhEMGRObm5UN3M?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "thyssenkrupp-2026-12-09-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Thyssenkrupp's net profit falls to €28 million in FY 2025-26 amid challenging market conditions - SteelOrbis",
+      "companies": [
+        "thyssenkrupp"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbHVMWEstNFBCWFpJSVpWMnZGeVNaOGJGdzZwenp6OUNZckRlSEhXZWxaX2Ztd215V25mclY1MHpheVB6RDE2NGNvQVBQNWIwYnF6dWVVRWlUYnFmcGx3Y0l6V2xlazYwM2lNVTYtTnVhN3lVaTdjc2EtWlNCa2VCNGhUbjZ5RVkwQ3FaNmJaaXh0QUNzVmg3VTAyTTBnNmMtcnRzRm9NbVRSSVN1MDFwazcza0g1b1o5aUZwVTQxOGhuQTl3ZTdFQkhaWDF2aVJjQWtoWVZNZFlMc01KZUFKYWFqbHBFTWo4bWRv?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "thyssenkrupp-2026-12-09-008",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Thyssenkrupp expects better prospects for its steel business thanks to EU market protection - GMK Center",
+      "companies": [
+        "thyssenkrupp"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRnBnS3lUb294OEkxNEVmb3NtQU9ONFA4U3lLSGd0enlvUDNTcV9CeUppQlRydWFoVDUyclg2UVVwMEdTY2FlS2ZqaW16anFBeldwQTZOMENoODNaeW1tN2U4UjY0c0Q4ZVl4UG1NT1hMaV9CMlF0ZktrRC15bGJaRkd2U0MycFRZN05McXgwYjNrQkdqMmcyVzR0RXlyN2k0TGdZZU0xN2VpaF8wNmtuZHFCbGowbURSY2hV0gHAAUFVX3lxTFBLcWZmcGdvRTkweExUSjBhMHd3UERCYTBOdlE5bXBGcmkyeVVnY0JGOVFqOGNjZ0tXaTIzU1R2dHc3aUY0djhIZFRiRDhsOTFLaTVpODRkcFNkZ09iRS1OQjNZMTk0N1dkRTJ5UlpSZmlZMUMyWG14LVlxWkIyN2tpeVBRZ0JIaDVOT3p3eTJKVWVMdHJxUVF0UVI3SE9seW9HUUo2Umg0Q3JuREFtdXQtZjFpcHR0ZjRWelloaDFhMg?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 13,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.08,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capacity_consolidation": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "infrastructure_spending": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 23,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 21,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "vulcan",
+        "count": 4
+      },
+      {
+        "id": "thyssenkrupp",
+        "count": 3
+      },
+      {
+        "id": "heidelberg",
+        "count": 3
+      },
+      {
+        "id": "holcim",
+        "count": 2
+      },
+      {
+        "id": "anhui_conch",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 13
+      },
+      {
+        "id": "inventory",
+        "count": 2
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      },
+      {
+        "id": "capacity",
+        "count": 1
+      },
+      {
+        "id": "capacity_consolidation",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 305,
+    "dup_title": 144,
+    "too_old": 103,
+    "gate1_blocked": 13,
+    "gate2_blocked": 14,
+    "passed": 31,
+    "pass_rate": "19.3%",
+    "gate2_block_rate": "8.7%",
+    "gate2_samples": [
+      "Vulcan Materials Shares Rise After Berenberg Upgrade - marketscreener.com",
+      "Esparto resident files appeal against Vulcan Materials mining permit extension - Daily Democrat",
+      "Argus Research maintains Vulcan Materials at Buy, raises price target to $315 from $300 - TradingVie",
+      "Vulcan: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
+      "ThyssenKrupp (TKAMY) Upgraded to Strong Buy: Here's Why - Nasdaq"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 23 則事件，焦點為Vulcan Materials、蒂森克虜伯、海德堡材料相關動態：「Obituary for Emma Dorean Herman - DellaVecchia, Reilly, S...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Obituary for Emma Dorean Herman - DellaVecchia, Reilly, Smith & Boyd Funeral ...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Vulcan Materials upgraded by Berenberg with a new price target - Quantisnow（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "庫存話題出現 2 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

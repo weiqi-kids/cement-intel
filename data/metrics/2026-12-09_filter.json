@@ -1,0 +1,16 @@
+{
+  "total_raw": 305,
+  "dup_title": 144,
+  "no_date": 0,
+  "too_old": 103,
+  "gate1_fail": 13,
+  "gate2_fail": 14,
+  "passed": 31,
+  "gate2_samples": [
+    "Vulcan Materials Shares Rise After Berenberg Upgrade - marketscreener.com",
+    "Esparto resident files appeal against Vulcan Materials mining permit extension - Daily Democrat",
+    "Argus Research maintains Vulcan Materials at Buy, raises price target to $315 from $300 - TradingVie",
+    "Vulcan: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
+    "ThyssenKrupp (TKAMY) Upgraded to Strong Buy: Here's Why - Nasdaq"
+  ]
+}
