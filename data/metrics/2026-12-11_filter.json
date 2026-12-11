@@ -1,0 +1,16 @@
+{
+  "total_raw": 307,
+  "dup_title": 157,
+  "no_date": 0,
+  "too_old": 99,
+  "gate1_fail": 12,
+  "gate2_fail": 19,
+  "passed": 20,
+  "gate2_samples": [
+    "Vulcan Materials upgraded by BNP Paribas Exane with a new price target - Quantisnow",
+    "Esparto resident files appeal against Vulcan Materials mining permit extension - Daily Democrat",
+    "thyssenkrupp AG (TKA) Goldman Sachs Reports 5.05% Total Position - TradingView",
+    "ThyssenKrupp (TKAMY) Upgraded to Strong Buy: Here's Why - Nasdaq",
+    "Thyssenkrupp Expects More Cash Burn Despite Signs of Upturn - Bloomberg"
+  ]
+}
