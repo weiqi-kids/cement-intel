@@ -1,11 +1,11 @@
 {
-  "total_raw": 311,
-  "dup_title": 149,
+  "total_raw": 622,
+  "dup_title": 323,
   "no_date": 0,
-  "too_old": 93,
-  "gate1_fail": 10,
-  "gate2_fail": 24,
-  "passed": 35,
+  "too_old": 188,
+  "gate1_fail": 20,
+  "gate2_fail": 48,
+  "passed": 43,
   "gate2_samples": [
     "Vulcan Materials Co (VMC.DE) Analyst Insights, Price Targets & Recommendations - Yahoo Finance - Yah",
     "Vulcan Materials Co (VMC.DE) Analyst insights, Price targets and Recommendations - Yahoo Finance Aus",

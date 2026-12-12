@@ -1,29 +1,153 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T01:10:23.287393Z",
-  "top_events": [],
+  "generated_at": "2026-12-12T23:43:18.171574Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "thyssenkrupp-2026-12-12-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "thyssenkrupp (XTRA:TKA) The Latest Update Raises A Bigger Question - Yahoo Finance",
+      "companies": [
+        "thyssenkrupp"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTDFpU2VCNk1IeVNzUE5BMHJvY29QRDhaOXlNZWR5ck1takd1VGctZ1JJYlFGUlk1NURsOE54R2ZrVVkzc25SX3Y4ZWwtWjZ3eWd6dzlvNGtuZXEyejNOd0NFYnE5bnlzTzZlX09PTUNROWZjQWRRYVJOZmZldlkyQ2NPXzZscHRkRGgyb05oMDY0Vmdud0tIcE5pZEZaVUZsVEE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "ultratech-2026-12-12-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "UltraTech Cement Second Quarter Profit Down 23% From June-End Period - NDTV Profit",
+      "companies": [
+        "ultratech"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYnVhdEJRWldHdldEelkzalJhWXF1NWQxSUxGRkFncUN1OWI1RXdJZTkteVhPOUlnZ1NWSUFUMFpfTXRNc3lJWDFta2VjUXRuMUxQU0NoM2hiNGNsMnZ6a1JheWMtamZ6Xzl6U25DZTRIcnoyQkMtdFY2STRRd3RRakg4ZldNUHBpWkNCSmp4REJaUTFVMnAtTnFIVjFLa3l1V2NQQThZcWFTNTdNZld5a0Y2VU9zdHg5QW9taw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "taiheiyo-2026-12-12-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Taiheiyo Cement Corporation (THYCF) Seasonal returns chart - Yahoo Finance Australia",
+      "companies": [
+        "taiheiyo"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jODlPYUxqMVp1SE5Lc3owUC1EUnlrcm81aGd6M0l3NDVYQUlLOW9wdTQ2ajFvS1E4VUJuODlHcXgwN2V3NXJSRkZFcWF4Z2ZOcDgxNXl2SmxOcVY4Yk14akxTcw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "thyssenkrupp-2026-12-12-002",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Can Thyssenkrupp (XTRA:TKA) Trade At A Discount After Cash Flow Warning? - Yahoo Finance",
+      "companies": [
+        "thyssenkrupp"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaG0wNndaVTJQcDNvb19yVi12b0VSbmp4RXRGbUNBM3FPeWJ6dC1COGlfRWZCb2FjZjFtdUZqWjJPRlFFUzVOenE4Z1oxWWtSNVdjUl9KNnJfWFlOQUM3Y3Jrb2JCS3JUMWE2VU5MUGt3aTVBek9IQUJsUk04d2djSUtYZXcxUkJ1MS1WVklZc0JyRkxKa0hLcWhHNVpLUzFSNHpF?oc=5"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 4,
     "sentiment_distribution": {
       "positive": 0,
-      "neutral": 0,
-      "negative": 0
+      "neutral": 3,
+      "negative": 1
     },
-    "top_companies": [],
-    "top_topics": []
+    "top_companies": [
+      {
+        "id": "thyssenkrupp",
+        "count": 2
+      },
+      {
+        "id": "ultratech",
+        "count": 1
+      },
+      {
+        "id": "taiheiyo",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 3
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 311,
-    "dup_title": 149,
-    "too_old": 93,
-    "gate1_blocked": 10,
-    "gate2_blocked": 24,
-    "passed": 35,
-    "pass_rate": "21.6%",
-    "gate2_block_rate": "14.8%",
+    "total_raw": 622,
+    "dup_title": 323,
+    "too_old": 188,
+    "gate1_blocked": 20,
+    "gate2_blocked": 48,
+    "passed": 43,
+    "pass_rate": "14.4%",
+    "gate2_block_rate": "16.1%",
     "gate2_samples": [
       "Vulcan Materials Co (VMC.DE) Analyst Insights, Price Targets & Recommendations - Yahoo Finance - Yah",
       "Vulcan Materials Co (VMC.DE) Analyst insights, Price targets and Recommendations - Yahoo Finance Aus",
@@ -34,15 +158,15 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-12 無水泥產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 4 則事件，焦點為蒂森克虜伯、UltraTech、太平洋水泥相關動態：「thyssenkrupp (XTRA:TKA) The Latest Update Raises A Bigger...」。整體情緒偏負面，需留意潛在風險。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
-        "level": "green"
+        "text": "thyssenkrupp (XTRA:TKA) The Latest Update Raises A Bigger Question - Yahoo Fi...（財報）",
+        "level": "yellow"
       },
       {
-        "text": "建議持續監控後續發展動態。",
-        "level": "green"
+        "text": "UltraTech Cement Second Quarter Profit Down 23% From June-End Period - NDTV P...（財報）",
+        "level": "yellow"
       }
     ]
   },
