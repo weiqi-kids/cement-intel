@@ -1,0 +1,16 @@
+{
+  "total_raw": 311,
+  "dup_title": 149,
+  "no_date": 0,
+  "too_old": 93,
+  "gate1_fail": 10,
+  "gate2_fail": 24,
+  "passed": 35,
+  "gate2_samples": [
+    "Vulcan Materials Co (VMC.DE) Analyst Insights, Price Targets & Recommendations - Yahoo Finance - Yah",
+    "Vulcan Materials Co (VMC.DE) Analyst insights, Price targets and Recommendations - Yahoo Finance Aus",
+    "Repsol selects Thyssenkrupp Nucera for 150MW of alkaline electrolysers - gasworld",
+    "Thyssenkrupp Nucera - To Supply 150 MW Scalum Modules For Tarragona Electrolyzer - TradingView",
+    "Thyssenkrupp Expects More Cash Burn Despite Signs of Upturn - Bloomberg"
+  ]
+}
