@@ -1,0 +1,16 @@
+{
+  "total_raw": 292,
+  "dup_title": 162,
+  "no_date": 0,
+  "too_old": 97,
+  "gate1_fail": 10,
+  "gate2_fail": 20,
+  "passed": 3,
+  "gate2_samples": [
+    "Repsol selects Thyssenkrupp Nucera for 150MW of alkaline electrolysers - gasworld",
+    "Thyssenkrupp Adjusted EBIT of €804 Million in Fiscal Year 2025/2026 - Gasgoo",
+    "Thyssenkrupp Expects More Cash Burn Despite Signs of Upturn - Bloomberg",
+    "Thyssenkrupp Nucera - To Supply 150 MW Scalum Modules For Tarragona Electrolyzer - TradingView",
+    "Thyssenkrupp's steel, materials divisions in talks to form joint European processing venture - Reute"
+  ]
+}

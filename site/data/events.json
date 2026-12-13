@@ -704,6 +704,24 @@
     ]
   },
   {
+    "id": "heidelberg-2026-12-11-034",
+    "date": "2026-12-11",
+    "companies": [
+      "heidelberg"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Heidelberg Materials AG (0MG2.IL) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4UWs3WldjMW15bERZSzJJcl9rc2tNY0ltXzFEUFhtcVJLSDF3TWRWSW10UTNBVHljZ0ZuOVNXSjVhSjFvME8tRTFENkdyZ05KYkFmeHhJMkZoekhTamstUVJpM2ZSUQ?oc=5\" targe",
+    "sources": [
+      {
+        "name": "heidelberg",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4UWs3WldjMW15bERZSzJJcl9rc2tNY0ltXzFEUFhtcVJLSDF3TWRWSW10UTNBVHljZ0ZuOVNXSjVhSjFvME8tRTFENkdyZ05KYkFmeHhJMkZoekhTamstUVJpM2ZSUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "crh-2026-12-10-001",
     "date": "2026-12-10",
     "companies": [
@@ -1575,6 +1593,26 @@
     ]
   },
   {
+    "id": "siam_cement-2026-12-09-027",
+    "date": "2026-12-09",
+    "companies": [
+      "siam_cement"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "The Siam Cement Public Company Limited (SCC.BK) stock price, news, quote and history - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5scnBFNm1nRG5hdmV5MGNRYnAxTWdSbW1Cc3l6aVR6OGgxX3RueWlOZnFHRXhhelBqTl83V3VTdHcxQlU1TWoyaGlPejFYYklKUnlFOA?oc=5\" target=\"_blank\">The Siam Ceme",
+    "sources": [
+      {
+        "name": "siam_cement",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5scnBFNm1nRG5hdmV5MGNRYnAxTWdSbW1Cc3l6aVR6OGgxX3RueWlOZnFHRXhhelBqTl83V3VTdHcxQlU1TWoyaGlPejFYYklKUnlFOA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "crh-2026-12-08-001",
     "date": "2026-12-08",
     "companies": [
@@ -2322,6 +2360,26 @@
       {
         "name": "thyssenkrupp",
         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa1ZCZE5VenRlNlRkamFpX0REaTVwYThSX3hhd19USWtPWWJGLXRaZ3hMSEJIeEx4VFNhcWlkSUVBYmpIN1lhVFRpbFJoX1hiX0FBZjFhZnE4U1NieDZjRFZXVk85MjRhUm9EbVhKQktRMVo5UXRYV3lYVzA4emlab29XLTVXeHFhdVd1ZDFNNE94eGlkcGc2RVN5dS1yUEpYVG16aGpNMTN0VWMtWTg2MUtLSHlZaVpPVlF4ODM4dU8zenk1d2RGamFFT3ZoVEJYN3pLSmtPQ3RKcnM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-08-040",
+    "date": "2026-12-08",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "German steel giant Thyssenkrupp shares plunge on overhaul costs - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWhLR2ZrY1FzbHFWaDJicEc3dWZvYkdoNG9Ob0FUR0VfYWtaTDR2eVljbmVnczZwZHh2WHZuYU5raWZTazA4YW5OeFI3SW9qV01mcDhEWFdpUkQ3SnpRQjB1LWhNZHVSZUl6VlNTX0",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWhLR2ZrY1FzbHFWaDJicEc3dWZvYkdoNG9Ob0FUR0VfYWtaTDR2eVljbmVnczZwZHh2WHZuYU5raWZTazA4YW5OeFI3SW9qV01mcDhEWFdpUkQ3SnpRQjB1LWhNZHVSZUl6VlNTX0hOYXBlQzhjbFFvU0YybE1nNVlmbzlnLXR1Q2QyV3hBUjNldGtyREp5N3VGWTdBME1IUHVud0VR?oc=5",
         "type": "rss"
       }
     ]

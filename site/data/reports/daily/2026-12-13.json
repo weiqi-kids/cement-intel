@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:30:28.221104Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 292,
+    "dup_title": 162,
+    "too_old": 97,
+    "gate1_blocked": 10,
+    "gate2_blocked": 20,
+    "passed": 3,
+    "pass_rate": "2.3%",
+    "gate2_block_rate": "15.4%",
+    "gate2_samples": [
+      "Repsol selects Thyssenkrupp Nucera for 150MW of alkaline electrolysers - gasworld",
+      "Thyssenkrupp Adjusted EBIT of €804 Million in Fiscal Year 2025/2026 - Gasgoo",
+      "Thyssenkrupp Expects More Cash Burn Despite Signs of Upturn - Bloomberg",
+      "Thyssenkrupp Nucera - To Supply 150 MW Scalum Modules For Tarragona Electrolyzer - TradingView",
+      "Thyssenkrupp's steel, materials divisions in talks to form joint European processing venture - Reute"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-13 無水泥產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
