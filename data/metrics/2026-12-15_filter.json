@@ -1,0 +1,16 @@
+{
+  "total_raw": 304,
+  "dup_title": 144,
+  "no_date": 0,
+  "too_old": 92,
+  "gate1_fail": 16,
+  "gate2_fail": 12,
+  "passed": 40,
+  "gate2_samples": [
+    "Repsol selects Thyssenkrupp Nucera for 150MW of alkaline electrolysers - gasworld",
+    "Thyssenkrupp Adjusted EBIT of €804 Million in Fiscal Year 2025/2026 - Gasgoo",
+    "Thyssenkrupp Expects More Cash Burn Despite Signs of Upturn - Bloomberg",
+    "Thyssenkrupp Nucera - To Supply 150 MW Scalum Modules For Tarragona Electrolyzer - TradingView",
+    "thyssenkrupp AG (TKA) Goldman Sachs Reports 5.05% Total Position - TradingView"
+  ]
+}
