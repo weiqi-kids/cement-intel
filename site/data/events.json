@@ -1,5 +1,577 @@
 [
   {
+    "id": "unknown-2026-12-16-001",
+    "date": "2026-12-16",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Nucor, Ecolab among large-cap materials stocks with strongest momentum grades - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVlIyWUZHYVNjS2x6dzRJYWVFRlBnbUczT1VpZFlDeWhOMUd3Mk9IazlndW80NGg1RDVtaFVub2dYbEVwT0sxeEdrTTZ6Y2tteldfMUU2WUJqMVlaM0Q3V01YT3Fscml3d3R0bDBtcE",
+    "sources": [
+      {
+        "name": "vulcan",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVlIyWUZHYVNjS2x6dzRJYWVFRlBnbUczT1VpZFlDeWhOMUd3Mk9IazlndW80NGg1RDVtaFVub2dYbEVwT0sxeEdrTTZ6Y2tteldfMUU2WUJqMVlaM0Q3V01YT3Fscml3d3R0bDBtcE5BZmYwM1B5dXVMMEJjaExuTHJ2T0dsdzBrUnZmMTZaSW51TGhLVTZVT1MyR09yeU4zZXg1QnU4alFGcV9JR1FwSm1xcWVzMVpaSmJaTy1fNkZWcHNwSEVsam0xYzY5WnN1LWRtclFn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-16-002",
+    "date": "2026-12-16",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Thyssenkrupp Nucera Posts FY Loss - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE10Q2lja0hOUzJkSjZ6UTR0TFNBR05GTWd3dG9Lay13MjlnX2V6QVkwM2JUNTBvSGdVS3BNSU1jYVNSZzF0Zl9qZkFoR1RGVGdjaTROcFJpVzlpaWszaWxYUHdTaXFhcXdaUm1XS3NPcm",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10Q2lja0hOUzJkSjZ6UTR0TFNBR05GTWd3dG9Lay13MjlnX2V6QVkwM2JUNTBvSGdVS3BNSU1jYVNSZzF0Zl9qZkFoR1RGVGdjaTROcFJpVzlpaWszaWxYUHdTaXFhcXdaUm1XS3NPcmo0VWs?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-16-003",
+    "date": "2026-12-16",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "thyssenkrupp nucera: Record order momentum met hydrogen project losses; management expects FY 2026/2027 recovery - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowJBVV95cUxQTTNBNHBlY2tYS1Q2V2piTXJVMzAxbzJzcVRDaDF4dVpBYWhJanRvZlZXcGhsQ3VfM2NsSm1adERGTHV0NF81aU00TTA2czJ5S29NNGZiOUphZm1mRjJORVlYOVdmcHpCbzRHR0ZVOV",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQTTNBNHBlY2tYS1Q2V2piTXJVMzAxbzJzcVRDaDF4dVpBYWhJanRvZlZXcGhsQ3VfM2NsSm1adERGTHV0NF81aU00TTA2czJ5S29NNGZiOUphZm1mRjJORVlYOVdmcHpCbzRHR0ZVOVdGM05EUWtoblAtSTJkWURUdWFDTXpDNVFSYmVFQU43M1J4RUxacUhHRGtubkczSTlYcmFuWWRLYzQ1UDVicThjWThqR1dIWF9ua2RoS2JIOGNMMWtfX2dpSDdqdnlIcjJCZEpJbDBEblVKM3VzUkV2cExhLXprWE5FMk91WHg3SVR0UnRMdUxubDFibDZhSEEzNk9yVGh6MDlFTk1MTXBkSU1fN0xTZjZ6ejRodmN5a244clk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-16-004",
+    "date": "2026-12-16",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Thyssenkrupp Nucera orders up 61 percent to 559M euros - Fuel Cells Works",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdl9qdS1ZV0R1dWZXU2lyaE1lSXFpUDlBOHpBZDdVQ2FpYkxhcGFHVk9UYy1KTVV5bENVQVdrbkdfN0NZNkt2QlNoNWZ2eThvRGtwT2p4MkNSQXBhMWY4dnZZVWZWdHFZWGJ4T1BkZ0",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdl9qdS1ZV0R1dWZXU2lyaE1lSXFpUDlBOHpBZDdVQ2FpYkxhcGFHVk9UYy1KTVV5bENVQVdrbkdfN0NZNkt2QlNoNWZ2eThvRGtwT2p4MkNSQXBhMWY4dnZZVWZWdHFZWGJ4T1BkZ00xRmI2N3ZJVE5INW91T3B3NGlqWnBBRWYwRW85dHhZVU8tbjVSOHZOUHFRMGJyNk1MVXlCUGlEaDc2MndkRHc1eVdVMHNzSTBqUXJqOTZsaGJqNGJZdmhkSnlEN2R3SnJzUXR5dG5DSTc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-16-005",
+    "date": "2026-12-16",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Thyssenkrupp Nucera posts €146m annual net loss but new hydrogen electrolyser orders increase sevenfold - Hydrogen Insight",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWFNOeDhocTQ2d29rSnZmQllkeEhaSnJVNUNCbmtJOG51ZC03blllM0ZGSHpNZUUtaXZ4ZDJwZDg2WGZ2bDhYVnBXdTl4T1BVaGdFdE5vOVpwN0tlMVhweUtoM2k4V0RNZFNWS3Z5Rn",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWFNOeDhocTQ2d29rSnZmQllkeEhaSnJVNUNCbmtJOG51ZC03blllM0ZGSHpNZUUtaXZ4ZDJwZDg2WGZ2bDhYVnBXdTl4T1BVaGdFdE5vOVpwN0tlMVhweUtoM2k4V0RNZFNWS3Z5RnN2eExVVlJhYWlZYlNTUGJWNTBRdmYyeDFlR3hRRzdNaXJEdEZRMDhSQWRjMUZrNWNHcG9mQUhONm5KdjFJQkhxZVJxVVgzWmh5N0EtWmJjdnhidzlhN25ROWZNV2ZiTTJ6US1obFNPZ2ozOVExMFhJdXVVZS1zbnlmellfQlJfM1p0dw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-16-006",
+    "date": "2026-12-16",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "thyssenkrupp nucera Q4 2026 Earnings Call Is Live - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNUGY4Um9TcExtWkVVUmZkZGtHWUFDdFlxY09QYXhqNG1McTVoWVV3TTdnaDlqNFpwS1pSbU1LbkMxa0ZETXVLaVU0SFpRRnloMXBfXzJIYXl2LV96a3FSTE5SUlc1UUdTWG5IV29YOX",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUGY4Um9TcExtWkVVUmZkZGtHWUFDdFlxY09QYXhqNG1McTVoWVV3TTdnaDlqNFpwS1pSbU1LbkMxa0ZETXVLaVU0SFpRRnloMXBfXzJIYXl2LV96a3FSTE5SUlc1UUdTWG5IV29YOXYwUHBDY3l5R0NKaGJPRms5N0NuSGNFTnZJQXAyX2dSQjJWLXRRWlg5T2xkTVhXV1VtX0Z2RXpaX2Q1cjZnYTBkbE9kakZLNUNzUUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-16-007",
+    "date": "2026-12-16",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "thyssenkrupp nucera: Orders surged, but lower sales and one-time hydrogen costs drove EBIT to -€139m - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxNVFZEenhsaG8xbFJQNHQxWENtWXlXTmNyOUhKNW85b1ZpeFZYUXR3M0p2ZUUyQXBURm9IWTRKeld4VG5HaXJtandPX0JFU2ZHQ3BzUmZ5Y3BrWElmV0RPSWkya2tpcDh1OEc2aHdoaW",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNVFZEenhsaG8xbFJQNHQxWENtWXlXTmNyOUhKNW85b1ZpeFZYUXR3M0p2ZUUyQXBURm9IWTRKeld4VG5HaXJtandPX0JFU2ZHQ3BzUmZ5Y3BrWElmV0RPSWkya2tpcDh1OEc2aHdoaWk5R0JjQmRfV3UxZ0hrSDhBY3hYaDczcVR4aEoybXpHUEF0WmRxQlZGaXZJcVRyYTM1YVVJUUNlcF8zYklYaHo2cEIyQ29uYy1EM29sd1lPc2YxUUlKTFNhbXpuUlhRSGF1VV9oZEtXQ3JKcmt3dFNmYXc0T0o3SHR1LW0waTlHLXctdHZ4SHFaTkIwSi1UWlF3YzhNTldGellLTWM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-16-008",
+    "date": "2026-12-16",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "thyssenkrupp nucera: Order intake grew, but hydrogen project costs drove a EUR 139m EBIT loss - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxPZzRCZFNBRGdxWmxjQ1Y3QU1sMm9SZTFFVEZxbk9KQURHVTlnc3ZCb001bUhTWTBUM1dvdmJ4clNCejhNbURJMzZFTzJmZWc1eGxYQW42UWRtY3dkQUFHdnhOWTVid3NUdHN4VzBGa0",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZzRCZFNBRGdxWmxjQ1Y3QU1sMm9SZTFFVEZxbk9KQURHVTlnc3ZCb001bUhTWTBUM1dvdmJ4clNCejhNbURJMzZFTzJmZWc1eGxYQW42UWRtY3dkQUFHdnhOWTVid3NUdHN4VzBGa00wLVdvdkhHd0Fva1ZhUDJLRWdnanJQMGFNbDA1MnFpVHd3bDBsX21FTUJsOG44RkFCUnBlY1hhbERwaElqRFVpMXZ4NFl4YzJRRnBuZmY4T0NTU3BVb2w2SmYwVmEtdWRRck9IS2JPcnlsUkg1azhUOThoNG9VNGE0RVBMLXR4bThJNUN5amFlTzQ3c2VDMjJrX1FNag?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-16-009",
+    "date": "2026-12-16",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "thyssenkrupp nucera Significantly Increases Order Intake in Fiscal Year 2025/2026 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQenNIUWRXeE1CMkR3U0RUOEpZRUJSaHNiQ0ZOa3lTVWp0MnJQckc1YlNKSnNFbkFYQl9va0tYT0diRkRhUXZzNll2ajk1N3VrNGg1dDlQOG5JS2xHa3haVUNXbnRSdmFXb1JmN0ZzUk",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQenNIUWRXeE1CMkR3U0RUOEpZRUJSaHNiQ0ZOa3lTVWp0MnJQckc1YlNKSnNFbkFYQl9va0tYT0diRkRhUXZzNll2ajk1N3VrNGg1dDlQOG5JS2xHa3haVUNXbnRSdmFXb1JmN0ZzUkthTWlvYVBXQUtFTnZpZnFrOW80Zk9keDNjcTg3cHA2R0hNd1VhMnBGX3l3LUk1aWJiNUV4NEtGUmEwYTFaTEhfZWwza3RjbTlUTThhQVVHMTA2bFVHLWdXSGk0VGk5WGFY?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-16-010",
+    "date": "2026-12-16",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "thyssenkrupp nucera (NCH2) Reports €559M Orders, –€139M EBIT - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQYTY0QW5EQ2JLaEpFdGt4RGY3ZmhsTDB0b0tjX0ZKcUZ4R2VPSV9EYV9qaGhtdkVSeE9YbXAzQ29LT3NiY09PQW5PWDl0VTU5b0czVzRqTHRhejE4YXB3ejZ5XzJyNmpkM180b3FmQn",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYTY0QW5EQ2JLaEpFdGt4RGY3ZmhsTDB0b0tjX0ZKcUZ4R2VPSV9EYV9qaGhtdkVSeE9YbXAzQ29LT3NiY09PQW5PWDl0VTU5b0czVzRqTHRhejE4YXB3ejZ5XzJyNmpkM180b3FmQnBpN0l0QTJiak80dzVLS1ViYnAzZDVfLXd5ZWx3LWkzTXZKZ2lkLTNaSXpZWmxMbjhqSnRUM3FEOGU3bnBwWUhaXzkwblJNa28?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-16-011",
+    "date": "2026-12-16",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "thyssenkrupp nucera: Order intake advanced, but gH₂ losses drove FY EBIT to -€139m - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdkIteEJScVhGSFF4NVhGRzNUUUdQeGx2ZGlkaEQ0alRONURCU3lQa08xTWN6UEIwT3NUX0dtS0Q3NDRhSHpPT1FQclA4NVFRN2FiZFkzVVdJbTVOWV9rcWVoOERUcDUxeHlCcVdXN0",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdkIteEJScVhGSFF4NVhGRzNUUUdQeGx2ZGlkaEQ0alRONURCU3lQa08xTWN6UEIwT3NUX0dtS0Q3NDRhSHpPT1FQclA4NVFRN2FiZFkzVVdJbTVOWV9rcWVoOERUcDUxeHlCcVdXN0xXY1RuQ1pBVG9EOThWdmlGXzBQT1k4b21EYTM2eVlYUGhqbXFOb3diQlg3TDVORktUcEs3aXJGbWZ5SlAxX2xFemJwczc1bkRpNzJVNkVsYkg4Z0cxUERkVXFTSlBLZjVSak5kX254VEJmTF95V3MzVE1vZ3RVcG5MSS1nZmFFR2RzZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-16-012",
+    "date": "2026-12-16",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings",
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "Thyssenkrupp Nucera - Outlook 2026/2027 Group Order Intake Between EUR 450 Million And 800 Million - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYlZPQ09hZnFKV0Rodk85MVl6WDlRVHlsVUJ4NUgxUGRLQjdDZ1lhdlFDTHZ4RThOMUtQS2pfRTJtci1nRGpkanZhQ0RVRWN6Qjc4U0gtMUNHYm5oYlJXSElhWTYwUEpnRHd5dnVoN0",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYlZPQ09hZnFKV0Rodk85MVl6WDlRVHlsVUJ4NUgxUGRLQjdDZ1lhdlFDTHZ4RThOMUtQS2pfRTJtci1nRGpkanZhQ0RVRWN6Qjc4U0gtMUNHYm5oYlJXSElhWTYwUEpnRHd5dnVoN000VG42TE1hQWNrM0d3aklnQl9JdVNDZ1ZrRkg3LUQ2bVFRVmxaNnUxbUpSMDh4dVBpV2N3c3NHem1xVzhBblhwd1oxNmRMekRuOHZPalpLRGRZQTZWRV9nWUV6UmFGeDh1QTY0VTF4aXFVelZXeDRVRVZfcnh6dENRcEZ0Z0lQVFpjUXV1LVdGZFZn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-16-013",
+    "date": "2026-12-16",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings",
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "Thyssenkrupp Nucera Defies Tepid Outlook - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPTE9PdkduWUdmdG9YR2pPRGtOZFBET1E1UldwUFlIcFFLQjYyUms3eXh5T1oycG1pcGpBclRCeXNmeEdoeG9VWmY5RFpRaUpQdXZOeklRTHhMQ29WZHJQOHhqb2pqU1hHTnBPT2FlT3",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTE9PdkduWUdmdG9YR2pPRGtOZFBET1E1UldwUFlIcFFLQjYyUms3eXh5T1oycG1pcGpBclRCeXNmeEdoeG9VWmY5RFpRaUpQdXZOeklRTHhMQ29WZHJQOHhqb2pqU1hHTnBPT2FlT3kyMlpsQVRiTW1sVkVQQkE3eFUxOWQwWGZPVXk1bloyclJ6VUhrTm9uaQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "holcim-2026-12-16-014",
+    "date": "2026-12-16",
+    "companies": [
+      "holcim"
+    ],
+    "topics": [
+      "carbon_emissions",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Holcim secures up to €1.978B German grant for cement carbon capture - Dealroom",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOVXEwcWMwSUpjR2lGYndiaDBEMzZILUl2aGE1Z01pVjJqWU55Wlo0REV5eGpEM0FGeEJZQUJhY1JYUUZRdnRxdk5BY3RZWkNGNXg2ZWozN05QTkJIY1hGNkZ0bUthQ3MzWFNfLUJEQ3",
+    "sources": [
+      {
+        "name": "holcim",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVXEwcWMwSUpjR2lGYndiaDBEMzZILUl2aGE1Z01pVjJqWU55Wlo0REV5eGpEM0FGeEJZQUJhY1JYUUZRdnRxdk5BY3RZWkNGNXg2ZWozN05QTkJIY1hGNkZ0bUthQ3MzWFNfLUJEQ3NQQ0V3djZkRUo0dk5CQTBQUXV4VWVuNElZQnpOZmtQb2Ywb3RpRUphbDRYZVNIRVJ3dnc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "holcim-2026-12-16-015",
+    "date": "2026-12-16",
+    "companies": [
+      "holcim"
+    ],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "Holcim Wins $2.1 Billion German Carbon Contract for Lägerdorf Capture Plant - ESG News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE92WE5laXBsSEkxa1o3SlB0aTZoVU02aWpxeFlBVUxyZDBJckg5ekJadTVsOWtVbms0NTFzTGZDYXk2cml6VVNyZXFtX0pfQk1uTUpIS2dWTW93TmdxSkFkZDN3di1hSXJRa1loSXB4by",
+    "sources": [
+      {
+        "name": "holcim",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92WE5laXBsSEkxa1o3SlB0aTZoVU02aWpxeFlBVUxyZDBJckg5ekJadTVsOWtVbms0NTFzTGZDYXk2cml6VVNyZXFtX0pfQk1uTUpIS2dWTW93TmdxSkFkZDN3di1hSXJRa1loSXB4by1zZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "holcim-2026-12-16-016",
+    "date": "2026-12-16",
+    "companies": [
+      "holcim"
+    ],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "Holcim secures up to EUR1.98bn for Lägerdorf carbon capture - CemNet.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTUZQaDZqSHQzNVlSZ2RyYkZwU0F6RGxWRk5Sa1dudlotam0zSkFFZmZmZkNLa2pmMF9WeFB1MklPUjhRUG5GdE9vZjlvUkhRcWp4d0s1VFFpbUhfdl9ma0g4MTBiOWRYSXNvN29qaG",
+    "sources": [
+      {
+        "name": "holcim",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTUZQaDZqSHQzNVlSZ2RyYkZwU0F6RGxWRk5Sa1dudlotam0zSkFFZmZmZkNLa2pmMF9WeFB1MklPUjhRUG5GdE9vZjlvUkhRcWp4d0s1VFFpbUhfdl9ma0g4MTBiOWRYSXNvN29qaG1VRmNRazU0ZDBhbXpTWkFOUVhEN2YtSUlCVnV0U0xYU0JUakFZNENnR3U0WG5UdU1feVBIQXVRMms?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "asia_cement-2026-12-16-017",
+    "date": "2026-12-16",
+    "companies": [
+      "asia_cement"
+    ],
+    "topics": [
+      "carbon_emissions",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Asia Cement joins Taiwan’s carbon trading pilot - CemNet.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0FYckFHQ1JDWTZwU2t5X3VESjNhMi1Wd0hfbTNLaEVyeWZjYVNnbFBqS2hNbmtKdGJWQm1LR3l0aTRTMHB5cGstaVZub3BlaHM4S01tZTlXWV9NTmJyM3ZULXQwWWdSaU9zd19Eb0",
+    "sources": [
+      {
+        "name": "asia_cement",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0FYckFHQ1JDWTZwU2t5X3VESjNhMi1Wd0hfbTNLaEVyeWZjYVNnbFBqS2hNbmtKdGJWQm1LR3l0aTRTMHB5cGstaVZub3BlaHM4S01tZTlXWV9NTmJyM3ZULXQwWWdSaU9zd19Eb085UzFmVkoxQ2I4N3RaeUQ2eS1RNGhneUZNLXpLcE9GNWtYTm90SlpEUw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ultratech-2026-12-16-018",
+    "date": "2026-12-16",
+    "companies": [
+      "ultratech"
+    ],
+    "topics": [
+      "cement_pricing",
+      "capacity",
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "UltraTech’s capacity expansion threatens to delay cement price recovery - Livemint",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY3NfbDllS2l5NmZreEFCUndodC1RRG1IT0FIUUFSRzl2QTlGUS1jX01Wazh6NTFTbjkzVFY2b2dWYVhSdDQtWmEtVWs5aDFhelY0Y1p0eURhbW5BdXRPMy1FOVNVa0RNQmllZFlXaW",
+    "sources": [
+      {
+        "name": "ultratech",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY3NfbDllS2l5NmZreEFCUndodC1RRG1IT0FIUUFSRzl2QTlGUS1jX01Wazh6NTFTbjkzVFY2b2dWYVhSdDQtWmEtVWs5aDFhelY0Y1p0eURhbW5BdXRPMy1FOVNVa0RNQmllZFlXaWJvSWFib0dtWUZKRHNoWXBFR1BmbE1ZTEx0bUFCWWREUV9GZVpVNEprZmoyNmRBQ3poQi1mYTR4WlZYNlRHSTl0dllZbEltSlBjS2gwME1pTzEtMm43Mk9QMFBZam1SX1BnOEHSAdcBQVVfeXFMT210YlhxbG5EdThHOW55QkhvR2YyUWVGZFVYWGpIbEhJQVJQSmliZlQ2d01XSTA3ak4wTjdZcHJZVHB6R2szZUVNVHRYU1BzRVNOZU5kRHlfVXVqVlZJanhldEVMM0hHOGMzY2FnTmYwMS02Qk9YTUhMa21IMzdoVDRzR0hWY2tJV1NPdEJCOVVJX1IxUFNrOEFsNjV4TU40VmVDdTB1NGhFV1RGSTNWd3AzWS1tOWdXUnZyZVpCR21pRUF5S2wwaGhRdU4wYkJueDF4d2lYVjA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ultratech-2026-12-16-019",
+    "date": "2026-12-16",
+    "companies": [
+      "ultratech"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Sumit Lale takes on the role of Chief Information Security Officer at UltraTech Cement - CIO&Leader",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPWHNlN2UtckNvUldKOUUzTFpUa0xyWkJQb3dRSndUYmFuTUVLR0pjRXNRY0h0a1pkRnBsNDQzTzdTSUpXazUzN0RxMF9zWm83Y0xMR2VJN1pNVExQdFI1ZGRJV0ZDSzE5eHRZa3ZRRn",
+    "sources": [
+      {
+        "name": "ultratech",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWHNlN2UtckNvUldKOUUzTFpUa0xyWkJQb3dRSndUYmFuTUVLR0pjRXNRY0h0a1pkRnBsNDQzTzdTSUpXazUzN0RxMF9zWm83Y0xMR2VJN1pNVExQdFI1ZGRJV0ZDSzE5eHRZa3ZRRnZCbE5FRGVCUjYyUk0tMjB1NGRjaDdnWWl3T3dtZzc2MzBSM1lxMTdlcXRXU0k5bV9lZGUxcjJzZTk3NlNsZWg2d0lLXy03ZDA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ultratech-2026-12-16-020",
+    "date": "2026-12-16",
+    "companies": [
+      "ultratech"
+    ],
+    "topics": [
+      "capacity",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "UltraTech Cement to Invest Rs. 137.79 bn in Capacity Expansion - Construction World",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUE4TncwS0E2RkJCTzR6Q1FaV1M1M3lYRnVOMzNNWktUZmVhaWFSQ3RmU2U3QTNFN1hQS3liYUZMaHVscmIxR2NGdDNpbHMzc1BkM0ZCTjNPZkZPVFVnT1lESkJSU3VBblc5ejdMek",
+    "sources": [
+      {
+        "name": "ultratech",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUE4TncwS0E2RkJCTzR6Q1FaV1M1M3lYRnVOMzNNWktUZmVhaWFSQ3RmU2U3QTNFN1hQS3liYUZMaHVscmIxR2NGdDNpbHMzc1BkM0ZCTjNPZkZPVFVnT1lESkJSU3VBblc5ejdMek5UVTNFQmtGTmd1NW5LVDVOZUxpd0dYWGxycWlwd0FSeGpjSzAyLXhPTURHRENmZVRucFAtbjdzWkUxZ0dxNU1YSzhSZ3Q?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "holcim-2026-12-16-021",
+    "date": "2026-12-16",
+    "companies": [
+      "holcim"
+    ],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "Holcim secures up to EUR1.98bn for Lägerdorf carbon capture",
+    "summary": "  Holcim  has secured a carbon contract for difference worth up to EUR1.978bn (US$2.12bn) for its  Lägerdorf  cement works in northern Germany. The company d...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182631/holcim-secures-up-to-eur1-98bn-for-l-gerdorf-carbon-capture.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-16-022",
+    "date": "2026-12-16",
+    "companies": [],
+    "topics": [
+      "raw_material_energy_cost"
+    ],
+    "impact": "neutral",
+    "title": "Cement Ozarów to add 9.5MW solar farm at Karsy",
+    "summary": "   Cement Ozarów  is adding a 9.5MW solar farm to supply electricity to its integrated cement works at Karsy, Poland. Quanta Energy is building the installat...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182636/cement-ozar-w-to-add-9-5mw-solar-farm-at-karsy.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-16-023",
+    "date": "2026-12-16",
+    "companies": [],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "Isometric launches registry for low-carbon cement certificates",
+    "summary": "  Isometric has launched its Green Materials Registry, with Canadian cement technology developer CURA and Swedish building materials producer Paebbl joining ...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182635/isometric-launches-registry-for-low-carbon-cement-certificates.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "asia_cement-2026-12-16-024",
+    "date": "2026-12-16",
+    "companies": [
+      "asia_cement"
+    ],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "Asia Cement joins Taiwan’s carbon trading pilot",
+    "summary": "  Asia Cement Corp (ACC)  has joined Taiwan’s pilot emissions trading scheme, which will run in 2027 and 2028. The trial will allow the producer to test how ...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182634/asia-cement-joins-taiwan-s-carbon-trading-pilot.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-16-025",
+    "date": "2026-12-16",
+    "companies": [],
+    "topics": [
+      "raw_material_energy_cost",
+      "capacity"
+    ],
+    "impact": "neutral",
+    "title": "Hubei consults on four phosphogypsum projects with 3Mta clinker capacity",
+    "summary": " China’s Hubei province has opened consultation on four projects that would produce sulphuric acid and cement clinker from phosphogypsum, a by-product of pho...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182632/hubei-consults-on-four-phosphogypsum-projects-with-3mta-clinker-capacity.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "holcim-2026-12-16-026",
+    "date": "2026-12-16",
+    "companies": [
+      "holcim"
+    ],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "Holcim secures 15-year carbon contract for Lägerdorf CCS project",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/Holcim_2021_Logo_Wall_1500.jpg\" /></p><p><strong>Germany:</strong> Holcim has secured a 15-year Carbon Contract for Difference (CCfD) for its Carb",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21615-holcim-secures-15-year-carbon-contract-for-laegerdorf-ccs-project",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-16-027",
+    "date": "2026-12-16",
+    "companies": [],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "Molins joins CDP A List for climate and water security",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/molins-barcelona-plant-1500.jpg\" /></p><p><strong>Spain:</strong> Molins has joined CDP’s A List for the first time, securing the highest rating f",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21614-molins-joins-cdp-a-list-for-climate-and-water-security",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-16-028",
+    "date": "2026-12-16",
+    "companies": [],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "CMA calls for industry-specific CO₂ contract tenders",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/Co2-slider-1500.jpg\" /></p><p><strong>Germany:</strong> The Carbon Management Alliance (CMA) has called for industry-specific tender segments and ",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21613-cma-calls-for-industry-specific-co-contract-tenders",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-16-029",
+    "date": "2026-12-16",
+    "companies": [],
+    "topics": [
+      "carbon_emissions",
+      "raw_material_energy_cost"
+    ],
+    "impact": "positive",
+    "title": "Hoffmann Green partners with SEG-FAYAT on low-carbon construction",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/clinker-1500.jpg\" /></p><p><strong>France:</strong> Hoffmann Green Cement Technologies has signed a partnership with SEG-FAYAT to expand the use o",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21612-hoffmann-green-partners-with-seg-fayat-on-low-carbon-construction",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "ultratech-2026-12-15-001",
     "date": "2026-12-15",
     "companies": [
@@ -699,6 +1271,24 @@
     ]
   },
   {
+    "id": "ultratech-2026-12-15-036",
+    "date": "2026-12-15",
+    "companies": [
+      "ultratech"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "UltraTech Cement slips Tuesday, underperforms market - MarketWatch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVNzQi02NGFwVjVxMl9FbXRnWlpvUEVqeTRLTWdnTHNOd3ZPQWhpZ09EalpoVGQzMXBReHJ2YWxCN1A4dkxLOHE4bVZnRkpRSGdQOTB2djhkWUVXQTBnclJGbEJSd0xjOFU4ZS1XNH",
+    "sources": [
+      {
+        "name": "ultratech",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVNzQi02NGFwVjVxMl9FbXRnWlpvUEVqeTRLTWdnTHNOd3ZPQWhpZ09EalpoVGQzMXBReHJ2YWxCN1A4dkxLOHE4bVZnRkpRSGdQOTB2djhkWUVXQTBnclJGbEJSd0xjOFU4ZS1XNHdIbGZFa3FZclJOYWhMbVpNNXF4M1l1eVpqejVxVy1mU00yTlRuM0k5cFFUTGZsX1lOR0k4VEFTN1hpTVU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "vulcan-2026-12-14-001",
     "date": "2026-12-14",
     "companies": [
@@ -1199,6 +1789,42 @@
       {
         "name": "ultratech",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUUl4ZUhWbFVxcWIyZ3VZclVaNm1hOVBXbW83VFlHUS03OFd1S2tEbWF1bVpxYUM0YUp3dHptS1JfRVpKTDk0OXF2MnkxUi1QbWQ1b2RtNXB1dkt1YW9RZmF2RFFkczNjUGk3Q3NvTW5MZ2JtOWc5d0lOUXpwZ1poTXBkaHM4aXhub0FnVXh5WGpRcTFFdVJCMThFQ0ZTbzFzWjAyOU56ODhuN3kteG5iUTJQanZzclFiV1BNTnRJTFh3aU0wU0F1ZV9xMFk2RE0t?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-027",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "Carbon-Storing Concrete - Agg-Net",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNZFJ3RTYxSFRmMVh3eGhHTU1PbXBJZVhQSWF2M3BmY0dlX1NkNzBjZUtzbW16RDdHUmlJYkc4RWViNmszZXEzcGhKQmotZzRCMXAtWHBtSjFVa3pwZThxTG1LQlZSYlhOckV3ZmtnZE",
+    "sources": [
+      {
+        "name": "holcim",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZFJ3RTYxSFRmMVh3eGhHTU1PbXBJZVhQSWF2M3BmY0dlX1NkNzBjZUtzbW16RDdHUmlJYkc4RWViNmszZXEzcGhKQmotZzRCMXAtWHBtSjFVa3pwZThxTG1LQlZSYlhOckV3ZmtnZEtaN3ViWFNPRGY0WEdhT25OdQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-028",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Birla Plans $1.5 Billion Cement Boost as Adani Fight Intensifies - Bloomberg.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ0tTQlVQQjdOblh2Q1BoeDBmcTRyODB6SzBGS24wQlZzdmNJOXhuMk9nS2c1OVdoTFZqUW1NRDhhS2Z1TXVIZmhOd3oySEk5MVljSC1zUXZncDJsY3VkN3JEUGRqdjFmU3RpZ3pLN0",
+    "sources": [
+      {
+        "name": "ultratech",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ0tTQlVQQjdOblh2Q1BoeDBmcTRyODB6SzBGS24wQlZzdmNJOXhuMk9nS2c1OVdoTFZqUW1NRDhhS2Z1TXVIZmhOd3oySEk5MVljSC1zUXZncDJsY3VkN3JEUGRqdjFmU3RpZ3pLN0ZhelBDNjdNbDVvVUJ3TDBCeUZQcVlHM3dSOEg4Q01nYU5aajZvVmpFbFVYdHpIVFJFdTJDRnotMExxV0NNVmZCOG9xZC0?oc=5",
         "type": "rss"
       }
     ]

@@ -1,29 +1,267 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:29:04.787894Z",
-  "top_events": [],
+  "generated_at": "2026-12-16T18:40:21.160435Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "thyssenkrupp-2026-12-16-002",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Thyssenkrupp Nucera Posts FY Loss - Nasdaq",
+      "companies": [
+        "thyssenkrupp"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10Q2lja0hOUzJkSjZ6UTR0TFNBR05GTWd3dG9Lay13MjlnX2V6QVkwM2JUNTBvSGdVS3BNSU1jYVNSZzF0Zl9qZkFoR1RGVGdjaTROcFJpVzlpaWszaWxYUHdTaXFhcXdaUm1XS3NPcmo0VWs?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "thyssenkrupp-2026-12-16-008",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "thyssenkrupp nucera: Order intake grew, but hydrogen project costs drove a EUR 139m EBIT loss - TradingView",
+      "companies": [
+        "thyssenkrupp"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZzRCZFNBRGdxWmxjQ1Y3QU1sMm9SZTFFVEZxbk9KQURHVTlnc3ZCb001bUhTWTBUM1dvdmJ4clNCejhNbURJMzZFTzJmZWc1eGxYQW42UWRtY3dkQUFHdnhOWTVid3NUdHN4VzBGa00wLVdvdkhHd0Fva1ZhUDJLRWdnanJQMGFNbDA1MnFpVHd3bDBsX21FTUJsOG44RkFCUnBlY1hhbERwaElqRFVpMXZ4NFl4YzJRRnBuZmY4T0NTU3BVb2w2SmYwVmEtdWRRck9IS2JPcnlsUkg1azhUOThoNG9VNGE0RVBMLXR4bThJNUN5amFlTzQ3c2VDMjJrX1FNag?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "thyssenkrupp-2026-12-16-011",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "thyssenkrupp nucera: Order intake advanced, but gH₂ losses drove FY EBIT to -€139m - TradingView",
+      "companies": [
+        "thyssenkrupp"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdkIteEJScVhGSFF4NVhGRzNUUUdQeGx2ZGlkaEQ0alRONURCU3lQa08xTWN6UEIwT3NUX0dtS0Q3NDRhSHpPT1FQclA4NVFRN2FiZFkzVVdJbTVOWV9rcWVoOERUcDUxeHlCcVdXN0xXY1RuQ1pBVG9EOThWdmlGXzBQT1k4b21EYTM2eVlYUGhqbXFOb3diQlg3TDVORktUcEs3aXJGbWZ5SlAxX2xFemJwczc1bkRpNzJVNkVsYkg4Z0cxUERkVXFTSlBLZjVSak5kX254VEJmTF95V3MzVE1vZ3RVcG5MSS1nZmFFR2RzZw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "ultratech-2026-12-16-018",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "涉及產能"
+      ],
+      "title": "UltraTech’s capacity expansion threatens to delay cement price recovery - Livemint",
+      "companies": [
+        "ultratech"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "cement_pricing",
+        "capacity",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY3NfbDllS2l5NmZreEFCUndodC1RRG1IT0FIUUFSRzl2QTlGUS1jX01Wazh6NTFTbjkzVFY2b2dWYVhSdDQtWmEtVWs5aDFhelY0Y1p0eURhbW5BdXRPMy1FOVNVa0RNQmllZFlXaWJvSWFib0dtWUZKRHNoWXBFR1BmbE1ZTEx0bUFCWWREUV9GZVpVNEprZmoyNmRBQ3poQi1mYTR4WlZYNlRHSTl0dllZbEltSlBjS2gwME1pTzEtMm43Mk9QMFBZam1SX1BnOEHSAdcBQVVfeXFMT210YlhxbG5EdThHOW55QkhvR2YyUWVGZFVYWGpIbEhJQVJQSmliZlQ2d01XSTA3ak4wTjdZcHJZVHB6R2szZUVNVHRYU1BzRVNOZU5kRHlfVXVqVlZJanhldEVMM0hHOGMzY2FnTmYwMS02Qk9YTUhMa21IMzdoVDRzR0hWY2tJV1NPdEJCOVVJX1IxUFNrOEFsNjV4TU40VmVDdTB1NGhFV1RGSTNWd3AzWS1tOWdXUnZyZVpCR21pRUF5S2wwaGhRdU4wYkJueDF4d2lYVjA?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "ultratech-2026-12-16-020",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "涉及產能"
+      ],
+      "title": "UltraTech Cement to Invest Rs. 137.79 bn in Capacity Expansion - Construction World",
+      "companies": [
+        "ultratech"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capacity",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUE4TncwS0E2RkJCTzR6Q1FaV1M1M3lYRnVOMzNNWktUZmVhaWFSQ3RmU2U3QTNFN1hQS3liYUZMaHVscmIxR2NGdDNpbHMzc1BkM0ZCTjNPZkZPVFVnT1lESkJSU3VBblc5ejdMek5UVTNFQmtGTmd1NW5LVDVOZUxpd0dYWGxycWlwd0FSeGpjSzAyLXhPTURHRENmZVRucFAtbjdzWkUxZ0dxNU1YSzhSZ3Q?oc=5"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "earnings": {
+      "today": 16,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.23,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "carbon_emissions": {
+      "today": 11,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.05,
+      "sentiment_7d_avg": null
+    },
+    "cement_pricing": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.17,
+      "sentiment_7d_avg": null
+    },
+    "raw_material_energy_cost": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 29,
     "sentiment_distribution": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0
+      "positive": 2,
+      "neutral": 22,
+      "negative": 5
     },
-    "top_companies": [],
-    "top_topics": []
+    "top_companies": [
+      {
+        "id": "thyssenkrupp",
+        "count": 12
+      },
+      {
+        "id": "holcim",
+        "count": 5
+      },
+      {
+        "id": "ultratech",
+        "count": 3
+      },
+      {
+        "id": "asia_cement",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 16
+      },
+      {
+        "id": "carbon_emissions",
+        "count": 11
+      },
+      {
+        "id": "capacity",
+        "count": 3
+      },
+      {
+        "id": "raw_material_energy_cost",
+        "count": 3
+      },
+      {
+        "id": "guidance",
+        "count": 2
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 314,
-    "dup_title": 152,
-    "too_old": 104,
-    "gate1_blocked": 16,
-    "gate2_blocked": 13,
-    "passed": 29,
-    "pass_rate": "17.9%",
-    "gate2_block_rate": "8.0%",
+    "total_raw": 628,
+    "dup_title": 313,
+    "too_old": 200,
+    "gate1_blocked": 28,
+    "gate2_blocked": 26,
+    "passed": 61,
+    "pass_rate": "19.4%",
+    "gate2_block_rate": "8.3%",
     "gate2_samples": [
       "thyssenkrupp nucera to supply 150 MW of electrolyzers to Repsol and Enagás Renovable in Tarragona - ",
       "Repsol selects Thyssenkrupp Nucera for 150MW of alkaline electrolysers - gasworld",
@@ -34,15 +272,19 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-16 無水泥產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 29 則事件，焦點為蒂森克虜伯、Holcim、UltraTech相關動態：「Thyssenkrupp Nucera Posts FY Loss - Nasdaq」。整體情緒偏負面，需留意潛在風險。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
-        "level": "green"
+        "text": "Thyssenkrupp Nucera Posts FY Loss - Nasdaq（財報）",
+        "level": "red"
       },
       {
-        "text": "建議持續監控後續發展動態。",
-        "level": "green"
+        "text": "thyssenkrupp nucera: Order intake grew, but hydrogen project costs drove a EU...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "庫存話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
       }
     ]
   },

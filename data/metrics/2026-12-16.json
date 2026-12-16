@@ -1,8 +1,54 @@
 {
   "date": "2026-12-16",
-  "total_events": 0,
-  "by_company": {},
-  "by_topic": {},
+  "total_events": 29,
+  "by_company": {
+    "thyssenkrupp": {
+      "count": 12,
+      "sentiment_avg": -0.23
+    },
+    "holcim": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    },
+    "asia_cement": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "ultratech": {
+      "count": 3,
+      "sentiment_avg": -0.17
+    }
+  },
+  "by_topic": {
+    "earnings": {
+      "count": 16,
+      "sentiment_avg": -0.23
+    },
+    "inventory": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "guidance": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "carbon_emissions": {
+      "count": 11,
+      "sentiment_avg": 0.05
+    },
+    "cement_pricing": {
+      "count": 1,
+      "sentiment_avg": -0.5
+    },
+    "capacity": {
+      "count": 3,
+      "sentiment_avg": -0.17
+    },
+    "raw_material_energy_cost": {
+      "count": 3,
+      "sentiment_avg": 0.17
+    }
+  },
   "baselines_used": {
     "companies": {},
     "topics": {}

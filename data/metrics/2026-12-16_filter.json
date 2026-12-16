@@ -1,11 +1,11 @@
 {
-  "total_raw": 314,
-  "dup_title": 152,
+  "total_raw": 628,
+  "dup_title": 313,
   "no_date": 0,
-  "too_old": 104,
-  "gate1_fail": 16,
-  "gate2_fail": 13,
-  "passed": 29,
+  "too_old": 200,
+  "gate1_fail": 28,
+  "gate2_fail": 26,
+  "passed": 61,
   "gate2_samples": [
     "thyssenkrupp nucera to supply 150 MW of electrolyzers to Repsol and Enagás Renovable in Tarragona - ",
     "Repsol selects Thyssenkrupp Nucera for 150MW of alkaline electrolysers - gasworld",

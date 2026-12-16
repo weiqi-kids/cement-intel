@@ -1,50 +1,50 @@
 {
   "vulcan": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6779,
+    "latest": "2026-12-16",
+    "count": 6780,
     "history_complete": true
   },
   "martin_marietta": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6779,
+    "latest": "2026-12-16",
+    "count": 6780,
     "history_complete": true
   },
   "eagle_materials": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6779,
+    "latest": "2026-12-16",
+    "count": 6780,
     "history_complete": true
   },
   "thyssenkrupp": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6889,
+    "latest": "2026-12-16",
+    "count": 6890,
     "history_complete": true
   },
   "holcim": {
     "earliest": "2001-05-23",
-    "latest": "2026-12-15",
-    "count": 6480,
+    "latest": "2026-12-16",
+    "count": 6481,
     "history_complete": true
   },
   "crh": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6779,
+    "latest": "2026-12-16",
+    "count": 6780,
     "history_complete": true
   },
   "cemex": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6779,
+    "latest": "2026-12-16",
+    "count": 6780,
     "history_complete": true
   },
   "heidelberg": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6889,
+    "latest": "2026-12-16",
+    "count": 6890,
     "history_complete": true
   },
   "taiwan_cement": {
@@ -67,8 +67,8 @@
   },
   "ultratech": {
     "earliest": "2002-08-12",
-    "latest": "2026-12-15",
-    "count": 6040,
+    "latest": "2026-12-16",
+    "count": 6041,
     "history_complete": true
   },
   "taiheiyo": {
@@ -97,14 +97,14 @@
   },
   "etf_igf": {
     "earliest": "2007-12-12",
-    "latest": "2026-12-15",
-    "count": 4782,
+    "latest": "2026-12-16",
+    "count": 4783,
     "history_complete": true
   },
   "etf_pkb": {
     "earliest": "2005-10-26",
-    "latest": "2026-12-15",
-    "count": 5317,
+    "latest": "2026-12-16",
+    "count": 5318,
     "history_complete": true
   }
 }
