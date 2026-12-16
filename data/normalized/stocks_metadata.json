@@ -1,68 +1,68 @@
 {
   "vulcan": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "martin_marietta": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "eagle_materials": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "thyssenkrupp": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6888,
+    "latest": "2026-12-15",
+    "count": 6889,
     "history_complete": true
   },
   "holcim": {
     "earliest": "2001-05-23",
-    "latest": "2026-12-14",
-    "count": 6479,
+    "latest": "2026-12-15",
+    "count": 6480,
     "history_complete": true
   },
   "crh": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "cemex": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "heidelberg": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6888,
+    "latest": "2026-12-15",
+    "count": 6889,
     "history_complete": true
   },
   "taiwan_cement": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-15",
-    "count": 6702,
+    "latest": "2026-12-16",
+    "count": 6703,
     "history_complete": true
   },
   "asia_cement": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-15",
-    "count": 6702,
+    "latest": "2026-12-16",
+    "count": 6703,
     "history_complete": true
   },
   "anhui_conch": {
     "earliest": "2002-02-07",
-    "latest": "2026-12-15",
-    "count": 6107,
+    "latest": "2026-12-16",
+    "count": 6108,
     "history_complete": true
   },
   "ultratech": {
@@ -73,8 +73,8 @@
   },
   "taiheiyo": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-15",
-    "count": 6722,
+    "latest": "2026-12-16",
+    "count": 6723,
     "history_complete": true
   },
   "siam_cement": {
@@ -85,26 +85,26 @@
   },
   "cnbm": {
     "earliest": "2006-03-23",
-    "latest": "2026-12-15",
-    "count": 5112,
+    "latest": "2026-12-16",
+    "count": 5113,
     "history_complete": true
   },
   "asia_cement_china": {
     "earliest": "2008-05-20",
-    "latest": "2026-12-15",
-    "count": 4582,
+    "latest": "2026-12-16",
+    "count": 4583,
     "history_complete": true
   },
   "etf_igf": {
     "earliest": "2007-12-12",
-    "latest": "2026-12-14",
-    "count": 4781,
+    "latest": "2026-12-15",
+    "count": 4782,
     "history_complete": true
   },
   "etf_pkb": {
     "earliest": "2005-10-26",
-    "latest": "2026-12-14",
-    "count": 5316,
+    "latest": "2026-12-15",
+    "count": 5317,
     "history_complete": true
   }
 }
