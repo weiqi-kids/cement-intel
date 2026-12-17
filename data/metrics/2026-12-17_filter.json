@@ -1,0 +1,16 @@
+{
+  "total_raw": 314,
+  "dup_title": 159,
+  "no_date": 0,
+  "too_old": 100,
+  "gate1_fail": 10,
+  "gate2_fail": 18,
+  "passed": 27,
+  "gate2_samples": [
+    "Vulcan Materials Co (VMC): GF Score of 92 Signals Strong Outperformance Potential - GuruFocus",
+    "Form 4 Vulcan Materials: David P. Steiner (Director) For: 15 December - Investing.com Canada",
+    "Vulcan Materials Company (VMC.MX) Seasonal returns chart - Yahoo Finance UK",
+    "Thyssenkrupp imports tin from the Amazon to Germany as Brazil investigates pollution caused by minin",
+    "[Thyssenkrupp imports tin from Brazil's Taboca, which is under investigation, report says] - Shangha"
+  ]
+}

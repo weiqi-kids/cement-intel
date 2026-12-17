@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:53:33.499336Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "thyssenkrupp-2026-12-17-006",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "thyssenkrupp nucera (THYKF) Posts €1.15 Loss per Share on 47.5% Revenue Drop - GuruFocus",
+      "companies": [
+        "thyssenkrupp"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbnZXR0lZSERZakctdWg3RGRMdXNsb0lCRlJDWGdnbFFXUEsySWI1N0xiaTBmT1hLMlFYQjFzTWFhV2Jpc2NCTHc2Q3dtdTlnR0haNzZFM1RlRUtvSkJHN3luUTJpMmxUeVB6QU84dEFyM2ZlckJoa19GTko3cm5UXzhzM0Z4MFVwTGNXMW94UTN0VjF0bHNSVVZMYzlVMlNKZGhZZjZYR1ZYeHNrQkE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "ultratech-2026-12-17-013",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "涉及產能"
+      ],
+      "title": "UltraTech Cement’s capacity expansion plan has rivals gasping - The Week",
+      "companies": [
+        "ultratech"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capacity",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRlRsUVBCZmxaNjFhMkxJbUpCVHMzZ1JfTWdtOGtpNjFxdkI0THZqdFdLS25LZFNvdldicUIyakc0R2E5a0JqS2ptQkEzVElSMDhwRnBWazNTcDVJSVJqQ1gyTHJrRXk0OXlpR3JUVTFHU1E5YmptdkZsdXN6WElad0N6ZmFyV3ZXb3BNOHZ6ZFFvd9IBlwFBVV95cUxPRXh1a3NmcU1nS19DeTRreW1EZmZLN3I3Ny1vTGJQSm5OZXd5WE5UR3NYaWxmcGl4c3FUelc1OFMwOG9tTnhndktuamF2UXlnODl1Z04ycTJtSVNJUWJrUWR1TDhxbjl3VlV6cVFoSF9vRXNONjM2blZnaWMyZ1VqV1RQdmRyNy03S1lnLXZxQmNoWWRTWW00?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "vulcan-2026-12-17-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Vulcan Materials CEO Ronnie Pruitt sells $394,764 in company stock - Investing.com",
+      "companies": [
+        "vulcan"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "inventory"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOclZlQXNvMHBCNmRqaTlYeEhPQVp4bWlBcEdTX3JJcFNSRDVZeWRwcDBucmxzZ1Q4SEJfNG93MExEX0FHdHJJeDIyWGdvNDVFSTEtaF9GRzZQUDVpSnFpeDQzOHUzSTJlOUtLR2dOYWo3THJUallzV3hNcDkyVGVOV3RzNHNFdnJFWTF6MFhVN1F5X0d5ZUdTdEpKbEVHazVlQmtSZkhjaElXeml2QU9XVUxzSUFxQWxEN2ZqaGNnR2JQQThzU0ZRUQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "vulcan-2026-12-17-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Form 4 Vulcan Materials: Ronnie A. Pruitt (CEO) For: 14 December - Investing.com Canada",
+      "companies": [
+        "vulcan"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdEpkVzJKM2t4WGxDMGpSeEZlMmdTWVpJNGVTR3hmYzZUeVJSTl9QMjJHeF9LSjcySURwTTBwSHhralZVcmVPeHRncXE1STBTdjB2Z0ZXVTVQcmg2U19jN2NQQ2lmR25LQlVXNWZOV0pueGNOTllWYnQzSG04UzZUNFY3TnlXS2ZubzN2ZTk4VTVabmxyVU9iYUtSMnVyd0VCZ1FfZ3lZeGFGMkhFOW92Q2EyZ0trd01oOUF0Tw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "thyssenkrupp-2026-12-17-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Thyssenkrupp Nucera losses widen despite 61% order intake increase - gasworld",
+      "companies": [
+        "thyssenkrupp"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.25
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEE0bzFCcU5xMXhVT2p1SmVOT0t0TkRPQ0tXb19TMlpJSG5nMjUwaW1iYWtZbTctc2VqWWlsYU9EYjNHWVo3aUQ5XzVDNTJsMDJBajZvSjdsaE14X3NnTF9WMFlEU1V0ZnU5RU5PY1JRcXpQVUVvZW1xaTZJOWJnT2FBVTR0NzNwRVhBNXo1c0J3enE3R01UclNaaWpOdWJ1RXQwaTBHVnQ1cUpZVTA0QUFKWQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.07,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "carbon_emissions": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.1,
+      "sentiment_7d_avg": null
+    },
+    "raw_material_energy_cost": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.1,
+      "sentiment_7d_avg": null
+    },
+    "capacity_consolidation": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "infrastructure_spending": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 23,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 17,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "thyssenkrupp",
+        "count": 6
+      },
+      {
+        "id": "vulcan",
+        "count": 2
+      },
+      {
+        "id": "heidelberg",
+        "count": 2
+      },
+      {
+        "id": "ultratech",
+        "count": 2
+      },
+      {
+        "id": "holcim",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 10
+      },
+      {
+        "id": "capacity",
+        "count": 5
+      },
+      {
+        "id": "raw_material_energy_cost",
+        "count": 5
+      },
+      {
+        "id": "carbon_emissions",
+        "count": 2
+      },
+      {
+        "id": "inventory",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 314,
+    "dup_title": 159,
+    "too_old": 100,
+    "gate1_blocked": 10,
+    "gate2_blocked": 18,
+    "passed": 27,
+    "pass_rate": "17.4%",
+    "gate2_block_rate": "11.6%",
+    "gate2_samples": [
+      "Vulcan Materials Co (VMC): GF Score of 92 Signals Strong Outperformance Potential - GuruFocus",
+      "Form 4 Vulcan Materials: David P. Steiner (Director) For: 15 December - Investing.com Canada",
+      "Vulcan Materials Company (VMC.MX) Seasonal returns chart - Yahoo Finance UK",
+      "Thyssenkrupp imports tin from the Amazon to Germany as Brazil investigates pollution caused by minin",
+      "[Thyssenkrupp imports tin from Brazil's Taboca, which is under investigation, report says] - Shangha"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 23 則事件，焦點為蒂森克虜伯、Vulcan Materials、海德堡材料相關動態：「thyssenkrupp nucera (THYKF) Posts €1.15 Loss per Share on...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "thyssenkrupp nucera (THYKF) Posts €1.15 Loss per Share on 47.5% Revenue Drop ...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "UltraTech Cement’s capacity expansion plan has rivals gasping - The Week（產能、財報）",
+        "level": "red"
+      },
+      {
+        "text": "庫存話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

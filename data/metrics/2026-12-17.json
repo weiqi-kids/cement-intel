@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-17",
+  "total_events": 23,
+  "by_company": {
+    "vulcan": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "thyssenkrupp": {
+      "count": 6,
+      "sentiment_avg": -0.21
+    },
+    "holcim": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "heidelberg": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "ultratech": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "earnings": {
+      "count": 10,
+      "sentiment_avg": -0.07
+    },
+    "inventory": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "carbon_emissions": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    },
+    "capacity": {
+      "count": 5,
+      "sentiment_avg": 0.1
+    },
+    "raw_material_energy_cost": {
+      "count": 5,
+      "sentiment_avg": 0.1
+    },
+    "capacity_consolidation": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "infrastructure_spending": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
