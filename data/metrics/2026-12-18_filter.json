@@ -1,0 +1,16 @@
+{
+  "total_raw": 280,
+  "dup_title": 153,
+  "no_date": 0,
+  "too_old": 79,
+  "gate1_fail": 10,
+  "gate2_fail": 17,
+  "passed": 21,
+  "gate2_samples": [
+    "Vulcan Materials Co (VMC): GF Score of 92 Signals Strong Outperformance Potential - GuruFocus",
+    "Form 4 Vulcan Materials: J. Thomas Hill (Director) For: 14 December - Investing.com Nigeria",
+    "Form 4 Vulcan Materials: David P. Steiner (Director) For: 15 December - Investing.com Nigeria",
+    "Thyssenkrupp imports tin from the Amazon to Germany as Brazil investigates pollution caused by minin",
+    "Thyssenkrupp imports Amazon tin amid mining pollution probe | DW News - Modern Ghana"
+  ]
+}
