@@ -1,5 +1,43 @@
 [
   {
+    "id": "anhui_conch-2026-12-19-001",
+    "date": "2026-12-19",
+    "companies": [
+      "anhui_conch"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Stevin Rock, China's Anhui Conch eye $200m RAK industrial complex - TradeArabia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSUVfaEJ6YmYxS0dFa1RGRnZpNUkyN3hRek5tcFdZVXIzMXk0MUpaTmg5UUJxbUNJREVORmlRYUdUVjZHYWtQVXNiZEpYNkdVZEpZYzdkMUtwZENUWTBrSUlGU1hpem0wd0FjMVFXTD",
+    "sources": [
+      {
+        "name": "anhui_conch",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSUVfaEJ6YmYxS0dFa1RGRnZpNUkyN3hRek5tcFdZVXIzMXk0MUpaTmg5UUJxbUNJREVORmlRYUdUVjZHYWtQVXNiZEpYNkdVZEpZYzdkMUtwZENUWTBrSUlGU1hpem0wd0FjMVFXTDlYUFRmZ2FvQjRpalJiVTR5NVEtemhvbGMtbDhGNXdYUnoxTGF2c2tZeEI5V2licE5taGJaVmVqRTAydw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "anhui_conch-2026-12-19-002",
+    "date": "2026-12-19",
+    "companies": [
+      "anhui_conch"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Stevin Rock, Anhui Conch Explore $200m Ras Al Khaimah Project - News and Statistics - IndexBox",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNY081amlvbk1aMWhFMFlQSEd2a3hnQ0pnbzdrR0k1Y1YtRFRWbktaMzkyR1djRkpXMmxELVQxQ1pTaDVvLUwwd2J6bTdobG44U0lxMG90RlBWT3owM09nQ05UYkxNeVJQTXNMNTNwTn",
+    "sources": [
+      {
+        "name": "anhui_conch",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY081amlvbk1aMWhFMFlQSEd2a3hnQ0pnbzdrR0k1Y1YtRFRWbktaMzkyR1djRkpXMmxELVQxQ1pTaDVvLUwwd2J6bTdobG44U0lxMG90RlBWT3owM09nQ05UYkxNeVJQTXNMNTNwTnNlQnhWMm9va1I5V2xHQ3ZZenJrWmQ2dWxXN1RQX3Nqa1JGOUtHWk9zSjRfbE9WRlhPMG5rSU01U2hraGZoazJTZg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "thyssenkrupp-2026-12-18-001",
     "date": "2026-12-18",
     "companies": [
@@ -305,6 +343,87 @@
       {
         "name": "global_cement",
         "url": "https://www.globalcement.com/news/21626-ultratech-cement-to-build-us-129m-banka-cement-plant",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "holcim-2026-12-18-017",
+    "date": "2026-12-18",
+    "companies": [
+      "holcim"
+    ],
+    "topics": [
+      "infrastructure_spending",
+      "raw_material_energy_cost",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Holcim opens limestone rail link to Obourg | CemNet - CemNet.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVNNRDlDM2N6aTdoUFJqS1o3NWZPTjVBUmFBOE03Nmdpem9TelR0ekV4elNfbWhqWS1nQ3VMWDdsSWdyWVJ4b1JSbVRKQnJBQms2X09qS2JQUElERWF3ZFVkdDZLaFRNbDBjUmxZRU",
+    "sources": [
+      {
+        "name": "holcim",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVNNRDlDM2N6aTdoUFJqS1o3NWZPTjVBUmFBOE03Nmdpem9TelR0ekV4elNfbWhqWS1nQ3VMWDdsSWdyWVJ4b1JSbVRKQnJBQms2X09qS2JQUElERWF3ZFVkdDZLaFRNbDBjUmxZRUFDeWptbllBYnVRSzVDbzlNdlI2T3Rjc1luOTctLVJXcU1PQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "asia_cement-2026-12-18-018",
+    "date": "2026-12-18",
+    "companies": [
+      "asia_cement"
+    ],
+    "topics": [
+      "earnings",
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "ASIA CEMENT CH (00743) has risen 8.621%. The last price is HK$1.26AA Market Move - Price Risen - AAstocks",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQdkNRdERkZ3d1bktYZ3dYSzVhTFo2endYOTlQUm9PeV9wT2NWMUZWbjc5T2xBM0Nra0podzByZEJ3TlVrc2lhazRvWUNIMXItVnI4MTAyM0FpeEFNX2I1VGplcjQ2ZU84cTZmNEdkbT",
+    "sources": [
+      {
+        "name": "asia_cement",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdkNRdERkZ3d1bktYZ3dYSzVhTFo2endYOTlQUm9PeV9wT2NWMUZWbjc5T2xBM0Nra0podzByZEJ3TlVrc2lhazRvWUNIMXItVnI4MTAyM0FpeEFNX2I1VGplcjQ2ZU84cTZmNEdkbTBsX3lORWdDTWF3RXZRYmhRVkxrdmE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "anhui_conch-2026-12-18-019",
+    "date": "2026-12-18",
+    "companies": [
+      "anhui_conch"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "RAK Ruler witnesses Stevin Rock-China’s Anhui Conch MoU signing - Sharjah24",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVdVBGM0RTX21nanltbXRmZHgwQUlSNmNiSFpRclZLd0xXaFNOQnBUcXpCY3VHdUtqd1FPc1NtVU81MXhOSmtXQkhKOEd5amptaUhQMzRJU3NMdWs?oc=5\" target=\"_blank\">RAK ",
+    "sources": [
+      {
+        "name": "anhui_conch",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVdVBGM0RTX21nanltbXRmZHgwQUlSNmNiSFpRclZLd0xXaFNOQnBUcXpCY3VHdUtqd1FPc1NtVU81MXhOSmtXQkhKOEd5amptaUhQMzRJU3NMdWs?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ultratech-2026-12-18-020",
+    "date": "2026-12-18",
+    "companies": [
+      "ultratech"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "UltraTech Cement rises Friday, outperforms competitors - MarketWatch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOdERkYTJjbEhYZTVwblZfS1JWcnlKemYwMXQ1U2E4eXhlVGR5TGtCZ2ZwTklfT2lGc2ktX1NLNTJFZ1hBWlEwWEtZREVodFNSbzlHbVBaXzBveXBYbHAxd28wUnRsVlJyN0UtVXlDWT",
+    "sources": [
+      {
+        "name": "ultratech",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdERkYTJjbEhYZTVwblZfS1JWcnlKemYwMXQ1U2E4eXhlVGR5TGtCZ2ZwTklfT2lGc2ktX1NLNTJFZ1hBWlEwWEtZREVodFNSbzlHbVBaXzBveXBYbHAxd28wUnRsVlJyN0UtVXlDWThqWmVraUNUX2h2WVZaZWRZQUFReXVnNzJJQ1lrUEI0dWRNYzVTdi1GRHJMRTF1ckRnVU41OFVQN1JtRlpQMUE?oc=5",
         "type": "rss"
       }
     ]
@@ -839,6 +958,26 @@
       {
         "name": "construction_dive",
         "url": "https://www.constructiondive.com/news/5-takeaways-anirban-basu-2027-construction-forecast/886262/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-17-029",
+    "date": "2026-12-17",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Thyssenkrupp nucera AG & Co. KGaA : Gets a Neutral rating from Goldman Sachs - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgJBVV95cUxQN1BBRTZPXzk4dWNTVkhpd1RPSTZBQzNmdEdRQkY1aHNMbDRkejFxdE1UN0VZdkptZmpEaU9yaEdGUzRBOWYyc0Y4ekhOc0taVldIVVpPby1weFQ1eXhHRXowZUJZaXBoR0tDVVpCWG",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQN1BBRTZPXzk4dWNTVkhpd1RPSTZBQzNmdEdRQkY1aHNMbDRkejFxdE1UN0VZdkptZmpEaU9yaEdGUzRBOWYyc0Y4ekhOc0taVldIVVpPby1weFQ1eXhHRXowZUJZaXBoR0tDVVpCWGx2SVdHWTRZV3ZFRHkycU9RR1VyQmNuYTVBbU9lX19wY1Y1clR3bE5rbWRPTmxVMmN2TG9wQTNQNVRsRWNWSlZZVmJXREJyUlZERl95ZFdCMDhQMWhXS2Y1RDNGeGQzODZLVGozUmVtZy1QdkVmdEdyT1RLNVdHNkUxZ3M2TktlNktUMFR5NmQ3dzhFN1F1WjFkUmF4VENDTW9vR182c2FpWThYUDZtSDBQXzBvU2YycXBxbExrbTZkVDRkMTVVZGs3V3RaZW01Y0ZBZnFWTUdIYTBqWFN1Zw?oc=5",
         "type": "rss"
       }
     ]
@@ -2209,6 +2348,26 @@
       {
         "name": "holcim",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVkJNaWhreU1naGhhcktYUE5BZTlrUlB6SEVHNDFqVmpvdDZQeUcwVHYtYW83NkQ3MHM4aUtodzd6S2tBZFF3cXBGcXV1dkNJZnVCSmVpUlVIb2txV2w5Tjc3c081WnVFVTQwRlFhQ2pUTmFkS2NFeEVCbmZOMGQ4bEw5TUFHeVh4T1RNXzFUUmlYcHRMRDh4dDhwemlWcFhsZV9DZXNrQ2ZrcWVDY0pHR3Z1ZGZENG5uMWc1R3o1ZGlKemViOHBqdkxmc1hFUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "heidelberg-2026-12-15-038",
+    "date": "2026-12-15",
+    "companies": [
+      "heidelberg"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Heidelberg Materials AG : Jefferies maintains a Buy rating - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPTW5yNXUwalliZzJsNzEtQ0NLN21Ea0YyYmQ0dUFTa05mblB6OEJYR2c3c3Q5UnBKV1V6Uy12d2JQSkxZTFQzOTR4NU9sQ1I0alZNbnhaVVNFU0pYSjQwSXNHWVBaZ3B2VVRPd1lCc2",
+    "sources": [
+      {
+        "name": "heidelberg",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTW5yNXUwalliZzJsNzEtQ0NLN21Ea0YyYmQ0dUFTa05mblB6OEJYR2c3c3Q5UnBKV1V6Uy12d2JQSkxZTFQzOTR4NU9sQ1I0alZNbnhaVVNFU0pYSjQwSXNHWVBaZ3B2VVRPd1lCc2prazlLUEpkNTFjOVhXX0ktb3FtOUVlMjBmcWE0dVN1QkdFVnF4X2NDbHRhUERMMTBWemM2YUdXV2Vrc29XS3c?oc=5",
         "type": "rss"
       }
     ]
