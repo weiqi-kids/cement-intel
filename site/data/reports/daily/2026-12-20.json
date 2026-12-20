@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T14:05:45.978333Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "siam_cement-2026-12-20-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "SIAM CEMENT PUBLIC CO LTD (SCVPF) Stock Price and Data - Business Insider",
+      "companies": [
+        "siam_cement"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "inventory"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTF8wV2Znb0w1TFllNGlCNFVfbFBQclN6ZVBnRjlmOUg0WThlaExkOHd0eEdPdEVBTWNfT2k1b2h2ZVNlNDI0YmNuQXRBUVIxUEQyeTlmdWZDNE9xd0lzUE1kczJMTFJieEE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "inventory": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "siam_cement",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "inventory",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 272,
+    "dup_title": 169,
+    "too_old": 76,
+    "gate1_blocked": 10,
+    "gate2_blocked": 12,
+    "passed": 5,
+    "pass_rate": "4.9%",
+    "gate2_block_rate": "11.7%",
+    "gate2_samples": [
+      "Vulcan Materials Co (VMC): GF Score of 92 Signals Strong Outperformance Potential - GuruFocus",
+      "Form 4 Vulcan Materials: David P. Steiner (Director) For: 15 December - Investing.com Nigeria",
+      "Form 4 Vulcan Materials: J. Thomas Hill (Director) For: 14 December - Investing.com Nigeria",
+      "Thyssenkrupp imports tin from the Amazon to Germany as Brazil investigates pollution caused by minin",
+      "Missed Thyssenkrupp's Run? What Holders Had To Believe - Webull"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為Siam Cement相關動態：「SIAM CEMENT PUBLIC CO LTD (SCVPF) Stock Price and Data - ...」。主要關注主題為庫存，市場情緒中性。",
+    "signals": [
+      {
+        "text": "SIAM CEMENT PUBLIC CO LTD (SCVPF) Stock Price and Data - Business Insider（庫存）",
+        "level": "green"
+      },
+      {
+        "text": "庫存話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
