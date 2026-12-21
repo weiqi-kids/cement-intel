@@ -1,0 +1,16 @@
+{
+  "total_raw": 316,
+  "dup_title": 171,
+  "no_date": 0,
+  "too_old": 104,
+  "gate1_fail": 12,
+  "gate2_fail": 15,
+  "passed": 14,
+  "gate2_samples": [
+    "Form 4 Vulcan Materials: David P. Steiner (Director) For: 15 December - Investing.com Nigeria",
+    "Vulcan Materials Co (VMC): GF Score of 92 Signals Strong Outperformance Potential - GuruFocus",
+    "Jefferies cuts target for Thyssenkrupp to €12.50 - 'Buy' - www.marketscreener.com",
+    "Thyssenkrupp imports tin from the Amazon to Germany as Brazil investigates pollution caused by minin",
+    "Thyssenkrupp AG : Jefferies reiterates its Buy rating - www.marketscreener.com"
+  ]
+}

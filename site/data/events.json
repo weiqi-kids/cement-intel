@@ -1,5 +1,190 @@
 [
   {
+    "id": "vulcan-2026-12-21-001",
+    "date": "2026-12-21",
+    "companies": [
+      "vulcan"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Vulcan Materials Co. Scholarships - Journal-Patriot",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPejhPM2xUbS1HUVBJVzg3UUJkSU5Uem1MUVNISGE0TXg3RjMyQkh4eFhEdHJyLUdnNThmaGtIcDVHeXMzUzV0Uk45VVB6TWJFVmRURmdEV2h6dThzelUzODJfejRwMTJoY2VrTlh5ZX",
+    "sources": [
+      {
+        "name": "vulcan",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPejhPM2xUbS1HUVBJVzg3UUJkSU5Uem1MUVNISGE0TXg3RjMyQkh4eFhEdHJyLUdnNThmaGtIcDVHeXMzUzV0Uk45VVB6TWJFVmRURmdEV2h6dThzelUzODJfejRwMTJoY2VrTlh5ZXctNFNrNE1ybEZ5aEJkTVBfM3FSR0xOcE1RTzVsNm04d2dJZ05JVkdjc3BJekRGSzRpc2RyLXNaZmZacWlJU1NsaE4wTkp3QTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "vulcan-2026-12-21-002",
+    "date": "2026-12-21",
+    "companies": [
+      "vulcan"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Form 144 VULCAN MATERIALS COMPANY For: 20 December By Investing.com - Investing.com Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQdEUtSUl3SEZYNzBRZnVqRmpjYUdmaUxjZjdSMDZCRGpmV1BQbHdCTVd3RnpScWdjOExRQTdOUXEwbUxtM3ExTVdaQ2tpM0l4QmN4MFN6RGl4a1VlODlLYk5hLXlybkpBdnRqWXlnMj",
+    "sources": [
+      {
+        "name": "vulcan",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdEUtSUl3SEZYNzBRZnVqRmpjYUdmaUxjZjdSMDZCRGpmV1BQbHdCTVd3RnpScWdjOExRQTdOUXEwbUxtM3ExTVdaQ2tpM0l4QmN4MFN6RGl4a1VlODlLYk5hLXlybkpBdnRqWXlnMjAwT0Joc2dhcXc5ZmRFZ2JpUkgyM2l1ZWQtMVQxOVdETTgySEQyUzV6TGlyY2tyRTIzeHVBOGx0NENjaGRxQ2pV?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-21-003",
+    "date": "2026-12-21",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Dax extends recovery, Infineon and Thyssenkrupp in demand - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUcyVTVoSC1CWFBseVNra3FjVkVBLW5HZDhsTVkwRURwdjJ5dm9SanFRdFdPdVI0UHRhVGpyQ2Z0YTBNdG5CeU5XYjB2dU13NlB2cUhOd01ORVBtVlJuUkk3STlNRHV2MmszU3l4bF",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUcyVTVoSC1CWFBseVNra3FjVkVBLW5HZDhsTVkwRURwdjJ5dm9SanFRdFdPdVI0UHRhVGpyQ2Z0YTBNdG5CeU5XYjB2dU13NlB2cUhOd01ORVBtVlJuUkk3STlNRHV2MmszU3l4bFE5YXlHT2E2RklNSklDNVVlN3JQQVBXUzZ4Nl93Sk1FSWNkekdyN0pxMHBUY3NmaUJVTE02NXAyNGh6UXFLM1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-004",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "carbon_emissions",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "UK sets first cement CBAM rate",
+    "summary": "  HM Revenue & Customs (HMRC) has set the UK’s first carbon border adjustment mechanism (CBAM) rate for cement at GBP9.36/tCO 2 e (US$11.98/tCOe). Published ...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182664/uk-sets-first-cement-cbam-rate.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-005",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "CCB groups cements into three carbon footprint tiers",
+    "summary": "   Compagnie des Ciments Belges (CCB) , a subsidiary of Cementir Holding, has launched C-ORMA, a classification that groups its existing bulk and bagged ceme...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182665/ccb-groups-cements-into-three-carbon-footprint-tiers.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-006",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "raw_material_energy_cost"
+    ],
+    "impact": "neutral",
+    "title": "Qilianshan fires up 1.5Mta clinker line in Gansu",
+    "summary": "  Qilianshan Cement carried out the first firing of its new clinker line in Longnan, Gansu province, China, on 17 December, contractor Sinoma Suzhou confirme...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182667/qilianshan-fires-up-1-5mta-clinker-line-in-gansu.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-007",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Building materials demand in Great Britain continues to be muted",
+    "summary": "Demand for construction materials in Great Britain remains subdued despite signs of improvement in the aggregates and ready-mixed concrete markets in the 3Q2...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182652/building-materials-demand-in-great-britain-continues-to-be-muted.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-008",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "raw_material_energy_cost"
+    ],
+    "impact": "positive",
+    "title": "Azerbaijan’s construction materials output rises by 4.5%",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/azerbaijan-flag-1500.jpg\" /></p><p><strong>Azerbaijan:</strong> Construction materials production in Azerbaijan increased by 4.5% year-on-year to ",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21632-azerbaijan-s-construction-materials-output-rises-by-4-5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-009",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "CCB launches C-ORMA cement portfolio classification",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/Cement-bag-truck-1500.jpg\" /></p><p><strong>Belgium:</strong> Cementir Holding subsidiary Compagnie des Ciments Belges (CCB) has launched C-ORMA, ",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21631-ccb-launches-c-orma-cement-portfolio-classification",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-010",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "capacity"
+    ],
+    "impact": "negative",
+    "title": "US Steel to invest $475M at Indiana plant; Path Robotics to add 750 jobs",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/6f7PMPYvPRlguCtIqzYkWCY03CGvb0gDD_e7--CVQsg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTU3MjI1MTc5LmpwZw==",
+    "sources": [
+      {
+        "name": "construction_dive",
+        "url": "https://www.constructiondive.com/news/us-steel-indiana-plant-path-robotics-adds-jobs/886420/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "siam_cement-2026-12-20-001",
     "date": "2026-12-20",
     "companies": [
@@ -15,6 +200,44 @@
       {
         "name": "siam_cement",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTF8wV2Znb0w1TFllNGlCNFVfbFBQclN6ZVBnRjlmOUg0WThlaExkOHd0eEdPdEVBTWNfT2k1b2h2ZVNlNDI0YmNuQXRBUVIxUEQyeTlmdWZDNE9xd0lzUE1kczJMTFJieEE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-20-002",
+    "date": "2026-12-20",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "THYSSENKRUPP NUCERA (THYKF) Stock Price and Data - Business Insider",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1BVmthbGlVTHF5MWhERk5DcHMxQmNZYTdfUFlXX1N3VXlKSVJfMzBnWlh5VXMyTWk0cW1YYVJuN2dNSXV6aG1CT1JCVDFkbTNZaEs5R1BOT1BWYy03cTZQVlFFUnU1X1NnRUE?oc=5\" ",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BVmthbGlVTHF5MWhERk5DcHMxQmNZYTdfUFlXX1N3VXlKSVJfMzBnWlh5VXMyTWk0cW1YYVJuN2dNSXV6aG1CT1JCVDFkbTNZaEs5R1BOT1BWYy03cTZQVlFFUnU1X1NnRUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "heidelberg-2026-12-20-003",
+    "date": "2026-12-20",
+    "companies": [
+      "heidelberg"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Heidelberg Materials appoints new CEO - www.quarrymagazine.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFB4VEhnMUE0bjI3Rkt6SC1XNV9CcThuUWRJc1ZFOGpxZjI5eDNvMlpsQkx3LVpoYXIxbTVGQzNEZENCcXlPOFY2UmZJMExRaGxBSVk0cVRUOFlmelNQNmtmbkF5YTBjZlUwREpDUlZ4N0",
+    "sources": [
+      {
+        "name": "heidelberg",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4VEhnMUE0bjI3Rkt6SC1XNV9CcThuUWRJc1ZFOGpxZjI5eDNvMlpsQkx3LVpoYXIxbTVGQzNEZENCcXlPOFY2UmZJMExRaGxBSVk0cVRUOFlmelNQNmtmbkF5YTBjZlUwREpDUlZ4N0YtaWFmVXJaTg?oc=5",
         "type": "rss"
       }
     ]
@@ -521,6 +744,45 @@
       {
         "name": "vulcan",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hV0ZQN2pnWUMxV3haQnU3U3lrdlRRYl9GSmE0cUgyaUt2Y09KcGdRc0lzelR2Rk4xU3NZMV9RWVVwcGg5cjEzTTQ3Wmx1QU0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "holcim-2026-12-18-022",
+    "date": "2026-12-18",
+    "companies": [
+      "holcim"
+    ],
+    "topics": [
+      "infrastructure_spending",
+      "raw_material_energy_cost"
+    ],
+    "impact": "neutral",
+    "title": "Holcim opens limestone rail link to Obourg - https://megaproject.com/",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNWFl6NmdoSjk5RnZ0R0FQbWRiYWFMb2cxUHRpVEd4c08yelFDRng0cDZ0WVM3LVRUVGdEbUNjZ3ppaTZ6S3p3bWo3YURWUERuMnlQSXlxdVVfV2ZPTE8xeFJPY1ZnSzJXOUVzOFBPRm",
+    "sources": [
+      {
+        "name": "holcim",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWFl6NmdoSjk5RnZ0R0FQbWRiYWFMb2cxUHRpVEd4c08yelFDRng0cDZ0WVM3LVRUVGdEbUNjZ3ppaTZ6S3p3bWo3YURWUERuMnlQSXlxdVVfV2ZPTE8xeFJPY1ZnSzJXOUVzOFBPRmVpUWJhTFBJSEdDdzE5d21sUkh3b0I?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-18-023",
+    "date": "2026-12-18",
+    "companies": [],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "TCC Group Holdings Co., Ltd. (1101.TW) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE92MFBHc2FjenVnajlMbmFNWXNlYTByNl9oVWU3YVpFcGlnSU5hb0hWZjJSQnJYMHJaTHdkRnNvQWZoN2pOZHVyZVJzd3pua2VxTFR0VVZB?oc=5\" target=\"_blank\">TCC Group H",
+    "sources": [
+      {
+        "name": "taiwan_cement",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92MFBHc2FjenVnajlMbmFNWXNlYTByNl9oVWU3YVpFcGlnSU5hb0hWZjJSQnJYMHJaTHdkRnNvQWZoN2pOZHVyZVJzd3pua2VxTFR0VVZB?oc=5",
         "type": "rss"
       }
     ]

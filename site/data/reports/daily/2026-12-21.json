@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T17:36:11.272094Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "vulcan-2026-12-21-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Form 144 VULCAN MATERIALS COMPANY For: 20 December By Investing.com - Investing.com Canada",
+      "companies": [
+        "vulcan"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdEUtSUl3SEZYNzBRZnVqRmpjYUdmaUxjZjdSMDZCRGpmV1BQbHdCTVd3RnpScWdjOExRQTdOUXEwbUxtM3ExTVdaQ2tpM0l4QmN4MFN6RGl4a1VlODlLYk5hLXlybkpBdnRqWXlnMjAwT0Joc2dhcXc5ZmRFZ2JpUkgyM2l1ZWQtMVQxOVdETTgySEQyUzV6TGlyY2tyRTIzeHVBOGx0NENjaGRxQ2pV?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "thyssenkrupp-2026-12-21-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Dax extends recovery, Infineon and Thyssenkrupp in demand - marketscreener.com",
+      "companies": [
+        "thyssenkrupp"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUcyVTVoSC1CWFBseVNra3FjVkVBLW5HZDhsTVkwRURwdjJ5dm9SanFRdFdPdVI0UHRhVGpyQ2Z0YTBNdG5CeU5XYjB2dU13NlB2cUhOd01ORVBtVlJuUkk3STlNRHV2MmszU3l4bFE5YXlHT2E2RklNSklDNVVlN3JQQVBXUzZ4Nl93Sk1FSWNkekdyN0pxMHBUY3NmaUJVTE02NXAyNGh6UXFLM1E?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-21-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "UK sets first cement CBAM rate",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "carbon_emissions",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.cemnet.com/News/story/182664/uk-sets-first-cement-cbam-rate.html"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-21-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Building materials demand in Great Britain continues to be muted",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.cemnet.com/News/story/182652/building-materials-demand-in-great-britain-continues-to-be-muted.html"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-21-010",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "涉及產能"
+      ],
+      "title": "US Steel to invest $475M at Indiana plant; Path Robotics to add 750 jobs",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capacity"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://www.constructiondive.com/news/us-steel-indiana-plant-path-robotics-adds-jobs/886420/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.12,
+      "sentiment_7d_avg": null
+    },
+    "carbon_emissions": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "raw_material_energy_cost": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 10,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 7,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "vulcan",
+        "count": 2
+      },
+      {
+        "id": "thyssenkrupp",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 4
+      },
+      {
+        "id": "carbon_emissions",
+        "count": 3
+      },
+      {
+        "id": "raw_material_energy_cost",
+        "count": 2
+      },
+      {
+        "id": "capacity",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 316,
+    "dup_title": 171,
+    "too_old": 104,
+    "gate1_blocked": 12,
+    "gate2_blocked": 15,
+    "passed": 14,
+    "pass_rate": "9.7%",
+    "gate2_block_rate": "10.3%",
+    "gate2_samples": [
+      "Form 4 Vulcan Materials: David P. Steiner (Director) For: 15 December - Investing.com Nigeria",
+      "Vulcan Materials Co (VMC): GF Score of 92 Signals Strong Outperformance Potential - GuruFocus",
+      "Jefferies cuts target for Thyssenkrupp to €12.50 - 'Buy' - www.marketscreener.com",
+      "Thyssenkrupp imports tin from the Amazon to Germany as Brazil investigates pollution caused by minin",
+      "Thyssenkrupp AG : Jefferies reiterates its Buy rating - www.marketscreener.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 10 則事件，焦點為Vulcan Materials、蒂森克虜伯相關動態：「Form 144 VULCAN MATERIALS COMPANY For: 20 December By Inv...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Form 144 VULCAN MATERIALS COMPANY For: 20 December By Investing.com - Investi...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Dax extends recovery, Infineon and Thyssenkrupp in demand - marketscreener.com（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "原料能源成本話題出現 2 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
