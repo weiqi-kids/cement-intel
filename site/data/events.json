@@ -1,5 +1,136 @@
 [
   {
+    "id": "asia_cement-2026-12-22-001",
+    "date": "2026-12-22",
+    "companies": [
+      "asia_cement"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Asia Cement (China) Holdings Corp. Market Cap – HKEX:743 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBmdDN5czhEaGhfWXEyLWRGRS1FbHVzSElZbUxUVDlyNV8xZnZsTUNMa05zYmFmeHh4YTdhX082Sl9lU0ZLQndWNWJMV3BNNjVFNEs0VzdFU3g3RjRUNFZuYy1xb2V2cDRnZjhEYVVWU3",
+    "sources": [
+      {
+        "name": "asia_cement",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmdDN5czhEaGhfWXEyLWRGRS1FbHVzSElZbUxUVDlyNV8xZnZsTUNMa05zYmFmeHh4YTdhX082Sl9lU0ZLQndWNWJMV3BNNjVFNEs0VzdFU3g3RjRUNFZuYy1xb2V2cDRnZjhEYVVWU3pRZXJ6WGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ultratech-2026-12-22-002",
+    "date": "2026-12-22",
+    "companies": [
+      "ultratech"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "UltraTech Cement closes lower on Indian stock market - 재경일보",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUOW9taUhsUWQxYVc3VFQxMGN1R2tCU3c0aEdXZndDYkNNTE1aUlhXemJBZGMzWTV0bG5qNms1aXFrUzI2T0lGN3lia3VEem5yMXh3eXgtaU5tajJ0NU54Nk53?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "ultratech",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUOW9taUhsUWQxYVc3VFQxMGN1R2tCU3c0aEdXZndDYkNNTE1aUlhXemJBZGMzWTV0bG5qNms1aXFrUzI2T0lGN3lia3VEem5yMXh3eXgtaU5tajJ0NU54Nk53?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ultratech-2026-12-22-003",
+    "date": "2026-12-22",
+    "companies": [
+      "ultratech"
+    ],
+    "topics": [
+      "capacity",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "UltraTech Cement Extends Lead with Rs. 137.79 bn Expansion - Construction World",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOaXV2bzZ0WktlaGhlbHdFV1hydlBrZEhlMlpzSGNWV3dMVzRvN3pZVkZCQ3l5bVNaTnpXZkVES3BwVkl3XzZFaGVQYWlpcElyaVJsbTMtUkxKYXRQZVk0NVRtdWdaQTg4M3VXNlhLVT",
+    "sources": [
+      {
+        "name": "ultratech",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaXV2bzZ0WktlaGhlbHdFV1hydlBrZEhlMlpzSGNWV3dMVzRvN3pZVkZCQ3l5bVNaTnpXZkVES3BwVkl3XzZFaGVQYWlpcElyaVJsbTMtUkxKYXRQZVk0NVRtdWdaQTg4M3VXNlhLVTFtZllYM2Q0NVdNaUNQclBsRkRWeHl4OHo4bllPbmJCYUV2WDU0a1M4ckpLdmV0U0RaaUVzOTIwWXlVVGRHcENn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-004",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "EU low-carbon cement procurement talks slip into 2027",
+    "summary": "  EU member states failed to agree a negotiating position on the Industrial Accelerator Act on 21 December, leaving proposed low-carbon procurement rules for...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182671/eu-low-carbon-cement-procurement-talks-slip-into-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-005",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "capacity"
+    ],
+    "impact": "neutral",
+    "title": "DG Khan Cement plans 3.3Mt capacity expansion at Hub plant",
+    "summary": "  D.G. Khan Cement Company Ltd  (DGKC) has announced plans to evaluate a major capacity expansion of up to 3.5Mta at its Hub plant in Balochistan to strength...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182672/dg-khan-cement-plans-3-3mt-capacity-expansion-at-hub-plant.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-006",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "capacity_consolidation"
+    ],
+    "impact": "positive",
+    "title": "Quikrete expands US ready-mix footprint",
+    "summary": "US-based Quikrete Holdings has completed the acquisition of Delta Industries Inc, expanding its ready-mixed concrete operations beyond Texas into Mississippi...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182654/quikrete-expands-us-ready-mix-footprint.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-007",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/aiovwBcfrMa2KgS1soPIgqDFAEg2kEEwqO9IwIxfmQU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BTURfRGVjYXR1ci5qcGc=.webp\"/></div></",
+    "sources": [
+      {
+        "name": "construction_dive",
+        "url": "https://www.constructiondive.com/news/construction-begins-large-gas-plant-carbon-capture/886542/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "vulcan-2026-12-21-001",
     "date": "2026-12-21",
     "companies": [
@@ -180,6 +311,135 @@
       {
         "name": "construction_dive",
         "url": "https://www.constructiondive.com/news/us-steel-indiana-plant-path-robotics-adds-jobs/886420/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "vulcan-2026-12-21-011",
+    "date": "2026-12-21",
+    "companies": [
+      "vulcan"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "Vulcan Materials Scholarship Recipients - The Wilkes Record",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQNWp0RVF3REZlemxMOGNNbHM0c09iOEg0X0R2NTJrTmlzcEpYUmVxdWdWVUdoNllLZUNOeFduTFo1cVdzTHhTVVZJbW9SOUIyY0dOa2RfZHNmM19jSzl5ellVUms5ZG9pZEV1djV3V1",
+    "sources": [
+      {
+        "name": "vulcan",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNWp0RVF3REZlemxMOGNNbHM0c09iOEg0X0R2NTJrTmlzcEpYUmVxdWdWVUdoNllLZUNOeFduTFo1cVdzTHhTVVZJbW9SOUIyY0dOa2RfZHNmM19jSzl5ellVUms5ZG9pZEV1djV3V1JsWTNualZqdEltVDRhZWZKMkdpV1hFMXllSVFJSVFmbw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "heidelberg-2026-12-21-012",
+    "date": "2026-12-21",
+    "companies": [
+      "heidelberg"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Heidelberg Materials AG Total Return Futures Chart & Price — EUREX:THEIH2028 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fNWNmSVdnM0RjaUJvSXoyanU3bzdZZnNWbzlRTG5QYXBpeDBvVG02VVZWcWkwQjlGQnlMeGpobkw2UWJxNkpOcW1iN1pBVlkwMG1McElLWU1zc1A1UWtsb1h3?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "heidelberg",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fNWNmSVdnM0RjaUJvSXoyanU3bzdZZnNWbzlRTG5QYXBpeDBvVG02VVZWcWkwQjlGQnlMeGpobkw2UWJxNkpOcW1iN1pBVlkwMG1McElLWU1zc1A1UWtsb1h3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "heidelberg-2026-12-21-013",
+    "date": "2026-12-21",
+    "companies": [
+      "heidelberg"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Heidelberg Materials appoints new CEO - megaproject.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1uMG5NQXlrdmppSWwtSzFPdHdWOWxrSE9pN29YMGRnMHJHdGJkeXMzdjgyYXZUc1oyZEoyZm83LVJHRzJtTHRLYWJadUs1ejRDY29haXNTbnJFeWxGQmVyZE5LYUdoQnFBRExVNElOWn",
+    "sources": [
+      {
+        "name": "heidelberg",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uMG5NQXlrdmppSWwtSzFPdHdWOWxrSE9pN29YMGRnMHJHdGJkeXMzdjgyYXZUc1oyZEoyZm83LVJHRzJtTHRLYWJadUs1ejRDY29haXNTbnJFeWxGQmVyZE5LYUdoQnFBRExVNElOWnlWbXo0dFBXZnJieVhRZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ultratech-2026-12-21-014",
+    "date": "2026-12-21",
+    "companies": [
+      "ultratech"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "UltraTech Cement slides Monday, underperforms market - MarketWatch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYVRfcmdodEoxS3FHQ1hEM1IyUDFFY2QwQlZtZUhYMDFIc0J6ZFlYdEducG1uRFZ5cU5pTFQ4OHJCYUowSnNIMWVqSHVjaUdJYk5sQ3ZpVVF4YnhELVYwcGl3QjR3a0VRUXc1d2VTdn",
+    "sources": [
+      {
+        "name": "ultratech",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYVRfcmdodEoxS3FHQ1hEM1IyUDFFY2QwQlZtZUhYMDFIc0J6ZFlYdEducG1uRFZ5cU5pTFQ4OHJCYUowSnNIMWVqSHVjaUdJYk5sQ3ZpVVF4YnhELVYwcGl3QjR3a0VRUXc1d2VTdnQ3Tm8xSTRzRVdqX0xjWlowTFNwTFpCWmxBVGdNS2VuUmg1cTItbDZ2QXRXSFlrWm8zcVZVSUVkWVZXOGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-015",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "carbon_emissions",
+      "raw_material_energy_cost"
+    ],
+    "impact": "negative",
+    "title": "High energy costs and carbon pricing squeeze Italy’s cement industry",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/europe-flag-co2-1500.jpg\" /></p><p><strong>Italy:</strong> High electricity prices and competition from non-EU producers have increased the import",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21634-high-energy-costs-and-carbon-pricing-squeeze-italy-s-cement-industry",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-016",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "capacity"
+    ],
+    "impact": "neutral",
+    "title": "Turboden commissions 13MW waste heat recovery plant at Riyadh Cement",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/saudi-arabia-flag-fabric-close-up-1500.jpg\" /></p><p><strong>Saudi Arabia:</strong> Turboden has commissioned a 13MW waste-heat-to-power organic R",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21633-turboden-commissions-13mw-waste-heat-recovery-plant-at-riyadh-cement",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-017",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "infrastructure_spending"
+    ],
+    "impact": "positive",
+    "title": "ASCE scores New Jersey infrastructure with a ‘C’",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/B3DDMyXXHrp4N_PkKlUX8MF45N_Uxeqb0ZvZ2zxbKwQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQxNjg2MTY0X0Njcmgw",
+    "sources": [
+      {
+        "name": "construction_dive",
+        "url": "https://www.constructiondive.com/news/asce-scores-new-jersey-infrastructure-c/886511/",
         "type": "rss"
       }
     ]

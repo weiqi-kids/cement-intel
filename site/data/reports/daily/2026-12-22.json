@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:35:02.423936Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "ultratech-2026-12-22-003",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "涉及產能"
+      ],
+      "title": "UltraTech Cement Extends Lead with Rs. 137.79 bn Expansion - Construction World",
+      "companies": [
+        "ultratech"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capacity",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaXV2bzZ0WktlaGhlbHdFV1hydlBrZEhlMlpzSGNWV3dMVzRvN3pZVkZCQ3l5bVNaTnpXZkVES3BwVkl3XzZFaGVQYWlpcElyaVJsbTMtUkxKYXRQZVk0NVRtdWdaQTg4M3VXNlhLVTFtZllYM2Q0NVdNaUNQclBsRkRWeHl4OHo4bllPbmJCYUV2WDU0a1M4ckpLdmV0U0RaaUVzOTIwWXlVVGRHcENn?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-22-005",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "涉及產能"
+      ],
+      "title": "DG Khan Cement plans 3.3Mt capacity expansion at Hub plant",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capacity"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.cemnet.com/News/story/182672/dg-khan-cement-plans-3-3mt-capacity-expansion-at-hub-plant.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "asia_cement-2026-12-22-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Asia Cement (China) Holdings Corp. Market Cap – HKEX:743 - TradingView",
+      "companies": [
+        "asia_cement"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmdDN5czhEaGhfWXEyLWRGRS1FbHVzSElZbUxUVDlyNV8xZnZsTUNMa05zYmFmeHh4YTdhX082Sl9lU0ZLQndWNWJMV3BNNjVFNEs0VzdFU3g3RjRUNFZuYy1xb2V2cDRnZjhEYVVWU3pRZXJ6WGc?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "ultratech-2026-12-22-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "UltraTech Cement closes lower on Indian stock market - 재경일보",
+      "companies": [
+        "ultratech"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "inventory"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUOW9taUhsUWQxYVc3VFQxMGN1R2tCU3c0aEdXZndDYkNNTE1aUlhXemJBZGMzWTV0bG5qNms1aXFrUzI2T0lGN3lia3VEem5yMXh3eXgtaU5tajJ0NU54Nk53?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-22-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "EU low-carbon cement procurement talks slip into 2027",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "carbon_emissions"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.cemnet.com/News/story/182671/eu-low-carbon-cement-procurement-talks-slip-into-2027.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "inventory": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "carbon_emissions": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capacity_consolidation": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 7,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 6,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "ultratech",
+        "count": 2
+      },
+      {
+        "id": "asia_cement",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "capacity",
+        "count": 2
+      },
+      {
+        "id": "carbon_emissions",
+        "count": 2
+      },
+      {
+        "id": "inventory",
+        "count": 1
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      },
+      {
+        "id": "capacity_consolidation",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 316,
+    "dup_title": 166,
+    "too_old": 110,
+    "gate1_blocked": 14,
+    "gate2_blocked": 12,
+    "passed": 14,
+    "pass_rate": "9.3%",
+    "gate2_block_rate": "8.0%",
+    "gate2_samples": [
+      "thyssenkrupp nucera: CA resilience supports the pivot as green hydrogen projects move toward deliver",
+      "Thyssenkrupp imports tin from the Amazon to Germany as Brazil investigates pollution caused by minin",
+      "Jefferies cuts target for Thyssenkrupp to €12.50 - 'Buy' - www.marketscreener.com",
+      "Thyssenkrupp AG : Jefferies reiterates its Buy rating - www.marketscreener.com",
+      "Cemex: Upgrades, Not the Rally - Quantisnow"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 7 則事件，焦點為UltraTech、亞泥相關動態：「UltraTech Cement Extends Lead with Rs. 137.79 bn Expansio...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "UltraTech Cement Extends Lead with Rs. 137.79 bn Expansion - Construction World（產能、財報）",
+        "level": "red"
+      },
+      {
+        "text": "DG Khan Cement plans 3.3Mt capacity expansion at Hub plant（產能）",
+        "level": "green"
+      },
+      {
+        "text": "庫存話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

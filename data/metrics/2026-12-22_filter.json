@@ -1,0 +1,16 @@
+{
+  "total_raw": 316,
+  "dup_title": 166,
+  "no_date": 0,
+  "too_old": 110,
+  "gate1_fail": 14,
+  "gate2_fail": 12,
+  "passed": 14,
+  "gate2_samples": [
+    "thyssenkrupp nucera: CA resilience supports the pivot as green hydrogen projects move toward deliver",
+    "Thyssenkrupp imports tin from the Amazon to Germany as Brazil investigates pollution caused by minin",
+    "Jefferies cuts target for Thyssenkrupp to €12.50 - 'Buy' - www.marketscreener.com",
+    "Thyssenkrupp AG : Jefferies reiterates its Buy rating - www.marketscreener.com",
+    "Cemex: Upgrades, Not the Rally - Quantisnow"
+  ]
+}
