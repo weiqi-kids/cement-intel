@@ -1,0 +1,16 @@
+{
+  "total_raw": 147,
+  "dup_title": 89,
+  "no_date": 0,
+  "too_old": 32,
+  "gate1_fail": 13,
+  "gate2_fail": 5,
+  "passed": 8,
+  "gate2_samples": [
+    "Vulcan Materials Company (Holding Company) Market Cap – NYSE:VMC - TradingView",
+    "Heidelberg Materials AG Market Cap – BIVA:HEI/N - TradingView",
+    "Heidelberg Materials surpasses 10 million tons of harvested coal ash beneficiated into high-quality ",
+    "Heidelberg Materials rejects bid for Ranville cement works - CemNet.com",
+    "Anhui Conch Cement Sets 2027 Related-Party Procurement Caps at 290 Million Yuan - www.marketscreener"
+  ]
+}

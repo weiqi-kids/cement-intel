@@ -1,5 +1,61 @@
 [
   {
+    "id": "unknown-2026-12-23-001",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "carbon_emissions",
+      "raw_material_energy_cost"
+    ],
+    "impact": "negative",
+    "title": "Italian cement producers warn of plant closures as energy and carbon costs rise",
+    "summary": " Italy’s cement industry is facing mounting pressure from high electricity and carbon costs, with imports now accounting for around a quarter of domestic cem...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182681/italian-cement-producers-warn-of-plant-closures-as-energy-and-carbon-costs-rise.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-002",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "cement_pricing",
+      "raw_material_energy_cost"
+    ],
+    "impact": "negative",
+    "title": "Guangdong cement prices fall as regional index hits two-month low",
+    "summary": " Cement prices across 14 cities in China’s Guangdong province fell by CNY10/t (US$1.49) on 21 December, as lower-priced clinker inflows and weakening year-en...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182680/guangdong-cement-prices-fall-as-regional-index-hits-two-month-low.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-003",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "infrastructure_spending"
+    ],
+    "impact": "neutral",
+    "title": "Moctezuma transports 1425t of cement in Tren Maya freight trial",
+    "summary": " Mexico-based Moctezuma has participated in the first operational freight trial on the Tren Maya railway, transporting 1425t of cement in 15 rail wagons from...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182678/moctezuma-transports-1425t-of-cement-in-tren-maya-freight-trial.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "asia_cement-2026-12-22-001",
     "date": "2026-12-22",
     "companies": [
@@ -126,6 +182,64 @@
       {
         "name": "construction_dive",
         "url": "https://www.constructiondive.com/news/construction-begins-large-gas-plant-carbon-capture/886542/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "vulcan-2026-12-22-008",
+    "date": "2026-12-22",
+    "companies": [
+      "vulcan"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Vulcan Materials Company (VMC) Stock Chart - StockTitan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE40VzBZTmE0NkNlNFk5bmxuc1gwQ0hXX19QazRfMlBxcmo3cGo2Y3Z1UWstREVab0s0V1A2b0gxcjNEYThqc09lUUlSeENjRmc?oc=5\" target=\"_blank\">Vulcan Materials Com",
+    "sources": [
+      {
+        "name": "vulcan",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40VzBZTmE0NkNlNFk5bmxuc1gwQ0hXX19QazRfMlBxcmo3cGo2Y3Z1UWstREVab0s0V1A2b0gxcjNEYThqc09lUUlSeENjRmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "anhui_conch-2026-12-22-009",
+    "date": "2026-12-22",
+    "companies": [
+      "anhui_conch"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Anhui Conch Cement To Buy 20% Of Haihui Company For RMB30.8 Million - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa203Y2ZRcXBNOXpINlVOTHUzNTI4Q01hYno1WTBKVGsyd0ZuY1dFQ3ZsOHl2UDJSWmNWWUVDWjR2UkZjenNnWXh5Q3g1bjFWcWdFNWRwU0JmZUdVS0VuU2FWQ2VVT2tqeXFteFFRWF",
+    "sources": [
+      {
+        "name": "anhui_conch",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa203Y2ZRcXBNOXpINlVOTHUzNTI4Q01hYno1WTBKVGsyd0ZuY1dFQ3ZsOHl2UDJSWmNWWUVDWjR2UkZjenNnWXh5Q3g1bjFWcWdFNWRwU0JmZUdVS0VuU2FWQ2VVT2tqeXFteFFRWFU5YlJLbGlHNFZRZjFEbUVyOWpINE5MNmo3YXpMbXNqa3VRYnZyalpyZzdtLUtnMnlOdWlwNThGSDJLYmdjVTdTM25ZQzZnb3FralZnaEMzSmoyeVhHdVZCZVY5SHBtWjYxblE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-010",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "infrastructure_spending"
+    ],
+    "impact": "neutral",
+    "title": "Top infrastructure construction news of 2026",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/EQJkgj0WXG6LEsGBRN4ElmAhj_zOz3CzKIQNuCiXa5g/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjkxMTc3MTM0LmpwZw==",
+    "sources": [
+      {
+        "name": "construction_dive",
+        "url": "https://www.constructiondive.com/news/top-infrastructure-construction-news-of-2026/886578/",
         "type": "rss"
       }
     ]
@@ -440,6 +554,43 @@
       {
         "name": "construction_dive",
         "url": "https://www.constructiondive.com/news/asce-scores-new-jersey-infrastructure-c/886511/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-018",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "raw_material_energy_cost",
+      "capacity"
+    ],
+    "impact": "neutral",
+    "title": "Dinson commissions 0.4Mt/yr cement plant in Zimbabwe",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/construction-site.jpg\" /></p><p><strong>Zimbabwe:</strong> Dinson Iron and Steel Company (Disco) has commissioned a 0.4Mt/yr cement plant at its i",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21635-dinson-commissions-0-4mt-yr-cement-plant-in-zimbabwe",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-019",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "positive",
+    "title": "33 producers linked to more than half of fossil fuel and cement CO₂ emissions",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/Co2-slider-1500.jpg\" /></p><p><strong>Global:</strong> 33 fossil fuel and cement producers were linked to more than half of global CO₂ emissions f",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21636-33-producers-linked-to-more-than-half-of-fossil-fuel-and-cement-co-emissions",
         "type": "rss"
       }
     ]

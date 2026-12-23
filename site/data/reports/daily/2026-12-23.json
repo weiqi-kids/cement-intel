@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T15:31:36.955712Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-23-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Italian cement producers warn of plant closures as energy and carbon costs rise",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "carbon_emissions",
+        "raw_material_energy_cost"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://www.cemnet.com/News/story/182681/italian-cement-producers-warn-of-plant-closures-as-energy-and-carbon-costs-rise.html"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-23-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Guangdong cement prices fall as regional index hits two-month low",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "cement_pricing",
+        "raw_material_energy_cost"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://www.cemnet.com/News/story/182680/guangdong-cement-prices-fall-as-regional-index-hits-two-month-low.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-23-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Moctezuma transports 1425t of cement in Tren Maya freight trial",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "infrastructure_spending"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.cemnet.com/News/story/182678/moctezuma-transports-1425t-of-cement-in-tren-maya-freight-trial.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "carbon_emissions": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    },
+    "raw_material_energy_cost": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    },
+    "cement_pricing": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    },
+    "infrastructure_spending": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 2
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "raw_material_energy_cost",
+        "count": 2
+      },
+      {
+        "id": "carbon_emissions",
+        "count": 1
+      },
+      {
+        "id": "cement_pricing",
+        "count": 1
+      },
+      {
+        "id": "infrastructure_spending",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 147,
+    "dup_title": 89,
+    "too_old": 32,
+    "gate1_blocked": 13,
+    "gate2_blocked": 5,
+    "passed": 8,
+    "pass_rate": "13.8%",
+    "gate2_block_rate": "8.6%",
+    "gate2_samples": [
+      "Vulcan Materials Company (Holding Company) Market Cap – NYSE:VMC - TradingView",
+      "Heidelberg Materials AG Market Cap – BIVA:HEI/N - TradingView",
+      "Heidelberg Materials surpasses 10 million tons of harvested coal ash beneficiated into high-quality ",
+      "Heidelberg Materials rejects bid for Ranville cement works - CemNet.com",
+      "Anhui Conch Cement Sets 2027 Related-Party Procurement Caps at 290 Million Yuan - www.marketscreener"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為原料能源成本、碳排放、水泥價格相關動態：「Italian cement producers warn of plant closures as energy...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Italian cement producers warn of plant closures as energy and carbon costs rise（碳排放、原料能源成本）",
+        "level": "green"
+      },
+      {
+        "text": "Guangdong cement prices fall as regional index hits two-month low（水泥價格、原料能源成本）",
+        "level": "green"
+      },
+      {
+        "text": "原料能源成本話題出現 2 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
