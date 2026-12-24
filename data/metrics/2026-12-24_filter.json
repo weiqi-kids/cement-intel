@@ -1,0 +1,16 @@
+{
+  "total_raw": 315,
+  "dup_title": 161,
+  "no_date": 0,
+  "too_old": 106,
+  "gate1_fail": 14,
+  "gate2_fail": 17,
+  "passed": 17,
+  "gate2_samples": [
+    "Vulcan Materials Company (Holding Company) Market Cap – NYSE:VMC - TradingView",
+    "Miguel Angel Lopez Borrego to Become New Chairman of thyssenkrupp nucera's Supervisory Board - Yahoo",
+    "thyssenkrupp AG (TKA) Goldman Sachs Reports 5.59% Total Position - TradingView",
+    "Jefferies cuts target for Thyssenkrupp to €12.50 - 'Buy' - marketscreener.com",
+    "THYSSENKRUPP NUCERA AG & CO. Market Cap – OTC:THYKF - TradingView"
+  ]
+}

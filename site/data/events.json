@@ -1,5 +1,83 @@
 [
   {
+    "id": "thyssenkrupp-2026-12-24-001",
+    "date": "2026-12-24",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Key facts: thyssenkrupp's Goldman stake hits 5.59%; threshold reached or crossed Dec. 17 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOHdqMUFEcHhlRkxTYXg3Wk15N29JWS1PZm5nODZUNzdYN1BTYnRKdGVWNmRvSG10UjZQclkzMVJDRko1aWYyTHp4YjFiY1pDVlBMME4zckR1OXJ3czRqY0xNWVg2eGFVRWwtLWY0Tl",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOHdqMUFEcHhlRkxTYXg3Wk15N29JWS1PZm5nODZUNzdYN1BTYnRKdGVWNmRvSG10UjZQclkzMVJDRko1aWYyTHp4YjFiY1pDVlBMME4zckR1OXJ3czRqY0xNWVg2eGFVRWwtLWY0TldHR3U5T2E1RWVtYVBCeUw1OXhqbWRQZjg3cFpYUUZ4MmhWNzB1eTZzTktzZGw0dWRoalRHVEs1UnNnaVRqaDhyc2stak5Obk1wenV5eVRCMUQzNktSUGJOMVZKOEJYWVRmcDhnT2lsZnhGRkg0ZU9n?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "taiwan_cement-2026-12-24-002",
+    "date": "2026-12-24",
+    "companies": [
+      "taiwan_cement"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Taiwan Cement Launches 8th Treasury Stock Buyback: NT$1.594 Billion to Repurchase 43,000 Lots, Shares Jump Over 3.6% - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBsSmxXRWllR2hQSy0tZXpDZDRDYVNxb2g5WEJVbmlBNF8yUmoxVWRFOTRhanV1SUxmS3lManAyLWwtNzhIelB5N1hvd3h0M1k1RUdlRTJ6RWdOckJ5Qy1FMFd4VjN2LWNUOXFVdDhfNG",
+    "sources": [
+      {
+        "name": "taiwan_cement",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsSmxXRWllR2hQSy0tZXpDZDRDYVNxb2g5WEJVbmlBNF8yUmoxVWRFOTRhanV1SUxmS3lManAyLWwtNzhIelB5N1hvd3h0M1k1RUdlRTJ6RWdOckJ5Qy1FMFd4VjN2LWNUOXFVdDhfNGdVNTN0VWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ultratech-2026-12-24-003",
+    "date": "2026-12-24",
+    "companies": [
+      "ultratech"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "UltraTech Cement to invest Rs. 13 779 crores in Indian cement production - World Cement",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPZmtBVHV3TVdkNTN2SGJTbjZYUHRNc2k2eVRDVE9uNGtaRjRVNmFiQ3diY0JnSVJuTFZOODlBNXJfMTVSZmVlZXVsOFpDSHZoSHA1azJKbi1HZDB5RkEzLUhtbTJxSjJOX3dFV0NCNk",
+    "sources": [
+      {
+        "name": "asia_cement",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZmtBVHV3TVdkNTN2SGJTbjZYUHRNc2k2eVRDVE9uNGtaRjRVNmFiQ3diY0JnSVJuTFZOODlBNXJfMTVSZmVlZXVsOFpDSHZoSHA1azJKbi1HZDB5RkEzLUhtbTJxSjJOX3dFV0NCNkJmS3c0d2ZDWGpjX29yUTFnNlVudHhJbUFzMk9RMnAtaDdqeHctV1AwZnItTVhWNnctVzB0TXk1WGh6YmlvMnZyUVhqSFUyT0cxN2ptNlpRcUllQWJR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ultratech-2026-12-24-004",
+    "date": "2026-12-24",
+    "companies": [
+      "ultratech"
+    ],
+    "topics": [
+      "capacity"
+    ],
+    "impact": "neutral",
+    "title": "UltraTech Cement Plans Rs. 13,779 Crore Capacity Expansion - News and Statistics - IndexBox",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNNElTQnREN25FTnpoaEl3QWdFSHVjR0NHa0JJN1BiUS1uZTFEd3pVYk9COXBsVmotdzcwYWV1Wi14bkFZUm9iY04wZ19mdF9JRU9Lem1qYWh1SFExeHJLNWlXN2l0aHQzWHNmRkNzem",
+    "sources": [
+      {
+        "name": "ultratech",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNElTQnREN25FTnpoaEl3QWdFSHVjR0NHa0JJN1BiUS1uZTFEd3pVYk9COXBsVmotdzcwYWV1Wi14bkFZUm9iY04wZ19mdF9JRU9Lem1qYWh1SFExeHJLNWlXN2l0aHQzWHNmRkNzemU2UjB5TmhDT0NPZlJTQm5DNF80NjhHSVQyX1AySVVR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-23-001",
     "date": "2026-12-23",
     "companies": [],
@@ -51,6 +129,64 @@
       {
         "name": "cemnet",
         "url": "https://www.cemnet.com/News/story/182678/moctezuma-transports-1425t-of-cement-in-tren-maya-freight-trial.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-23-004",
+    "date": "2026-12-23",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "THYSSENKRUPP : CITIGROUP CUTS TARGET PRICE TO EUR 18 FROM EUR 18.11 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQUctTXdZQ3NpV0l6VGpMUEM0enpGTklDM3JoYlBzRzkyMEozX3Nva3kwOE43aF9mbkVjOWlhbkpsVV9wcU15M1M5NWdWaFU2RnpfUUFJTjlEc1dYRzJRSC1xUEdRWDNZcE1iS3EwLV",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQUctTXdZQ3NpV0l6VGpMUEM0enpGTklDM3JoYlBzRzkyMEozX3Nva3kwOE43aF9mbkVjOWlhbkpsVV9wcU15M1M5NWdWaFU2RnpfUUFJTjlEc1dYRzJRSC1xUEdRWDNZcE1iS3EwLVU0dWNPVFRnallwaFJSeVo0VmVQekxGQzgySHZwLXNxQy03S0RjVHVya09Nb2xob2I2YmxDLWJFUHFTUWpLNThSa2RzaEh1RnoxaTlUdnhaUEFLWlR5ckx6dkZqemVYd2tJcFNCX0loRGI?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "taiwan_cement-2026-12-23-005",
+    "date": "2026-12-23",
+    "companies": [
+      "taiwan_cement"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "【Lucky Cement FY2026 Q3 Earnings Call】First Three Quarters EPS Just NT$0.18; Vice Chairman Liu Ya-jen Admits Sand and Gravel Losses, Costs Hard to Pass On; Taiwan Cement Demand May Fall Another 10% Next Year - finance.biggo.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FMV8yUzlWVnU2b21tM3ZyQ21pT0pwV3IzWE9FTUZWVl81NWl2eXpMY01FdlpTVURkcjZWM2dKVUl4WWtpRWFFWWZFd1pHSTljYmhGajFxdzRLcHc3RDVDanZR?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "taiwan_cement",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FMV8yUzlWVnU2b21tM3ZyQ21pT0pwV3IzWE9FTUZWVl81NWl2eXpMY01FdlpTVURkcjZWM2dKVUl4WWtpRWFFWWZFd1pHSTljYmhGajFxdzRLcHc3RDVDanZR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-006",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "8 data center projects with 2027 milestones",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/EEBYrc3_CLjcslxlyrT0w6qbWRD1yMdtK4AHQhGJtHM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAwNzIyNTQ3LmpwZw==",
+    "sources": [
+      {
+        "name": "construction_dive",
+        "url": "https://www.constructiondive.com/news/8-data-center-projects-with-milestones-in-2027/886621/",
         "type": "rss"
       }
     ]
@@ -240,6 +376,125 @@
       {
         "name": "construction_dive",
         "url": "https://www.constructiondive.com/news/top-infrastructure-construction-news-of-2026/886578/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-22-011",
+    "date": "2026-12-22",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Miguel Ángel López Borrego to Become New Chairman of thyssenkrupp nucera’s Supervisory Board - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AJBVV95cUxNMFNwZG9jYzR6TUNkd2h1S3ZUYlBhb0FqaTd4NHVyck5tckx1UnFiV0d2RlQ4ZHdfazZoRGVjV3c1VUZCamxJTnZlSkhpTDZMV2l6dG9xMlFFUm5VcG03Z0prcU5mZ0pvS0ZaYkU1aH",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNMFNwZG9jYzR6TUNkd2h1S3ZUYlBhb0FqaTd4NHVyck5tckx1UnFiV0d2RlQ4ZHdfazZoRGVjV3c1VUZCamxJTnZlSkhpTDZMV2l6dG9xMlFFUm5VcG03Z0prcU5mZ0pvS0ZaYkU1aHdzZjVqVkFsYUZENUhqRHp3SVZSSHFZV3pTOWNkWjY5b05adXZFUnR3b2pIRXNDVzJ4MFFGVm1mNGNyeTdycjhYb0hBQVgya2xLd011YVc3UFlsSVFfUUh4TDA4WGtGdDJEb2ZwYlhlbHhPQ0pOTDVDRVpaTDEwUzl5SXplMTFpU0FPcnR2Z2lGa1ZIeXN2NDNHSkpHeXo3M2NKb19OY0J4a3Ziei03RHJ6NzlMY2s5ZHltNDNMMHlzUkVyMzBWZmdwcWVIZEJKWUxiTC1JX0pBeUYteHI2U01pZmlWVGdvdXFfeFU1RUVaSjA2YTNVMU82?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-22-012",
+    "date": "2026-12-22",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Miguel Angel Lopez Borrego To Become Thyssenkrupp Nucera's New Supervisory Board Chairman - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMk5mN3lTbE1Ic3FzWUN4OVNnbTJuQ2Q2Nzg0c184ZEtKRDRVeW1YNU9Ca21iRFZwTUZyTHh0YVNwaWxfcm1QR0pHZTdqenZyRG9XZmsxVGd0UUk1UGVkUkpXWWZDRG5qcUEwbHZrMU",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMk5mN3lTbE1Ic3FzWUN4OVNnbTJuQ2Q2Nzg0c184ZEtKRDRVeW1YNU9Ca21iRFZwTUZyTHh0YVNwaWxfcm1QR0pHZTdqenZyRG9XZmsxVGd0UUk1UGVkUkpXWWZDRG5qcUEwbHZrMUdXaEo3Qm9jSUlDNnlvQ1U3UllKQXVfU3RfbGw5OUpYVjFOaTFMY3d3aDJKTlF5dXV6QXptc0dpdERYR3dUTHdoUDBxd0xGcjRVS3pvTFZNeXJLMkpfTVY4Z1owUkZSOUJ5NWtKSG1NTm0tUkNPbHFrYTRoSUxfN00tRHBoWjhqWQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "holcim-2026-12-22-013",
+    "date": "2026-12-22",
+    "companies": [
+      "holcim"
+    ],
+    "topics": [
+      "infrastructure_spending",
+      "raw_material_energy_cost"
+    ],
+    "impact": "neutral",
+    "title": "CFL cargo operates first limestone train for Holcim - Railvolution",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPNTVwSmk2TkZrcTNSV29KTDhjNUJLREVQTmhqVkVOZGRCTHE1SVhjSHdNRnJSWFYtWnVGUHJ3WklVM1Z4TFNLSURWMGZhUTBOR0dHT0Znd00tQU1hYkxrZVFwbVptVkhyUzR4S0lCVG",
+    "sources": [
+      {
+        "name": "holcim",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNTVwSmk2TkZrcTNSV29KTDhjNUJLREVQTmhqVkVOZGRCTHE1SVhjSHdNRnJSWFYtWnVGUHJ3WklVM1Z4TFNLSURWMGZhUTBOR0dHT0Znd00tQU1hYkxrZVFwbVptVkhyUzR4S0lCVGgtSWU2cXhUYS1sSkkwT0l5cFF1eUtHcTVyY05VYmdB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ultratech-2026-12-22-014",
+    "date": "2026-12-22",
+    "companies": [
+      "ultratech"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "UltraTech Cement Limited Market Cap – NSE:ULTRACEMCO - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5uRFA4aE9vLTFid3ROVEs5Q0ZfbFBWTjFOOUJ2OFhsVXlQa1Y0RERPS0hjOUVMYll1RUJ6Q3FqMVNScFhkbWw0RzNsZUJYYlVSZDJ6VlBBNGVBLXlkMDJHeERhTDhacGQ4aGRVVHlZaj",
+    "sources": [
+      {
+        "name": "ultratech",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uRFA4aE9vLTFid3ROVEs5Q0ZfbFBWTjFOOUJ2OFhsVXlQa1Y0RERPS0hjOUVMYll1RUJ6Q3FqMVNScFhkbWw0RzNsZUJYYlVSZDJ6VlBBNGVBLXlkMDJHeERhTDhacGQ4aGRVVHlZajgyeVBYR3prbGFzZENwdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "taiheiyo-2026-12-22-015",
+    "date": "2026-12-22",
+    "companies": [
+      "taiheiyo"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Taiheiyo Cement Corporation Market Cap – TSE:5233 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBCMnBHd1ZCVVAxTHFMcHU4MUFrblVsTjVIU0ZXa0dEMWl4UTlDd3EzTEVpUlZ4eURLR1NqRkFKRWdqaVAxclV5R2E5dndRN1g1RUt4cTNXaVpmQVB6aEo1UGRlbmFUZ2ZQTE5WbHFsZk",
+    "sources": [
+      {
+        "name": "taiheiyo",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCMnBHd1ZCVVAxTHFMcHU4MUFrblVsTjVIU0ZXa0dEMWl4UTlDd3EzTEVpUlZ4eURLR1NqRkFKRWdqaVAxclV5R2E5dndRN1g1RUt4cTNXaVpmQVB6aEo1UGRlbmFUZ2ZQTE5WbHFsZklvOXk0Q0E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "siam_cement-2026-12-22-016",
+    "date": "2026-12-22",
+    "companies": [
+      "siam_cement"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Siam Cement PCL (TCM1.MU) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BMHc2c0FHR3g0QkxsQmR5bTRmUTRSNFpWZTZHQ3U4NjV0bkh2cnlic3pScDRIVTY1QXlod3Z3OEloMENBeThzSmtmRHlUcDFfc2Z1aVo1enNjYkhkWHN0cVhVQ1lCZw?oc=5\" targe",
+    "sources": [
+      {
+        "name": "siam_cement",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BMHc2c0FHR3g0QkxsQmR5bTRmUTRSNFpWZTZHQ3U4NjV0bkh2cnlic3pScDRIVTY1QXlod3Z3OEloMENBeThzSmtmRHlUcDFfc2Z1aVo1enNjYkhkWHN0cVhVQ1lCZw?oc=5",
         "type": "rss"
       }
     ]
@@ -591,6 +846,42 @@
       {
         "name": "global_cement",
         "url": "https://www.globalcement.com/news/21636-33-producers-linked-to-more-than-half-of-fossil-fuel-and-cement-co-emissions",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-020",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "raw_material_energy_cost"
+    ],
+    "impact": "positive",
+    "title": "South Korean cement producers switch to short-term coal contracts as prices rise",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/south-korea-flag-fabric.jpg\" /></p><p><strong>South Korea:</strong> South Korean cement producers are moving away from annual coal supply contract",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21637-south-korean-cement-producers-switch-to-short-term-coal-contracts-as-prices-rise",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-021",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "negative",
+    "title": "Kyrgyzstan to develop industrial emissions reduction roadmap",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/sustainability-1500.jpg\" /></p><p><strong>Kyrgyzstan:</strong> The Kyrgyzstan government plans to develop a roadmap for reducing greenhouse gas em",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21638-kyrgyzstan-to-develop-industrial-emissions-reduction-roadmap",
         "type": "rss"
       }
     ]
@@ -1194,6 +1485,46 @@
       {
         "name": "taiwan_cement",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92MFBHc2FjenVnajlMbmFNWXNlYTByNl9oVWU3YVpFcGlnSU5hb0hWZjJSQnJYMHJaTHdkRnNvQWZoN2pOZHVyZVJzd3pua2VxTFR0VVZB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-18-024",
+    "date": "2026-12-18",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Licensable picture: CEO of Thyssenkrupp Hiesinger poses in front of the company's headquarters in Essen - Reuters Connect",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxPLURwWlRkUnVLYWQ0X2VmN204UzA0b3NTRHpUeE9mdlZGU3p4MEtScWdDdF9meHhobXE4Z3dUSnY4RmdSLTR5NW16cGd1LXdSMTkzazRyU2FJdkw3dlZrNDRpeHp6Q0ZRN3MyMnphQU",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPLURwWlRkUnVLYWQ0X2VmN204UzA0b3NTRHpUeE9mdlZGU3p4MEtScWdDdF9meHhobXE4Z3dUSnY4RmdSLTR5NW16cGd1LXdSMTkzazRyU2FJdkw3dlZrNDRpeHp6Q0ZRN3MyMnphQUVCU0xTV25uWHhaZnBpRFhTMFBXWVhDLU5WSEhYZG1Zc3hmd3A2bElBbFZxUkRISDRVQ2t1ai1fR0YwVzJ2T0VrdWJKZkRGV2lRTVhmZDVWbUdaRjJmU0NTUk5TSGNIenZDeVlFSXotelZrcE9NeHdJVzBoY1pTQk55Vks1bmNiQTdXYWJRN0lQcG1ldXBWckdRR1dadg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "thyssenkrupp-2026-12-18-025",
+    "date": "2026-12-18",
+    "companies": [
+      "thyssenkrupp"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Licensable picture: ThyssenKrupp steel factory in Duisburg - Reuters Connect",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQnVfRHdxX0p4VEFLSzl1aUgxODJyY0g0ak9DRE1RaXdoeDhLeUljZEtabHZYa01RU1ZNamRBdjVnYzAyV08xQ0dNaEtyN1NCOTAyN0hrMkdpYUwyZ3JJVGRZSWRrZmJNcXktV3VfYV",
+    "sources": [
+      {
+        "name": "thyssenkrupp",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQnVfRHdxX0p4VEFLSzl1aUgxODJyY0g0ak9DRE1RaXdoeDhLeUljZEtabHZYa01RU1ZNamRBdjVnYzAyV08xQ0dNaEtyN1NCOTAyN0hrMkdpYUwyZ3JJVGRZSWRrZmJNcXktV3VfYVdyUWJSOVp5TkkyU3F3UDJWYkZtbjlzNU90WmlfOHduXy03YVh2NER5RVFSVjlsTVd6OUFmREZaYjltWmJycU1sNDI1OXlZM2t4VXVjQ2Z3ckhJYmZlaHRWeA?oc=5",
         "type": "rss"
       }
     ]
