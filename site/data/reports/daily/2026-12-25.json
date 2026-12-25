@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:29:39.711715Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "vulcan-2026-12-25-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Higher Interest Rates Weighed on Vulcan Materials’ (VMC) Performance - Yahoo Finance",
+      "companies": [
+        "vulcan"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX0x3TmNMYzJPa2pYYmxuV2RiaGtqQnBqaE1BQ2plbmVXczg4RHEwelBFRkZXR3hmVG9XS0pHQklHR1BOaUJHOFotV1dVWEpZU2cwMV9OZHVjWThZV2lYOUN6amVuOFZUdWV6eGlKYzA3ZzdsY0ZrMXExeGgwQWFPT2c5TG1handIaHhLN3d4eTB1S0szRXNBcHpQTzJEdHhkZHVV?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "ultratech-2026-12-25-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "UltraTech Cement's Rs 42.12-cr GST demand quashed, faces interest and penalty - FlipItMoney",
+      "companies": [
+        "ultratech"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNmRKVzIxR0VRdm5xMlNfclhKQTJlZTJOOF9qWlQyTTR3QWllaXVUVDdSTFdhZ0FDSmVzdDlOM1NoUnFBYlllcDl1c3MxM3hYYzFRMmllZHFsNGF5MWVWU1NCNnJxRXB1dXI0Mlk2TFprWnVtMXZXalE3YUN0MEVZYnl4QTBxZ1g1djI0VGpJN1E2b3JNbmdyaGxnX090b3BKM1JV?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "vulcan",
+        "count": 1
+      },
+      {
+        "id": "ultratech",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 315,
+    "dup_title": 171,
+    "too_old": 105,
+    "gate1_blocked": 15,
+    "gate2_blocked": 15,
+    "passed": 9,
+    "pass_rate": "6.2%",
+    "gate2_block_rate": "10.4%",
+    "gate2_samples": [
+      "Vulcan Materials Company (Holding Company) Market Cap – NYSE:VMC - TradingView",
+      "Miguel Angel Lopez Borrego to Become New Chairman of thyssenkrupp nucera's Supervisory Board - Yahoo",
+      "thyssenkrupp AG (TKA) Goldman Sachs Reports 5.59% Total Position - TradingView",
+      "THYSSENKRUPP NUCERA AG & CO. Market Cap – OTC:THYKF - TradingView",
+      "Jefferies cuts target for Thyssenkrupp to €12.50 - 'Buy' - marketscreener.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為Vulcan Materials、UltraTech相關動態：「Higher Interest Rates Weighed on Vulcan Materials’ (VMC) ...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Higher Interest Rates Weighed on Vulcan Materials’ (VMC) Performance - Yahoo ...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "UltraTech Cement's Rs 42.12-cr GST demand quashed, faces interest and penalty...",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
