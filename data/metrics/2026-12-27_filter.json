@@ -1,0 +1,16 @@
+{
+  "total_raw": 317,
+  "dup_title": 171,
+  "no_date": 0,
+  "too_old": 117,
+  "gate1_fail": 15,
+  "gate2_fail": 9,
+  "passed": 5,
+  "gate2_samples": [
+    "Vulcan Materials Company (Holding Company) Market Cap – NYSE:VMC - TradingView",
+    "thyssenkrupp AG (TKA) Goldman Sachs Reports 5.59% Total Position - TradingView",
+    "THYSSENKRUPP NUCERA AG & CO. Market Cap – OTC:THYKF - TradingView",
+    "thyssenkrupp nucera: CA resilience supports the pivot as green hydrogen projects move toward deliver",
+    "Heidelberg Materials Pauses Its GeZero CO₂ Capture Project in Geseke - Energynews.pro"
+  ]
+}
