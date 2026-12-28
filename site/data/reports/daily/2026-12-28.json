@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:34:16.068227Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "thyssenkrupp-2026-12-28-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Weekly Recap: thyssenkrupp's price target cut to €12.50 and Goldman Sachs's stake rises to 5.59% - TradingView",
+      "companies": [
+        "thyssenkrupp"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSHR2Y0hwbTBSbTIwTmRUY0hiTHV3SU01Z3lMTUI5VzM4TTc5dVAzNU5vc00zdlItaDRma3RWZlFiOG1BV2ZmQnBhdElCV1hWWElLRFN6bF95YmpsM204X3NmT2RTd240OFlqQmxvdjRTc1BFWUc0Ny1lWTg0QkFfM1dseThvT3FEeVJka3h0elFNWmFmQTAzRU5XQmtGckZSWFZvYXI1U3I4Vm1RRVBJdVBaMHgyNEFlS2FVdnVhcTI4NXVNell1OUF6aHo4aTVwdW53X1FZeWo5VEZ1UHhvVEE3QVNDMVhEY1pB?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-28-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Brice Aggregates invests in Needingworth Quarry",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "infrastructure_spending"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.cemnet.com/News/story/182657/brice-aggregates-invests-in-needingworth-quarry.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "infrastructure_spending": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "thyssenkrupp",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "infrastructure_spending",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 313,
+    "dup_title": 173,
+    "too_old": 110,
+    "gate1_blocked": 14,
+    "gate2_blocked": 11,
+    "passed": 5,
+    "pass_rate": "3.6%",
+    "gate2_block_rate": "7.9%",
+    "gate2_samples": [
+      "Vulcan Materials Company (Holding Company) Market Cap – NYSE:VMC - TradingView",
+      "Miguel Angel Lopez Borrego to Become New Chairman of thyssenkrupp nucera's Supervisory Board - Yahoo",
+      "thyssenkrupp AG (TKA) Goldman Sachs Reports 5.59% Total Position - TradingView",
+      "thyssenkrupp nucera: CA resilience supports the pivot as green hydrogen projects move toward deliver",
+      "Heidelberg Materials Pauses Its GeZero CO₂ Capture Project in Geseke - Energynews.pro"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為蒂森克虜伯相關動態：「Weekly Recap: thyssenkrupp's price target cut to €12.50 a...」。主要關注主題為基建支出，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Weekly Recap: thyssenkrupp's price target cut to €12.50 and Goldman Sachs's s...",
+        "level": "green"
+      },
+      {
+        "text": "Brice Aggregates invests in Needingworth Quarry（基建支出）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
