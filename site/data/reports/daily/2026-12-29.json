@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:14:55.432310Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-29-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Loram signs up for a battery shunter on five-year lease - Railway Supply",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "infrastructure_spending",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KVUh4TnQzeFNHRDMwRFpVY3VpUXRZTDQ5M0pGazFRLUhYQnZ0UFN6LUhJSDJSbm9nS2RqSjdaM196YnVzNmFYTlRBUGc5cXpfNFB1NnlPQ2U1NjBUVmd5alV1aXlwelpaYURCd0pib2tpRHpKSnhmZnlQNA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "ultratech-2026-12-29-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "SBTi Validates UltraTech Cement’s Revised Emissions Targets Aligned with 1.5°C Pathway - Machine Maker",
+      "companies": [
+        "ultratech"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "carbon_emissions",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ29NRHdSZEwxV29XbnVpRElSUjBtRjFQRk9YYnNKRFFjaVlRTWp1amxxTGNkZkRwRDF4ajVad29aR280cDZSVElOMUE0Q0hUd2VBZDVmQ29HYUxubk5TUC02M0pqLTFiN2xHcDBiNlpGa081cXREcWJleEJ3S3VIOEpJVnJESldidDI4M2pZTDNETGJmWlhPemNid04yLVUydEpWTjlUOFhoRkZoWFloR2VZODFGWmlROFE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-29-010",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Morocco confirms no profit threshold for 40% cement tax",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.cemnet.com/News/story/182700/morocco-confirms-no-profit-threshold-for-40-cement-tax.html"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-29-011",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Brazilian building materials outlook weakens",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "guidance"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://www.cemnet.com/News/story/182658/brazilian-building-materials-outlook-weakens.html"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-29-007",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "涉及產能"
+      ],
+      "title": "Hunan confirms dismantling of six more clinker lines",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "raw_material_energy_cost",
+        "capacity"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.cemnet.com/News/story/182701/hunan-confirms-dismantling-of-six-more-clinker-lines.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "carbon_emissions": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "infrastructure_spending": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.12,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "raw_material_energy_cost": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 11,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 10,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "ultratech",
+        "count": 3
+      },
+      {
+        "id": "holcim",
+        "count": 1
+      },
+      {
+        "id": "cnbm",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "carbon_emissions",
+        "count": 4
+      },
+      {
+        "id": "earnings",
+        "count": 4
+      },
+      {
+        "id": "raw_material_energy_cost",
+        "count": 3
+      },
+      {
+        "id": "inventory",
+        "count": 2
+      },
+      {
+        "id": "infrastructure_spending",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 308,
+    "dup_title": 166,
+    "too_old": 112,
+    "gate1_blocked": 8,
+    "gate2_blocked": 9,
+    "passed": 13,
+    "pass_rate": "9.2%",
+    "gate2_block_rate": "6.3%",
+    "gate2_samples": [
+      "Vulcan Materials Company (Holding Company) Market Cap – NYSE:VMC - TradingView",
+      "Miguel Angel Lopez Borrego to Become New Chairman of thyssenkrupp nucera's Supervisory Board - Yahoo",
+      "thyssenkrupp AG (TKA) Goldman Sachs Reports 5.59% Total Position - TradingView",
+      "thyssenkrupp nucera: CA resilience supports the pivot as green hydrogen projects move toward deliver",
+      "Asia Cement mine report sent back for revisions in first environmental review - Taiwan News"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 11 則事件，焦點為UltraTech、Holcim、中國建材相關動態：「Loram signs up for a battery shunter on five-year lease -...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Loram signs up for a battery shunter on five-year lease - Railway Supply（基建支出、財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "SBTi Validates UltraTech Cement’s Revised Emissions Targets Aligned with 1.5°...（碳排放、財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "庫存話題出現 2 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
