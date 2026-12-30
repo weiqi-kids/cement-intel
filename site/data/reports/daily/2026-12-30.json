@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T15:47:16.796607Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "cemex-2026-12-30-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Cemex Ventures announces winners of construction startup competition 2026 - World Cement",
+      "companies": [
+        "cemex"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFpUTG1xXzNvWWdBanJBc2Y0WE54Y0Z4WEgwemtoUjdOLWNsSWo3LUEtYlhobjFuQmhsNEFHRVR4d3ZFT1Z2NV9IempkQUVkQ1ZxZnN3VTU3V3U5ZUJsSGVhWnZuRDFOV3FWa2VmQ2hYcmIxbkoxeUtmWTZNcXI1QWNuYmQwQWl1SmQxdjdDbzdySVVYMTJHMFBnVnBKWHZ6VTJfOE12RzgzbUtmYVpGTFVqWXN2OXMybzQ1OWFGbWRHUQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "heidelberg-2026-12-30-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Heidelberg Materials’ Padeswood CCS project gains pace - Machinery Market",
+      "companies": [
+        "heidelberg"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "carbon_emissions",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeFkxX3AtdnRuWHpPWFR0dndtWGpWMnNKa1ItRUNQU2U3MlMydTVmbkplS2VMRnRSdW45OFI4QVVnVkpTYVpqODkySzlsOFZOMFFUMThxR1U2Z0M4NWhQeUpUN0JQQ1FTYjd1S3JUYjdrN2hJR001T256cWpzckN0MThPZ1Q1ZmNvVmdsR1hkdU1lclI1Yk05LTYtd29MaERmdEE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "asia_cement-2026-12-30-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Asia Cement Targets Winter Construction Market With Concrete That Holds Strength at -15°C - 파이낸셜뉴스",
+      "companies": [
+        "asia_cement"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RMHI3LTRvdFF0ZFBlSzNnZmo5ZUFYYlplQ2JEMjg4UXVrb1pzSTgtR3M5LWxMc1FaRVIwRU1Jc1QwN3dETnJvTXBqYVV2YWFwX0U4b3c1RWE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-30-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "South Korea's Five Cement Makers See Operating Profit Halved, Face 1.4 Trillion Won Investment Burden from Nitrogen Oxide Rules - BigGo Finance",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BZXRSTnVJQnIyLUVidExROUwySkJyM3duWnFTYWM1Q002Z3JlYVFlRVIySkRzLVIza1ZHMjR3MF9vQnlMX0hjM3llT1M5Unl5Qjd3MXM4UlpiN0hRODB4MVF1aXlqQU5kSFE3QnlNVElQanc2M1E?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-30-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Korean cement makers face potential 1.4 trillion won cost as profits halve - Chosunbiz",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWtUNWd2RGJ2dVRJRG5FWDBlUDNrZk53UW9zc3FVQ3BKVm9GTnVXdW8zYkRSNVlYZklFOWE3cng2eWV0VTBTb2o5VUhyUElxLUZGVTdnQVRXdHU4a1JtX0Y2Xzh1ZkRlU0IzbC1ZaHNHd2pDWXpTTkZFNnRWWF9hWmpDcEfSAZgBQVVfeXFMTVd5MlZfZWl3VklMRkJYc2dwNll5NE9YQTVyYzcyb2NjRGVqT2RPS2FJelFVeDM3a216RmNpMl9vMld2eUlya1B0aVdPbzBKT0RRb2ZCdEVqSVRYNVFRRllRT2owYXpPd2x4TkJFVUlpTlk2dVM0RzduanBjNERPejRzWEo3UWlDRFJiZFUxNWh1NDlfaEg0RnA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "carbon_emissions": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.12,
+      "sentiment_7d_avg": null
+    },
+    "raw_material_energy_cost": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "cement_pricing": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    },
+    "infrastructure_spending": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 13,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 10,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "cemex",
+        "count": 1
+      },
+      {
+        "id": "heidelberg",
+        "count": 1
+      },
+      {
+        "id": "asia_cement",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 5
+      },
+      {
+        "id": "carbon_emissions",
+        "count": 4
+      },
+      {
+        "id": "raw_material_energy_cost",
+        "count": 3
+      },
+      {
+        "id": "capacity",
+        "count": 2
+      },
+      {
+        "id": "inventory",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 231,
+    "dup_title": 124,
+    "too_old": 82,
+    "gate1_blocked": 5,
+    "gate2_blocked": 4,
+    "passed": 16,
+    "pass_rate": "15.0%",
+    "gate2_block_rate": "3.7%",
+    "gate2_samples": [
+      "thyssenkrupp AG (TKA) Goldman Sachs Reports 5.59% Total Position - TradingView",
+      "Heidelberg Materials AG (GEM) Statistics – EURONEXT:1HEI - TradingView",
+      "Asia Cement mine report sent back for revisions in first environmental review - Taiwan News",
+      "Heidelberg Materials rejects bid for Ranville cement works"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 13 則事件，焦點為CEMEX、海德堡材料、亞泥相關動態：「Cemex Ventures announces winners of construction startup ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Cemex Ventures announces winners of construction startup competition 2026 - W...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Heidelberg Materials’ Padeswood CCS project gains pace - Machinery Market（碳排放、財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "原料能源成本話題出現 3 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

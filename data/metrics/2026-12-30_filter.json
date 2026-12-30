@@ -1,0 +1,15 @@
+{
+  "total_raw": 231,
+  "dup_title": 124,
+  "no_date": 0,
+  "too_old": 82,
+  "gate1_fail": 5,
+  "gate2_fail": 4,
+  "passed": 16,
+  "gate2_samples": [
+    "thyssenkrupp AG (TKA) Goldman Sachs Reports 5.59% Total Position - TradingView",
+    "Heidelberg Materials AG (GEM) Statistics – EURONEXT:1HEI - TradingView",
+    "Asia Cement mine report sent back for revisions in first environmental review - Taiwan News",
+    "Heidelberg Materials rejects bid for Ranville cement works"
+  ]
+}

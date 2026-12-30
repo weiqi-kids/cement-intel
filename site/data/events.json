@@ -1,5 +1,249 @@
 [
   {
+    "id": "cemex-2026-12-30-001",
+    "date": "2026-12-30",
+    "companies": [
+      "cemex"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Cemex Ventures announces winners of construction startup competition 2026 - World Cement",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFpUTG1xXzNvWWdBanJBc2Y0WE54Y0Z4WEgwemtoUjdOLWNsSWo3LUEtYlhobjFuQmhsNEFHRVR4d3ZFT1Z2NV9IempkQUVkQ1ZxZnN3VTU3V3U5ZUJsSGVhWnZuRDFOV3FWa2VmQ2",
+    "sources": [
+      {
+        "name": "cemex",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFpUTG1xXzNvWWdBanJBc2Y0WE54Y0Z4WEgwemtoUjdOLWNsSWo3LUEtYlhobjFuQmhsNEFHRVR4d3ZFT1Z2NV9IempkQUVkQ1ZxZnN3VTU3V3U5ZUJsSGVhWnZuRDFOV3FWa2VmQ2hYcmIxbkoxeUtmWTZNcXI1QWNuYmQwQWl1SmQxdjdDbzdySVVYMTJHMFBnVnBKWHZ6VTJfOE12RzgzbUtmYVpGTFVqWXN2OXMybzQ1OWFGbWRHUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "heidelberg-2026-12-30-002",
+    "date": "2026-12-30",
+    "companies": [
+      "heidelberg"
+    ],
+    "topics": [
+      "carbon_emissions",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Heidelberg Materials’ Padeswood CCS project gains pace - Machinery Market",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPeFkxX3AtdnRuWHpPWFR0dndtWGpWMnNKa1ItRUNQU2U3MlMydTVmbkplS2VMRnRSdW45OFI4QVVnVkpTYVpqODkySzlsOFZOMFFUMThxR1U2Z0M4NWhQeUpUN0JQQ1FTYjd1S3JUYj",
+    "sources": [
+      {
+        "name": "heidelberg",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeFkxX3AtdnRuWHpPWFR0dndtWGpWMnNKa1ItRUNQU2U3MlMydTVmbkplS2VMRnRSdW45OFI4QVVnVkpTYVpqODkySzlsOFZOMFFUMThxR1U2Z0M4NWhQeUpUN0JQQ1FTYjd1S3JUYjdrN2hJR001T256cWpzckN0MThPZ1Q1ZmNvVmdsR1hkdU1lclI1Yk05LTYtd29MaERmdEE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "asia_cement-2026-12-30-003",
+    "date": "2026-12-30",
+    "companies": [
+      "asia_cement"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Asia Cement Targets Winter Construction Market With Concrete That Holds Strength at -15°C - 파이낸셜뉴스",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RMHI3LTRvdFF0ZFBlSzNnZmo5ZUFYYlplQ2JEMjg4UXVrb1pzSTgtR3M5LWxMc1FaRVIwRU1Jc1QwN3dETnJvTXBqYVV2YWFwX0U4b3c1RWE?oc=5\" target=\"_blank\">Asia Cem",
+    "sources": [
+      {
+        "name": "asia_cement",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RMHI3LTRvdFF0ZFBlSzNnZmo5ZUFYYlplQ2JEMjg4UXVrb1pzSTgtR3M5LWxMc1FaRVIwRU1Jc1QwN3dETnJvTXBqYVV2YWFwX0U4b3c1RWE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-004",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "South Korea's Five Cement Makers See Operating Profit Halved, Face 1.4 Trillion Won Investment Burden from Nitrogen Oxide Rules - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1BZXRSTnVJQnIyLUVidExROUwySkJyM3duWnFTYWM1Q002Z3JlYVFlRVIySkRzLVIza1ZHMjR3MF9vQnlMX0hjM3llT1M5Unl5Qjd3MXM4UlpiN0hRODB4MVF1aXlqQU5kSFE3QnlNVE",
+    "sources": [
+      {
+        "name": "asia_cement",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BZXRSTnVJQnIyLUVidExROUwySkJyM3duWnFTYWM1Q002Z3JlYVFlRVIySkRzLVIza1ZHMjR3MF9vQnlMX0hjM3llT1M5Unl5Qjd3MXM4UlpiN0hRODB4MVF1aXlqQU5kSFE3QnlNVElQanc2M1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-005",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Korean cement makers face potential 1.4 trillion won cost as profits halve - Chosunbiz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWtUNWd2RGJ2dVRJRG5FWDBlUDNrZk53UW9zc3FVQ3BKVm9GTnVXdW8zYkRSNVlYZklFOWE3cng2eWV0VTBTb2o5VUhyUElxLUZGVTdnQVRXdHU4a1JtX0Y2Xzh1ZkRlU0IzbC1ZaH",
+    "sources": [
+      {
+        "name": "asia_cement",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWtUNWd2RGJ2dVRJRG5FWDBlUDNrZk53UW9zc3FVQ3BKVm9GTnVXdW8zYkRSNVlYZklFOWE3cng2eWV0VTBTb2o5VUhyUElxLUZGVTdnQVRXdHU4a1JtX0Y2Xzh1ZkRlU0IzbC1ZaHNHd2pDWXpTTkZFNnRWWF9hWmpDcEfSAZgBQVVfeXFMTVd5MlZfZWl3VklMRkJYc2dwNll5NE9YQTVyYzcyb2NjRGVqT2RPS2FJelFVeDM3a216RmNpMl9vMld2eUlya1B0aVdPbzBKT0RRb2ZCdEVqSVRYNVFRRllRT2owYXpPd2x4TkJFVUlpTlk2dVM0RzduanBjNERPejRzWEo3UWlDRFJiZFUxNWh1NDlfaEg0RnA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-006",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "raw_material_energy_cost"
+    ],
+    "impact": "neutral",
+    "title": "Vietnam estimates 2026 cement and clinker output at 125Mt",
+    "summary": "  Vietnam produced an estimated 125Mt of cement and clinker in 2026, according to year-end figures from the Ministry of Construction reported on 28 December....",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182708/vietnam-estimates-2026-cement-and-clinker-output-at-125mt.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-007",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "raw_material_energy_cost"
+    ],
+    "impact": "neutral",
+    "title": "Jinfeng fires up 2.7Mta clinker line in Jiangsu",
+    "summary": "  Jinfeng Group’s Qianfeng subsidiary carried out the first firing of its new clinker line at Liyang, in China’s Jiangsu province, on 26 December, according ...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182707/jinfeng-fires-up-2-7mta-clinker-line-in-jiangsu.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-008",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "Japan targets December 2027 start for carbon allowance trading",
+    "summary": "  Japan’s economy ministry is targeting 1 December 2027 for the opening of its carbon allowance market, according to Japanese reporting on ministry papers pr...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182705/japan-targets-december-2027-start-for-carbon-allowance-trading.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-009",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "carbon_emissions"
+    ],
+    "impact": "neutral",
+    "title": "Lithuania targets March agreement on EU carbon market reform",
+    "summary": "  Lithuania’s incoming EU Council presidency is targeting 12 March 2027 for environment ministers to agree a common position on reform of the EU Emissions Tr...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182704/lithuania-targets-march-agreement-on-eu-carbon-market-reform.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-010",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "KCP to close Arakkonam cement packing facility",
+    "summary": "  Indian cement producer KCP will close its cement packing facility at Arakkonam, Tamil Nadu, on 31 December, according to a 28 December stock exchange filin...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182703/kcp-to-close-arakkonam-cement-packing-facility.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-011",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "cement_pricing"
+    ],
+    "impact": "negative",
+    "title": "Chinese concrete prices remain under pressure",
+    "summary": "Ready-mixed concrete prices in China remain significantly below year-earlier levels despite stabilising in recent weeks. The national average price of C30 no...",
+    "sources": [
+      {
+        "name": "cemnet",
+        "url": "https://www.cemnet.com/News/story/182659/chinese-concrete-prices-remain-under-pressure.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-012",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "infrastructure_spending",
+      "raw_material_energy_cost",
+      "capacity"
+    ],
+    "impact": "positive",
+    "title": "New clinker-loading facilities to support Pakistan cement exports",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/clinker-1500.jpg\" /></p><p><strong>Pakistan:</strong> New cargo-handling infrastructure at Karachi Port is expected to increase capacity for Pakis",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21646-new-clinker-loading-facilities-to-support-pakistan-cement-exports",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-013",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "carbon_emissions",
+      "capacity"
+    ],
+    "impact": "positive",
+    "title": "Pioneer Cement to increase solar capacity at Pakistan plant to 61MW",
+    "summary": "<p><img src=\"https://www.globalcement.com/images/news/Solar-power-1500.jpg\" /></p><p><strong>Pakistan:</strong> Pioneer Cement has signed an agreement with Zero Carbon to install an additional 30MW of",
+    "sources": [
+      {
+        "name": "global_cement",
+        "url": "https://www.globalcement.com/news/21643-pioneer-cement-to-increase-solar-capacity-at-pakistan-plant-to-61mw",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "holcim-2026-12-29-001",
     "date": "2026-12-29",
     "companies": [
@@ -213,6 +457,27 @@
     ]
   },
   {
+    "id": "holcim-2026-12-29-012",
+    "date": "2026-12-29",
+    "companies": [
+      "holcim"
+    ],
+    "topics": [
+      "carbon_emissions",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Building What Lasts: Holcim UAE's 2026 Reflections On Decarbonisation And Resilient Cities - Mena FN",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQS1dhTHdRV09pVVd6OTdFQ2dhTm5jdGtHVmJsdWZfdVFVQkN1Y0F5a0NzdWY2UHlCZk9tY08wR3pfdVJuOGVBcFBSNHRacXN6TU5BN3Z3S2tMNkk3Xy1sUktzQUpkZERyeHFYeUZsbU",
+    "sources": [
+      {
+        "name": "holcim",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS1dhTHdRV09pVVd6OTdFQ2dhTm5jdGtHVmJsdWZfdVFVQkN1Y0F5a0NzdWY2UHlCZk9tY08wR3pfdVJuOGVBcFBSNHRacXN6TU5BN3Z3S2tMNkk3Xy1sUktzQUpkZERyeHFYeUZsbUFseEpDOHVFeXJheXNQZ2ljXzJPODU0emZmQmtkX0dKOXljdk1VRGg0d1I2bkN6SmI0UVpRUkxIQnJZQnNrbjQ5Y09xRFBQUV9USEE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "thyssenkrupp-2026-12-28-001",
     "date": "2026-12-28",
     "companies": [
@@ -282,6 +547,42 @@
       {
         "name": "cemnet",
         "url": "https://www.cemnet.com/News/story/182686/bolivian-cement-production-falls-12-in-september.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "vulcan-2026-12-28-005",
+    "date": "2026-12-28",
+    "companies": [
+      "vulcan"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Vulcan Materials Executive Chairman Tom Hill to Retire Dec 31; CEO Ronnie Pruitt to Succeed Him as Chairman - scanx.trade",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQQTRmZ3V6TXJidHB6MnN3cVJKaFpodlRHOWRvVi1yQUZqZDBxODlheEdCUTVRdG83MnlBRlhyU2QtRm9RaFc3OG5kU19qZ0lZSlNZVlBKLXVnOWxuZlpyN1JPV3ROeXkweWhOV1FiTW",
+    "sources": [
+      {
+        "name": "vulcan",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQTRmZ3V6TXJidHB6MnN3cVJKaFpodlRHOWRvVi1yQUZqZDBxODlheEdCUTVRdG83MnlBRlhyU2QtRm9RaFc3OG5kU19qZ0lZSlNZVlBKLXVnOWxuZlpyN1JPV3ROeXkweWhOV1FiTWhtWUNfdTc1RF9TQ0EyVVJ4WnhZYTQzNXpWbmU5dnVUSHVIUXZ2SFZJc3lvdHRYUEx5Z3lLck9ZNncyOFlSS0ExSkYzUF9LOFM0TVBqZDBuVQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "vulcan-2026-12-28-006",
+    "date": "2026-12-28",
+    "companies": [
+      "vulcan"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "RBC Capital lowers Vulcan Materials price target to $293 - scanx.trade",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOWRfdm05VXh5ZUs0aGNPYlRfczZsWjA1YU91UnZkZ3FLOXBpOVE4MFp6ZXhMODMwZHRCNGdQSmF5VGdDQ0txeGZsS0h6UWdmOURXTmtqdW9HZi1HdVJGaG1tNTFQaUZ3NDJ5X2lkNm",
+    "sources": [
+      {
+        "name": "vulcan",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOWRfdm05VXh5ZUs0aGNPYlRfczZsWjA1YU91UnZkZ3FLOXBpOVE4MFp6ZXhMODMwZHRCNGdQSmF5VGdDQ0txeGZsS0h6UWdmOURXTmtqdW9HZi1HdVJGaG1tNTFQaUZ3NDJ5X2lkNmlURTVHR3VJcGlmZ2o0ZXNiYUpJSi04djVpLVQ0QkptZ1Jxcmx1dk03TGZlV2FQd0hXX0dLWVBmRVA5NWFPUUZDZE83VHVuN3M4c21V?oc=5",
         "type": "rss"
       }
     ]
