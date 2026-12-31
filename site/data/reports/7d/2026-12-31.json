@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-31",
+  "date_range": {
+    "start": "2026-12-25",
+    "end": "2026-12-31"
+  },
+  "generated_at": "2026-12-31T16:00:07.715627Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "vulcan-2026-12-25-001",
+      "date": "2026-12-25",
+      "title": "Higher Interest Rates Weighed on Vulcan Materials’ (VMC) Performance - Yahoo Finance",
+      "importance_score": 0.75
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 18,
+      "last_week": 12,
+      "week_over_week_change": "+50%",
+      "sentiment_this_week": -0.03
+    },
+    "infrastructure_spending": {
+      "this_week": 3,
+      "last_week": 4,
+      "week_over_week_change": "-25%",
+      "sentiment_this_week": 0.17
+    },
+    "carbon_emissions": {
+      "this_week": 9,
+      "last_week": 10,
+      "week_over_week_change": "-10%",
+      "sentiment_this_week": 0.05
+    },
+    "inventory": {
+      "this_week": 4,
+      "last_week": 3,
+      "week_over_week_change": "+33%",
+      "sentiment_this_week": 0.0
+    },
+    "raw_material_energy_cost": {
+      "this_week": 6,
+      "last_week": 10,
+      "week_over_week_change": "-40%",
+      "sentiment_this_week": 0.09
+    },
+    "capacity": {
+      "this_week": 3,
+      "last_week": 8,
+      "week_over_week_change": "-62%",
+      "sentiment_this_week": 0.33
+    },
+    "guidance": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": -0.5
+    },
+    "cement_pricing": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": -0.5
+    }
+  },
+  "company_7d_summary": {
+    "vulcan": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "ultratech": {
+      "event_count": 12,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "thyssenkrupp": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "holcim": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "cnbm": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "cemex": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "heidelberg": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "asia_cement": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "taiwan_cement": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "anhui_conch": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 62,
+        "last": 94,
+        "change_pct": -34.0
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-25",
+      "event_count": 4,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-26",
+      "event_count": 3,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-27",
+      "event_count": 0,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-28",
+      "event_count": 6,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-29",
+      "event_count": 14,
+      "sentiment_avg": -0.04
+    },
+    {
+      "date": "2026-12-30",
+      "event_count": 21,
+      "sentiment_avg": 0.04
+    },
+    {
+      "date": "2026-12-31",
+      "event_count": 14,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-25 ~ 2026-12-31）共 62 則事件，重點為「Higher Interest Rates Weighed on Vulcan Materia...」。事件量較上週減少，市場進入觀望階段。",
+    "watchlist": [
+      {
+        "company": "UltraTech",
+        "reason": "本週出現 12 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "Vulcan Materials",
+        "reason": "受庫存議題影響，供應鏈壓力可能上升。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

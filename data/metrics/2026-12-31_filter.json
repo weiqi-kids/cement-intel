@@ -1,0 +1,16 @@
+{
+  "total_raw": 319,
+  "dup_title": 169,
+  "no_date": 0,
+  "too_old": 114,
+  "gate1_fail": 5,
+  "gate2_fail": 6,
+  "passed": 25,
+  "gate2_samples": [
+    "Quick ratio of thyssenkrupp AG (TAH) – EURONEXT:2TKA - TradingView",
+    "Heidelberg Materials rejects bid for Ranville cement works - https://www.facilitiesmanagement-now.co",
+    "Heidelberg Materials AG (GEM) Statistics – EURONEXT:1HEI - TradingView",
+    "UltraTech Cement Shares Drop Over 3% Amid Sector Concerns - 재경일보",
+    "UltraTech Cement advances Monday, underperforms market - MarketWatch"
+  ]
+}

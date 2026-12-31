@@ -1,20 +1,20 @@
 {
   "vulcan": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-30",
-    "count": 6789,
+    "latest": "2026-12-31",
+    "count": 6790,
     "history_complete": true
   },
   "martin_marietta": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-30",
-    "count": 6789,
+    "latest": "2026-12-31",
+    "count": 6790,
     "history_complete": true
   },
   "eagle_materials": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-30",
-    "count": 6789,
+    "latest": "2026-12-31",
+    "count": 6790,
     "history_complete": true
   },
   "thyssenkrupp": {
@@ -31,14 +31,14 @@
   },
   "crh": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-30",
-    "count": 6789,
+    "latest": "2026-12-31",
+    "count": 6790,
     "history_complete": true
   },
   "cemex": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-30",
-    "count": 6789,
+    "latest": "2026-12-31",
+    "count": 6790,
     "history_complete": true
   },
   "heidelberg": {
@@ -49,26 +49,26 @@
   },
   "taiwan_cement": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-30",
-    "count": 6712,
+    "latest": "2026-12-31",
+    "count": 6713,
     "history_complete": true
   },
   "asia_cement": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-30",
-    "count": 6712,
+    "latest": "2026-12-31",
+    "count": 6713,
     "history_complete": true
   },
   "anhui_conch": {
     "earliest": "2002-02-07",
-    "latest": "2026-12-30",
-    "count": 6118,
+    "latest": "2026-12-31",
+    "count": 6119,
     "history_complete": true
   },
   "ultratech": {
     "earliest": "2002-08-12",
-    "latest": "2026-12-30",
-    "count": 6050,
+    "latest": "2026-12-31",
+    "count": 6051,
     "history_complete": true
   },
   "taiheiyo": {
@@ -85,26 +85,26 @@
   },
   "cnbm": {
     "earliest": "2006-03-23",
-    "latest": "2026-12-30",
-    "count": 5122,
+    "latest": "2026-12-31",
+    "count": 5123,
     "history_complete": true
   },
   "asia_cement_china": {
     "earliest": "2008-05-20",
-    "latest": "2026-12-30",
-    "count": 4592,
+    "latest": "2026-12-31",
+    "count": 4593,
     "history_complete": true
   },
   "etf_igf": {
     "earliest": "2007-12-12",
-    "latest": "2026-12-30",
-    "count": 4792,
+    "latest": "2026-12-31",
+    "count": 4793,
     "history_complete": true
   },
   "etf_pkb": {
     "earliest": "2005-10-26",
-    "latest": "2026-12-30",
-    "count": 5327,
+    "latest": "2026-12-31",
+    "count": 5328,
     "history_complete": true
   }
 }
