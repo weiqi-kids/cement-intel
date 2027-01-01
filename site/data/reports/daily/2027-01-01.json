@@ -1,0 +1,76 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:22:58.338009Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "ultratech-2027-01-01-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "UltraTech Cement authorises MD, CFO, CS for materiality disclosures - scanx.trade",
+      "companies": [
+        "ultratech"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSGRXNWZBSk9wZnlGMlliSGZYaHJoTnVObDZ1TUtESW1HUmlFa1M1WnV2dXFuRGd0QldzMFpCbnlEcno0M0hzUUVBVjlWWHZpWC0xMFY1T0FJRXpWdzlFcHlDRV9oSk94TVUyWUxyRUt6UndfekowQlRzMEFkdFFSZ2RUbTEwUEF1T1JvRUFLS09NcXhITk5iTzlyNG1Yc045aExwckJpT051WDl4ZDYyRFpaMWtCLWs2RHc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "ultratech",
+        "count": 1
+      }
+    ],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 320,
+    "dup_title": 175,
+    "too_old": 116,
+    "gate1_blocked": 8,
+    "gate2_blocked": 10,
+    "passed": 11,
+    "pass_rate": "7.6%",
+    "gate2_block_rate": "6.9%",
+    "gate2_samples": [
+      "Is It Too Late To Consider Buying Vulcan Materials Company (NYSE:VMC)? - Moomoo",
+      "Former Bosch Comms Head Moves To ThyssenKrupp - Provoke Media",
+      "Quick ratio of thyssenkrupp AG (TAH) – EURONEXT:2TKA - TradingView",
+      "Cemex deploys new ready-mix concrete trucks, plans new facility in Houston amid construction boom - ",
+      "Heidelberg Materials rejects bid for Ranville cement works - https://www.facilitiesmanagement-now.co"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為UltraTech相關動態：「UltraTech Cement authorises MD, CFO, CS for materiality d...」。市場情緒中性，暫無明顯方向。",
+    "signals": [
+      {
+        "text": "UltraTech Cement authorises MD, CFO, CS for materiality disclosures - scanx.t...",
+        "level": "green"
+      },
+      {
+        "text": "UltraTech為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

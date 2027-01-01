@@ -1,0 +1,16 @@
+{
+  "total_raw": 320,
+  "dup_title": 175,
+  "no_date": 0,
+  "too_old": 116,
+  "gate1_fail": 8,
+  "gate2_fail": 10,
+  "passed": 11,
+  "gate2_samples": [
+    "Is It Too Late To Consider Buying Vulcan Materials Company (NYSE:VMC)? - Moomoo",
+    "Former Bosch Comms Head Moves To ThyssenKrupp - Provoke Media",
+    "Quick ratio of thyssenkrupp AG (TAH) – EURONEXT:2TKA - TradingView",
+    "Cemex deploys new ready-mix concrete trucks, plans new facility in Houston amid construction boom - ",
+    "Heidelberg Materials rejects bid for Ranville cement works - https://www.facilitiesmanagement-now.co"
+  ]
+}
